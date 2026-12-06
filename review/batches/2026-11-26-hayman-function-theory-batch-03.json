@@ -1,0 +1,385 @@
+{
+  "date": "2026-11-26",
+  "source": "https://arxiv.org/abs/1809.07200",
+  "edition": "https://arxiv.org/pdf/1809.07200",
+  "reviews": [
+    {
+      "id": "AMR-022-3009",
+      "fingerprint": "6d4b698975bc4f5d4510dd9ba7e885f16ad5836d049cd608d9b220cd8c261322",
+      "status": "checked",
+      "locator": "Problem 3.9 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-3010",
+      "fingerprint": "dd6f10f0d6c79fd0f7bc3c08132c81d11e1ff081c000703feab85e097700a4ad",
+      "status": "checked",
+      "locator": "Problem 3.10 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-3012",
+      "fingerprint": "e2efa4426f509260bc5a23535b4bbce1b12f2cc82eb48fd19f719714e588c284",
+      "status": "checked",
+      "locator": "Problem 3.12 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-3013",
+      "fingerprint": "1ac8a88d8e91bcf8dee7bd0e7792448fd6defe3ad536ab4ca8cef8073f1c25a4",
+      "status": "checked",
+      "locator": "Problem 3.13 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-3014",
+      "fingerprint": "d8adf258e1bf68e00bdee01f8a8d8adf18f5ad6bdd85a67c188572661055cfa1",
+      "status": "checked",
+      "locator": "Problem 3.14 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-3015",
+      "fingerprint": "ac27f75633fefaf9b162c7eee73abedb07627b5ac1de8990d5eb1a7b3986e545",
+      "status": "checked",
+      "locator": "Problem 3.15 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-3016",
+      "fingerprint": "c374807d44720e55a1075cf2c9378e952ec8ed416d64738bbc4b48d3169ea3b3",
+      "status": "checked",
+      "locator": "Problem 3.16 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-3018",
+      "fingerprint": "4d348607c30d60f64454cd1ce7c9afa4d5f8fce1a396369a5e9970b1cfba60e6",
+      "status": "checked",
+      "locator": "Problem 3.18 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-3020",
+      "fingerprint": "81007051dfc48c2af5ad8df41fddbabc265a9380851a5c9efa9bfc8a838900db",
+      "status": "checked",
+      "locator": "Problem 3.20 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-3022",
+      "fingerprint": "8cf24c2ff963d6ca733313c1d048c051dbebece49a3b96fed01c9e3e545ef1aa",
+      "status": "checked",
+      "locator": "Problem 3.22 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-3028",
+      "fingerprint": "fb092d0af6a760165ab74a7b34a28e3479f25589ae8ecedf248c25bfb0959ef7",
+      "status": "checked",
+      "locator": "Problem 3.28 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-3029",
+      "fingerprint": "82f5d6fbe8c8afd47367db4d1a8510aa4b447cad0f9a78dc8d66bbb46ee7aada",
+      "status": "checked",
+      "locator": "Problem 3.29 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-3030",
+      "fingerprint": "49665e0b56f59058f05e8a8540d89e8fbfd268a90667b118b260e0b32606045a",
+      "status": "checked",
+      "locator": "Problem 3.30 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-3031",
+      "fingerprint": "7709f7fee556291eb5d504e8b4e27cd97bd6a74856e46adca8a8b6964c2bdb75",
+      "status": "checked",
+      "locator": "Problem 3.31 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-3033",
+      "fingerprint": "c14f4dece39dfc684bd9fb22572e44eae604afc13240022519411c108235c728",
+      "status": "checked",
+      "locator": "Problem 3.33 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-3034",
+      "fingerprint": "023c47c0fcd0d8a17b0255ccd10372ed5cfee8393babdf4d917aeeaefe39fbf7",
+      "status": "checked",
+      "locator": "Problem 3.34 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-3035",
+      "fingerprint": "977eb2ad23c19fce94fe1ee97aca7de7cd082d908e5c2bb43cb0a2baf5bb7b70",
+      "status": "checked",
+      "locator": "Problem 3.35 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-4003",
+      "fingerprint": "73c6c12a768a63bf986a5052eceb64e30b1b3c14068b8422d9b2e5d010817777",
+      "status": "checked",
+      "locator": "Problem 4.3 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-4004",
+      "fingerprint": "ebf509c82811ef72af11cc15b9f97829577ebac241368d9037bba39e02959a1d",
+      "status": "checked",
+      "locator": "Problem 4.4 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-4005",
+      "fingerprint": "9537c266fac6461edd927461741f123cd1fd9f400bda9e84a2a8d342b2960883",
+      "status": "checked",
+      "locator": "Problem 4.5 and update, arXiv edition",
+      "note": "Read Problem 4.5, Update 4.5, and Problem 4.30. Corroborated that Problem 4.30 strengthens Sendov's zero-centered critical-point disc condition by allowing an arbitrary center in the convex hull, for two specified polynomial subclasses."
+    },
+    {
+      "id": "AMR-022-4006",
+      "fingerprint": "6a3f928a86303b88e6f44e03e9336b9fe3c42a679e494e7eca0df39c3ff092d6",
+      "status": "checked",
+      "locator": "Problem 4.6 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-4007",
+      "fingerprint": "2ff3b79fdff59c263333e3a18e65a9ad1e2e99016e6a84df36633159470185a3",
+      "status": "checked",
+      "locator": "Problem 4.7 and update, arXiv edition",
+      "note": "Read Problem 4.7, Update 4.7, and Problems 4.10–4.11, 4.22–4.23. Verified that all use the same polynomial lemniscate E_f^(n), respectively studying disc-covering radius, boundary length, area, path length, and a higher-dimensional product-set analogue."
+    },
+    {
+      "id": "AMR-022-4010",
+      "fingerprint": "3b928af3a0052583f4acd3abcc7a33cc17931a5d7651938a66ea12439538abdd",
+      "status": "checked",
+      "locator": "Problem 4.10 and update, arXiv edition",
+      "note": "Read Problem 4.10 and Update 4.10 together with Problem 4.7. Verified that the curve |f_n|=1 is the boundary lemniscate of the set E_f^(n) introduced in Problem 4.7."
+    },
+    {
+      "id": "AMR-022-4011",
+      "fingerprint": "92f44b76e0b58632ce9774db09a10ebd878d6b8de59f47aeabecbfda4036aeb6",
+      "status": "checked",
+      "locator": "Problem 4.11 and update, arXiv edition",
+      "note": "Read Problem 4.11 and its update together with Problem 4.7. Verified that it asks for the area of the same lemniscate sublevel set E_f^(n) whose disc covering is studied in Problem 4.7."
+    },
+    {
+      "id": "AMR-022-4013",
+      "fingerprint": "1a46c41619de4e340ca4912e7c7b03d8786e10112a33bad0150c901ce997e893",
+      "status": "checked",
+      "locator": "Problem 4.13 and update, arXiv edition",
+      "note": "Read Problem 4.13, Update 4.13, Problem 4.14, and Problem 4.31. Corroborated the complementary minimum-modulus question and the coefficient-class comparison already published."
+    },
+    {
+      "id": "AMR-022-4014",
+      "fingerprint": "2392edc30e4bcc484ceb1ce48764747e068683616c5c113c7f7933c36f450541",
+      "status": "checked",
+      "locator": "Problem 4.14 and update, arXiv edition",
+      "note": "Read Problem 4.14 and Update 4.14. Corroborated that it uses the ±1 polynomial class from Problem 4.13 and asks both for a lower minimum-modulus bound and simultaneous maximum/minimum control."
+    },
+    {
+      "id": "AMR-022-4015",
+      "fingerprint": "d924b47e5ecab8e3f8364b74e20b7078afc6b8c65dd2c8a553a9cb66b688b41b",
+      "status": "checked",
+      "locator": "Problem 4.15 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-4016",
+      "fingerprint": "d8f984981a5df53adedd1531d4b091fb9d5b2c3118b74d1b76aedaa9f7925638",
+      "status": "checked",
+      "locator": "Problem 4.16 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-4018",
+      "fingerprint": "a0840d068dc0a420b7b8b3d0ef440671bb74157cd7af4dbf1bc6d5ebf714bca5",
+      "status": "checked",
+      "locator": "Problem 4.18 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-4021",
+      "fingerprint": "6fe5f70295410eadfe490687ccfda4cee93f89366398463b1ac0130885d28985",
+      "status": "checked",
+      "locator": "Problem 4.21 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-4022",
+      "fingerprint": "e65b619ddbfda67838120ff89ac3c43458eb45197219b719479c90a228ac9857",
+      "status": "checked",
+      "locator": "Problem 4.22 and update, arXiv edition",
+      "note": "Read Problem 4.22 and its update. Corroborated its explicit use of E_f^(n) from Problem 4.7 and its shortest-path measurement of that set."
+    },
+    {
+      "id": "AMR-022-4023",
+      "fingerprint": "f3c585b6dbe646262934a850c01fe068e0002a1b7fa8b641c4de7d88bd29c332",
+      "status": "checked",
+      "locator": "Problem 4.23 and update, arXiv edition",
+      "note": "Read Problem 4.23 and its update. Verified that its product-of-distances set E_n^(m) is the higher-dimensional analogue of the planar polynomial lemniscate E_f^(n) from Problem 4.7."
+    },
+    {
+      "id": "AMR-022-4024",
+      "fingerprint": "a752a06e33161b5a9f51791456e725240635f5375ed3ea2cc830abba070d5ea9",
+      "status": "checked",
+      "locator": "Problem 4.24 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-4025",
+      "fingerprint": "31274e7a21cc21cb11b29d934835b1542ba608fe841edf445e8f6d55de337a4d",
+      "status": "checked",
+      "locator": "Problem 4.25 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-4026",
+      "fingerprint": "62a8a6b43bb0e295afcbcf48e8a730c27faeab632a5dcf1404a60c20c349edd3",
+      "status": "checked",
+      "locator": "Problem 4.26 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-4027",
+      "fingerprint": "38be18821ccfa4d1f635429d230c51a6b4b4de1d2585d9ed3cd51953b4839c23",
+      "status": "checked",
+      "locator": "Problem 4.27 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-4030",
+      "fingerprint": "df1b72fcc1b0660fc258bc56f660e4dfa32200b1b1bd31e55ecd1423eef83e34",
+      "status": "checked",
+      "locator": "Problem 4.30 and update, arXiv edition",
+      "note": "Read Problem 4.30 and Update 4.30. Corroborated its explicit stronger geometric variant of Sendov's Problem 4.5."
+    },
+    {
+      "id": "AMR-022-4031",
+      "fingerprint": "eb8ebde85dc7d3998b63dd2685b089925feed2897c3bf35ae243470ed2944ae1",
+      "status": "checked",
+      "locator": "Problem 4.31 and update, arXiv edition",
+      "note": "Read Problem 4.31 and its surrounding discussion. Corroborated that Problem 4.13 is the ±1-coefficient weaker form of its modulus-one coefficient conjecture."
+    },
+    {
+      "id": "AMR-022-5002",
+      "fingerprint": "732734bc6880a43931daaa4b96f7fcb91fd311df510bffcb07e0655a8a74825a",
+      "status": "checked",
+      "locator": "Problem 5.2 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5004",
+      "fingerprint": "dd8ca4e22943cec4afdeb79e690bb90165d565f59ef72c79314f5211d8fff9a1",
+      "status": "checked",
+      "locator": "Problem 5.4 and update, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    }
+  ],
+  "connections": [
+    {
+      "a": "AMR-022-4014",
+      "b": "AMR-022-4013",
+      "type": "Complementary bounds",
+      "detail": "For polynomials with coefficients ±1, Problem 4.13 examines the largest modulus on the unit circle. Problem 4.14 asks for control of the smallest modulus and whether a single polynomial can satisfy both bounds.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=76",
+          "title": "Hayman & Lingham · Problems 4.14 and 4.13 (PDF p. 76)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-4022",
+      "b": "AMR-022-4007",
+      "type": "Two measurements of one set",
+      "detail": "Problem 4.7 covers the set where a monic polynomial has modulus at most one by discs. When all zeros lie in the unit disc, Problem 4.22 asks how long a shortest path in that set can be from the origin to the unit circle.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=79",
+          "title": "Hayman & Lingham · Problems 4.22 and 4.7 (PDF p. 79)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-4030",
+      "b": "AMR-022-4005",
+      "type": "Stronger geometric condition",
+      "detail": "Sendov’s question tests a unit disc centered at each zero of a polynomial. Problem 4.30 considers placing the center anywhere in the convex hull of the zeros and asks which polynomials still satisfy the critical-point condition.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=81",
+          "title": "Hayman & Lingham · Problems 4.30 and 4.5 (PDF p. 81)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-4031",
+      "b": "AMR-022-4013",
+      "type": "Coefficient restriction",
+      "detail": "The maximum-modulus question in 4.13 uses coefficients restricted to ±1. Problem 4.31 discusses the stronger proposed bound allowing any complex coefficients of modulus one and records why this stronger version fails.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=82",
+          "title": "Hayman & Lingham · Problems 4.31 and 4.13 (PDF p. 82)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-4010",
+      "b": "AMR-022-4007",
+      "type": "Boundary of the same lemniscate",
+      "detail": "Problem 4.7 studies the sublevel lemniscate E_f^(n)={z:|f(z)|≤1} through coverings by discs. Problem 4.10 studies the length of its boundary curve |f(z)|=1 and asks whether z^n−1 is extremal.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=74",
+          "title": "Hayman & Lingham · Problem 4.7 (PDF p. 74)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=75",
+          "title": "Hayman & Lingham · Problem 4.10 (PDF p. 75)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-4011",
+      "b": "AMR-022-4007",
+      "type": "Area of the same lemniscate",
+      "detail": "Problem 4.7 asks how efficiently the polynomial sublevel set E_f^(n) can be covered by discs. Problem 4.11 asks for lower estimates on the area of that identical set when the polynomial's zeros lie in the unit disc.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=74",
+          "title": "Hayman & Lingham · Problem 4.7 (PDF p. 74)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=75",
+          "title": "Hayman & Lingham · Problem 4.11 (PDF p. 75)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-4023",
+      "b": "AMR-022-4007",
+      "type": "Higher-dimensional analogue",
+      "detail": "For a monic polynomial f(z)=∏(z−z_i), Problem 4.7 studies the planar set where ∏|z−z_i|≤1. Problem 4.23 replaces the complex plane by R^m and asks the corresponding volume and covering questions for the product-of-distances set E_n^(m).",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=74",
+          "title": "Hayman & Lingham · Problem 4.7 (PDF p. 74)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=79",
+          "title": "Hayman & Lingham · Problem 4.23 (PDF p. 79)"
+        }
+      ]
+    }
+  ]
+}

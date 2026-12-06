@@ -1,0 +1,441 @@
+{
+  "date": "2026-11-26",
+  "source": "https://arxiv.org/abs/1809.07200",
+  "edition": "https://arxiv.org/pdf/1809.07200",
+  "reviews": [
+    {
+      "id": "AMR-022-5006",
+      "fingerprint": "ebd86091ee2ae97d1c5ec2d44d9fe94e4bbb495c62442f66ad3e3af7bf17869a",
+      "status": "checked",
+      "locator": "Problem 5.6 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5008",
+      "fingerprint": "1b07128caced965783c19fcc2cacb44a751770d6c0df615133a9372744d021d9",
+      "status": "checked",
+      "locator": "Problem 5.8 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-5009",
+      "fingerprint": "96df0573d055b4928ea680c9b6de877837289e3f94e9573b1f47679c365be5ec",
+      "status": "checked",
+      "locator": "Problem 5.9 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-5010",
+      "fingerprint": "6e2cafad53de46d8325fb4d331a12b6a5a362d47b3cbc69dc09e1569bc5ec267",
+      "status": "checked",
+      "locator": "Problem 5.10 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-5016",
+      "fingerprint": "ae37588e5846d69c9cffaa1898f68a9c66f9290ef5e83809b87006167da58cbf",
+      "status": "checked",
+      "locator": "Problem 5.16 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-5017",
+      "fingerprint": "64cd4b3c8c639ca7bd76bee9629e15e4d4acf3b1ccfa8d94a00107dfe8f6c32c",
+      "status": "checked",
+      "locator": "Problem 5.17 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-5018",
+      "fingerprint": "b782752b32621064f54504eee91f39a99d85a33837997d645b14eb0ca10ba629",
+      "status": "checked",
+      "locator": "Problem 5.18 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5019",
+      "fingerprint": "194ec494599d430f63fb0992b21fcd8e9a0351619d0018ff32e449a39d87450d",
+      "status": "checked",
+      "locator": "Problem 5.19 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5020",
+      "fingerprint": "a5e7ddaf59636ddf85738c560c5bd8cba9201acc728d004b283d136e3133d247",
+      "status": "checked",
+      "locator": "Problem 5.20 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5021",
+      "fingerprint": "73ef932a13be337b25f4b5aff0c2a03a64acce77802c307819f39531b50b8071",
+      "status": "checked",
+      "locator": "Problem 5.21 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5022",
+      "fingerprint": "e1e62d075ca8d34e6e235bb04c64a8649f32d67fdbe6794239cf6d2a16ac220b",
+      "status": "checked",
+      "locator": "Problem 5.22 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5023",
+      "fingerprint": "79ee7161febfbba4d5d192ec0c00dc8188f5d84d9cfe74cf378c2a9d0dfea0d7",
+      "status": "checked",
+      "locator": "Problem 5.23 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-5025",
+      "fingerprint": "4ced63545882dfe04433d3a8fbd3a9c820d9808c84f6c996cbb95065887e7635",
+      "status": "checked",
+      "locator": "Problem 5.25 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5026",
+      "fingerprint": "e674a91b519c5d2c0b6a361c48c32375a70ceb5cdd2a95e04eac17a2fb72b951",
+      "status": "checked",
+      "locator": "Problem 5.26 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5027",
+      "fingerprint": "2da1d55a9ee5934238482e047eb502e3757b7db0d8b6c1146b13eb5c685f7870",
+      "status": "checked",
+      "locator": "Problem 5.27 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5030",
+      "fingerprint": "43b6fa85d3958c915344952566f600cab9982a95867c048d8cc6ebebc3dff325",
+      "status": "checked",
+      "locator": "Problem 5.30 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-5031",
+      "fingerprint": "0852b29e0bcb3f4919f50db84c59f9bd4d457a28af74e39932f8909e7fac77fd",
+      "status": "checked",
+      "locator": "Problem 5.31 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-5032",
+      "fingerprint": "2777297c7367151152bb24fa0f3088a03011af4dc4105420733ec319ecbd36ee",
+      "status": "checked",
+      "locator": "Problem 5.32 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-5034",
+      "fingerprint": "f51de872f2d186a9fd69e75a598c15abb1c5e050a3e232efa2243635fd167d1a",
+      "status": "checked",
+      "locator": "Problem 5.34 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5035",
+      "fingerprint": "42b1b4b296e4fb4aad394b17043e0307202fe460c0f63e9462b2f2dd96e51e24",
+      "status": "checked",
+      "locator": "Problem 5.35 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5036",
+      "fingerprint": "c5f16b0ade121d5bf718c86e2c1968fcc21f16716a232adc9f9f180894626b09",
+      "status": "checked",
+      "locator": "Problem 5.36 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-5037",
+      "fingerprint": "e8677e18b54dc370083b118aef23d8b8450f81245122f044b728e45306cd9cd2",
+      "status": "checked",
+      "locator": "Problem 5.37 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-5038",
+      "fingerprint": "f23010ecfe86ef707a9a6dac3a556379242b8e397f14664d89a334aea2197ccf",
+      "status": "checked",
+      "locator": "Problem 5.38 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-5039",
+      "fingerprint": "0685842f4f2481f7f7afe395f4ce06c1315808a075f5fc90da8ce89a33b580d6",
+      "status": "checked",
+      "locator": "Problem 5.39 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-5042",
+      "fingerprint": "0441aa7c4b32f98244d8c91409205d8957bcc3cd97bea042a82366a09269b31c",
+      "status": "checked",
+      "locator": "Problem 5.42 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5043",
+      "fingerprint": "562490c36c4700cf82c678096ace0eb42c4ccf14f8e847eb7473131688182434",
+      "status": "checked",
+      "locator": "Problem 5.43 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5044",
+      "fingerprint": "7ce46e22b5ad91bfbeb831c0a01c097aa95095316d34413f93aa9b34380925bd",
+      "status": "checked",
+      "locator": "Problem 5.44 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5045",
+      "fingerprint": "ee89ec85c6f53e6405a29340b8e837313c2bdaef52513bb6947c2834dcfa2559",
+      "status": "checked",
+      "locator": "Problem 5.45 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5046",
+      "fingerprint": "44ed712f6347b2c00f4e386bb48cf06f3c41fe30b04f3e8a0121e967adfbeac7",
+      "status": "checked",
+      "locator": "Problem 5.46 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5047",
+      "fingerprint": "c1cc439809e20d72d89bcde598170679a43e703950f2f529be5cd43a60db87a2",
+      "status": "checked",
+      "locator": "Problem 5.47 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5048",
+      "fingerprint": "d817ae4b85a4f6885f9a953e56902a23f1a3592718ab8a4206bea99b67fed5f8",
+      "status": "checked",
+      "locator": "Problem 5.48 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5049",
+      "fingerprint": "ebaae59e11073086264f6a0e974a6dc439c723d5ba6ef3847a07e6a4ebf3f29c",
+      "status": "checked",
+      "locator": "Problem 5.49 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5051",
+      "fingerprint": "244920479034dc9da04ba077e767fc9e1704547a0b0ae076ab4b2d4da8b5650e",
+      "status": "checked",
+      "locator": "Problem 5.51 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5052",
+      "fingerprint": "40e0bb4f7eff85397c2e35aefd571065c47ad1500a34bcf6e488bb5e5960352a",
+      "status": "checked",
+      "locator": "Problem 5.52 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5053",
+      "fingerprint": "f5ee189edf09ac7cded3f71b4d7b9738bbdde677c8cd15a3cf406e2298747dc6",
+      "status": "checked",
+      "locator": "Problem 5.53 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5054",
+      "fingerprint": "321eedf718548065b3964599da51ee104d8db9bd1f9353901b3a2a990a83ea57",
+      "status": "checked",
+      "locator": "Problem 5.54 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5055",
+      "fingerprint": "84a01706450332ea7e8ad6c36cdfc2434aa3c3d56acfe19e103d7aad064050a8",
+      "status": "checked",
+      "locator": "Problem 5.55 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-5056",
+      "fingerprint": "61003815527e1386ad6421c0bbcb33a64cec5a52aee8a2737e980f281e86b2ac",
+      "status": "checked",
+      "locator": "Problem 5.56 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5057",
+      "fingerprint": "b8a30c01561da84b179c56b95e230d1ad336e56ad294ad1e79e7401540a2313e",
+      "status": "checked",
+      "locator": "Problem 5.57 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5058",
+      "fingerprint": "71074e035d1d6f357c758c06b0fd7959dfecb304e49d9164a3e853b85ae94706",
+      "status": "checked",
+      "locator": "Problem 5.58 and update, arXiv v2 PDF",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    }
+  ],
+  "connections": [
+    {
+      "a": "AMR-022-2056",
+      "b": "AMR-022-5055",
+      "type": "Several-variable analogue",
+      "detail": "Problem 5.55 defines an L-atom for analytic functions on the disc. Problem 2.56 transfers the definition to entire functions of several variables and asks whether the atoms are exactly the possible first coordinates of automorphisms.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=44",
+          "title": "Hayman & Lingham · Problems 2.56 and 5.55 (PDF p. 44)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-5009",
+      "b": "AMR-022-5008",
+      "type": "Relaxed covering condition",
+      "detail": "Bloch’s constant in 5.8 requires a disc covered by a single-valued inverse branch. Problem 5.9 keeps the function normalization but asks how large a disc is contained anywhere in the image. Removing the inverse-branch requirement can only increase the guaranteed radius.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=89",
+          "title": "Hayman & Lingham · Problems 5.9 and 5.8 (PDF p. 89)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-5010",
+      "b": "AMR-022-5008",
+      "type": "One-to-one special case",
+      "detail": "Problem 5.10 restricts the class in Bloch’s constant problem to functions that are one-to-one on the entire unit disc. It asks for the optimal guaranteed radius in that smaller class.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=89",
+          "title": "Hayman & Lingham · Problems 5.10 and 5.8 (PDF p. 89)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-5010",
+      "b": "AMR-022-5009",
+      "type": "One-to-one special case",
+      "detail": "Problem 5.9 asks for a disc contained in the image of a normalized analytic function. Problem 5.10 imposes global injectivity, so every contained disc automatically has a single inverse branch.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=89",
+          "title": "Hayman & Lingham · Problems 5.10 and 5.9 (PDF p. 89)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-5017",
+      "b": "AMR-022-5016",
+      "type": "Sufficient condition",
+      "detail": "For simply connected domains, the authors explain how the proposed inclusion of symmetrized Green-function level sets in 5.17 would imply the integral-means comparison in 5.16.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=92",
+          "title": "Hayman & Lingham · Problems 5.17 and 5.16 (PDF p. 92)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-5030",
+      "b": "AMR-022-5023",
+      "type": "Uses the normalized univalent class",
+      "detail": "Problem 5.23(a) defines the normalized univalent class S while asking for its coefficient multipliers. Problem 5.30 then defines the Bloch-space subset B_S by f = log g′ with g in exactly that class S, and asks about its norm-topology geometry.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=93",
+          "title": "Hayman & Lingham · Problem 5.23 (PDF p. 93)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=95",
+          "title": "Hayman & Lingham · Problem 5.30 (PDF p. 95)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-5031",
+      "b": "AMR-022-5030",
+      "type": "Quasiconformal-extension criterion",
+      "detail": "Problem 5.30 defines B_S and its quasiconformally extendible subspace B_Q and asks whether B_Q is dense. Problem 5.31 asks for sharp Bloch-norm and boundary-derivative criteria that force a member of B_S to lie in B_Q.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=95",
+          "title": "Hayman & Lingham · Problem 5.30 (PDF p. 95)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=96",
+          "title": "Hayman & Lingham · Problem 5.31 (PDF p. 96)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-5032",
+      "b": "AMR-022-5030",
+      "type": "Geometric interpretation of Bloch convergence",
+      "detail": "Problem 5.30 identifies f in B_S with a normalized univalent map g through f = log g′. Problem 5.32 uses that same equation and asks what Bloch-norm convergence of f_n means geometrically for the corresponding maps g_n.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=95",
+          "title": "Hayman & Lingham · Problem 5.30 (PDF p. 95)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=96",
+          "title": "Hayman & Lingham · Problem 5.32 (PDF p. 96)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-5037",
+      "b": "AMR-022-5036",
+      "type": "Relaxed gap regime",
+      "detail": "Problem 5.36 assumes Hadamard gaps and asks whether the series takes every finite value once, infinitely often, and in every sector. Problem 5.37 explicitly keeps the same gap-series form and repeats those three value-distribution questions after dropping the Hadamard-gap hypothesis in favor of weaker growth and counting conditions.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=97",
+          "title": "Hayman & Lingham · Problem 5.36 (PDF p. 97)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=98",
+          "title": "Hayman & Lingham · Problem 5.37 (PDF p. 98)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-5039",
+      "b": "AMR-022-5038",
+      "type": "Integral-means analogue",
+      "detail": "Both problems compare a subordinate function g with f. Problem 5.38 asks for sharp pointwise bounds for |g| and |g′|, while Problem 5.39 asks for the corresponding derivative inequalities in integral means M_p and the largest radii on which they hold.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=99",
+          "title": "Hayman & Lingham · Problems 5.38 and 5.39 (PDF p. 99)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-5023",
+      "b": "AMR-022-6009",
+      "type": "Solved convex-multiplier subcase",
+      "detail": "Problem 5.23 asks for coefficient multipliers between several univalent-function classes. Its discussion states that the solution of Schoenberg’s convolution problem 6.9 gives an exact characterization for convex functions: (λ_n) maps the convex class C into itself exactly when Σ λ_n z^n is convex.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=93",
+          "title": "Hayman & Lingham · Problem 5.23 and its reference to 6.9 (PDF p. 93)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=119",
+          "title": "Hayman & Lingham · Problem 6.9 and update (PDF p. 119)"
+        }
+      ]
+    }
+  ]
+}

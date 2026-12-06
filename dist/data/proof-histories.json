@@ -1,0 +1,228 @@
+[
+  {
+    "id": "four-colors-to-five",
+    "field": "Graph theory",
+    "title": "The fifth color comes from one vertex",
+    "summary": "A theorem about coloring flat maps finished a proof about graphs whose edges can cross.",
+    "kind": "Theorem used",
+    "from": {
+      "record": "landmark-four-color-theorem",
+      "title": "Four colors suffice for a planar graph",
+      "text": "Draw a graph on paper without crossing its edges. The Four Color Theorem says its vertices can be colored with at most four colors so that the ends of each edge have different colors.",
+      "sources": [
+        [
+          "https://doi.org/10.1090/conm/098",
+          "Appel and Haken · Every Planar Map Is Four Colorable"
+        ]
+      ]
+    },
+    "idea": "Robertson, Seymour and Thomas considered a smallest counterexample to five-colorability among graphs with no K₆ minor. Their structural theorem says you could remove one vertex and draw the rest without crossings. Color that remainder with four colors. Put the vertex back and give it a fifth color. Every edge touching it now has differently colored ends.",
+    "result": {
+      "record": "GT-001",
+      "title": "Five colors suffice when there is no K₆ minor",
+      "text": "The coloring contradicts the supposed counterexample. This proves a case of Hadwiger’s conjecture. A K₆ minor is a complete six-vertex graph obtained by deleting vertices or edges and contracting edges.",
+      "sources": [
+        [
+          "https://thomas.math.gatech.edu/PAP/hadwiger.pdf#page=2",
+          "Robertson, Seymour and Thomas · §1, theorem (1.2) and its consequence"
+        ]
+      ]
+    },
+    "next": {
+      "record": "GT-001",
+      "title": "Do six colors suffice when there is no K₇ minor?",
+      "text": "A graph that becomes planar after deleting two vertices can be colored with six colors by the same reasoning. The open case is to cover every graph with no K₇ minor. The structural theorem used for K₆ does not supply that reduction. A later paper proves six-colorability for a narrower class.",
+      "sources": [
+        [
+          "https://arxiv.org/abs/2609.17760",
+          "Dvořák, Norin and Rahman · abstract, restricted K₇ case"
+        ]
+      ]
+    },
+    "reviewedOn": "2026-11-27"
+  },
+  {
+    "id": "progressions-in-the-primes",
+    "field": "Number theory",
+    "title": "Finding equally spaced primes",
+    "summary": "Szemerédi’s theorem finds patterns in dense sets. Green and Tao found a way to use it on the primes, which become increasingly sparse.",
+    "kind": "Theorem used",
+    "from": {
+      "record": "EP-139",
+      "title": "Dense sets contain long arithmetic progressions",
+      "text": "Szemerédi proved that a set containing a positive proportion of the integers, in the sense of upper density, contains an arithmetic progression of every finite length. The numbers in a progression are equally spaced.",
+      "sources": [
+        [
+          "https://doi.org/10.4064/aa-27-1-199-245",
+          "Szemerédi · Acta Arithmetica 27 (1975), pp. 199–245"
+        ]
+      ]
+    },
+    "idea": "The primes have density zero among all integers. Green and Tao constructed a larger collection, described by a sieve weight, in which the primes have positive relative density. They proved that this weight looks random enough for a relative version of Szemerédi’s theorem to apply. Changing what density was measured against made the earlier theorem usable.",
+    "result": {
+      "record": "EP-219",
+      "title": "Primes contain arithmetic progressions of every finite length",
+      "text": "For any chosen length, the proof gives equally spaced primes. It allows additional primes to lie between the chosen terms.",
+      "sources": [
+        [
+          "https://arxiv.org/pdf/math/0404188#page=9",
+          "Green and Tao · theorem 3.5, the relative Szemerédi theorem"
+        ],
+        [
+          "https://arxiv.org/pdf/math/0404188#page=35",
+          "Green and Tao · §9, the sieve weight for primes"
+        ]
+      ]
+    },
+    "next": {
+      "record": "EP-141",
+      "title": "Can arbitrarily many consecutive primes be equally spaced?",
+      "text": "The primes 3, 7 and 11 are equally spaced, but 5 lies in the first gap. Erdős problem 141 asks for runs of every length with no skipped primes. A way forward would have to enforce both conditions at once: prime terms and composite numbers throughout the gaps.",
+      "sources": [
+        [
+          "https://www.erdosproblems.com/141",
+          "Erdős Problems · question 141 and the comparison with Green–Tao"
+        ]
+      ]
+    },
+    "reviewedOn": "2026-11-27"
+  },
+  {
+    "id": "eight-dimensions-to-twenty-four",
+    "field": "Geometry",
+    "title": "A sphere-packing proof travels from 8 to 24 dimensions",
+    "summary": "A specially chosen function certified the best packing in eight dimensions. Building a different function from the same idea settled dimension twenty-four.",
+    "kind": "Technique adapted",
+    "from": {
+      "record": "GEO-002",
+      "title": "The E₈ packing attains an upper bound",
+      "text": "Viazovska built a function that depends only on distance from the origin. Its sign and the sign of its Fourier transform put a ceiling on how densely any packing can fit spheres in eight dimensions. The E₈ lattice reaches that ceiling, proving it is optimal.",
+      "sources": [
+        [
+          "https://arxiv.org/abs/1603.04246",
+          "Viazovska · The sphere packing problem in dimension 8"
+        ]
+      ]
+    },
+    "idea": "The later team kept the Fourier-bound argument and changed the function. The places where the new function had to vanish were dictated by distances between points of the Leech lattice. They used modular forms of different weights to produce a function with those zeros and prove the required signs.",
+    "result": {
+      "record": "AIM-GEOMETRY-0280",
+      "title": "The Leech lattice attains the best density in 24 dimensions",
+      "text": "Cohn, Kumar, Miller, Radchenko and Viazovska obtained an upper bound exactly equal to the Leech lattice’s density. The bound covers every sphere packing, including nonlattice packings.",
+      "sources": [
+        [
+          "https://arxiv.org/html/1603.06518v4",
+          "Cohn, Kumar, Miller, Radchenko and Viazovska · theorems 1.1–1.2 and §2"
+        ]
+      ]
+    },
+    "next": {
+      "record": "OWR-10252928-006",
+      "title": "Can a three-point bound certify D₄ exactly?",
+      "text": "D₄ is already known to be the densest four-dimensional lattice packing. The open question here is whether a bound that uses triples of lattice points can certify the same density. De Laat suggested trying Viazovska’s modular-form techniques. At degree 13 the computed upper bound is 0.616858175, just above 0.616850275 for D₄. Closing that gap requires an exact certificate with the right positivity properties.",
+      "sources": [
+        [
+          "https://publications.mfo.de/bitstream/handle/mfo/3946/OWR_2022_20.pdf?sequence=4#page=44",
+          "De Laat · Oberwolfach report, p. 1082, proposed construction"
+        ],
+        [
+          "https://arxiv.org/pdf/2206.15373#page=31",
+          "Cohn, de Laat and Salmon · table 6.2 and conjecture 6.1"
+        ]
+      ]
+    },
+    "reviewedOn": "2026-11-27"
+  },
+  {
+    "id": "from-convex-to-empty-hexagons",
+    "field": "Discrete geometry",
+    "title": "Recognizing an empty hexagon from left and right turns",
+    "summary": "A shortcut used to find six points in convex position became part of a proof about six points enclosing an empty region.",
+    "kind": "Technique adapted",
+    "from": {
+      "record": "EP-107",
+      "title": "Seventeen points force a convex hexagon",
+      "text": "Szekeres and Peters proved that among 17 points in the plane, with no three on one line, six must be the vertices of a convex hexagon. They represented the geometry using the direction of the turn made by ordered triples of points.",
+      "sources": [
+        [
+          "https://doi.org/10.1017/S144618110000300X",
+          "Szekeres and Peters · A computer solution to the 17-point Erdős–Szekeres problem"
+        ]
+      ]
+    },
+    "idea": "Heule and Scheucher explicitly credit the earlier shortcut. For six suitably ordered points, a short sequence of matching turns certifies convexity. They combined that test with a condition that a particular triangle is empty. Their SAT solver could then rule out whole families of configurations without checking every possible hexagon separately.",
+    "result": {
+      "record": "landmark-empty-hexagon",
+      "title": "Thirty points force an empty convex hexagon",
+      "text": "Every set of 30 points in general position in the plane contains six forming a convex hexagon with none of the other points inside. An existing example with 29 points avoids one, so the threshold is exact.",
+      "sources": [
+        [
+          "https://arxiv.org/pdf/2403.00737#page=7",
+          "Heule and Scheucher · theorem 1, §4.1 and figure 5"
+        ]
+      ]
+    },
+    "next": {
+      "record": "EP-107",
+      "title": "Do 33 points always contain a convex heptagon?",
+      "text": "Here other points may lie inside the seven-sided polygon. Baek and Balko proved the 33-point result for a structured family called decomposable sets. A later preprint uses triple orientations to eliminate further specified families. The remaining task is to cover arbitrary configurations.",
+      "sources": [
+        [
+          "https://drops.dagstuhl.de/storage/00lipics/lipics-vol332-socg2025/LIPIcs.SoCG.2025.13/LIPIcs.SoCG.2025.13.pdf#page=5",
+          "Baek and Balko · §2.3, theorem 8 and its corollary"
+        ],
+        [
+          "https://arxiv.org/abs/2512.24061",
+          "Dumitru · preprint, orientation certificates for restricted families"
+        ]
+      ]
+    },
+    "reviewedOn": "2026-11-27"
+  },
+  {
+    "id": "fermat-to-sums-of-cubes",
+    "field": "Number theory",
+    "title": "Using elliptic curves to rule out sums of two cubes",
+    "summary": "A method behind Fermat’s Last Theorem helped rule out solutions to a different equation for almost all integer exponents.",
+    "kind": "Technique adapted",
+    "from": {
+      "record": "landmark-fermat-last-theorem",
+      "title": "Turn a hypothetical solution into an elliptic curve",
+      "text": "In the proof of Fermat’s Last Theorem, a hypothetical counterexample gives a particular elliptic curve. Ribet’s level-lowering theorem and the modularity result proved by Wiles and Taylor–Wiles impose incompatible requirements on it. The contradiction rules out the counterexample.",
+      "sources": [
+        [
+          "https://annals.math.princeton.edu/1995/141-3/p01",
+          "Wiles · Modular elliptic curves and Fermat’s Last Theorem, introduction"
+        ]
+      ]
+    },
+    "idea": "Chen and Siksek used the same strategy on a different equation. Starting from a hypothetical solution to a³ + b³ = cⁿ, they used a Frey elliptic curve and modularity to restrict what that solution could look like. Building on Kraus’s work, they added arithmetic tests at auxiliary primes to eliminate possibilities the modular argument alone left standing.",
+    "result": {
+      "record": "OWR-4076-001",
+      "title": "For a density-one set of exponents, no primitive solution exists",
+      "text": "For a set of integers n ≥ 3 of natural density one, Chen and Siksek ruled out solutions in coprime, nonzero integers a, b and c. Density one means that the proportion of covered integer exponents up to N tends to one as N grows. Infinitely many exceptions can still fit outside a density-one set.",
+      "sources": [
+        [
+          "https://doi.org/10.1016/j.jalgebra.2009.03.010",
+          "Chen and Siksek · theorem 1 and §10, density of the covered exponents"
+        ]
+      ]
+    },
+    "next": {
+      "record": "OWR-4076-001",
+      "title": "Can every remaining exponent be ruled out?",
+      "text": "The full question asks for the same conclusion for every n ≥ 3. One place to look is at the restrictions a hypothetical solution must satisfy at once. Later work showed that a − b would have to have a prime factor exceeding a trillion. That further narrows the possibilities while leaving the all-exponent question open.",
+      "sources": [
+        [
+          "https://doi.org/10.4171/owr/2009/33",
+          "Oberwolfach report · generalized Fermat equation of signature (3,3,n)"
+        ],
+        [
+          "https://doi.org/10.1112/blms.70141",
+          "Bennett and Das · Gaps between cubes with perfect power sum, main result"
+        ]
+      ]
+    },
+    "reviewedOn": "2026-11-27"
+  }
+]

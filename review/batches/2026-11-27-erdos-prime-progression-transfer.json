@@ -1,0 +1,35 @@
+{
+  "date": "2026-11-27",
+  "source": "https://www.erdosproblems.com/219",
+  "reviews": [
+    {
+      "id": "EP-219",
+      "fingerprint": "b34a5cb27abd55be5345ccfb8f8c6e49338be1b654afc0b5b43bbd3bc32f73da",
+      "status": "checked",
+      "locator": "Erdős Problem 219, solution credit [GrTa08]. Green and Tao, arXiv:math/0404188v6, §2, Theorem 3.5 (pp. 9–10), and §9.",
+      "note": "The authors identify Szemerédi’s theorem as an input and use a sieve majorant to transfer it to the primes. Problem 139 is the dense-set theorem. Problem 141 additionally requires consecutive primes and remains an open question."
+    }
+  ],
+  "connections": [
+    {
+      "a": "EP-139",
+      "b": "EP-219",
+      "type": "Proof transfer",
+      "detail": "Szemerédi proved that any set of integers with positive upper density contains arbitrarily long arithmetic progressions. The primes have density zero. Green and Tao used a sieve weight to give the primes a denser setting where they could transfer Szemerédi’s counting argument. This proved that the primes contain arbitrarily long arithmetic progressions.",
+      "sources": [
+        {
+          "title": "Green and Tao, Theorem 3.5 (pp. 9–10) and §9",
+          "url": "https://arxiv.org/pdf/math/0404188#page=9"
+        },
+        {
+          "title": "Erdős Problem 219 · Progressions of primes",
+          "url": "https://www.erdosproblems.com/219"
+        },
+        {
+          "title": "Erdős Problem 139 · Progressions in dense sets",
+          "url": "https://www.erdosproblems.com/139"
+        }
+      ]
+    }
+  ]
+}

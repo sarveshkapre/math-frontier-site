@@ -1,0 +1,545 @@
+{
+  "date": "2026-11-26",
+  "source": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf",
+  "edition": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf",
+  "reviews": [
+    {
+      "id": "AMR-103-0001",
+      "fingerprint": "c71567d03f47278711f667c30467cc62495fc1d1fb565e99a6f3188e1573d67a",
+      "status": "checked",
+      "locator": "Problem 1.1, PDF pp. 9",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-103-0002",
+      "fingerprint": "4dd203e1c09d55422d540a5ebd71f0e7ab9e2c6ad87097eb6f93a591463db6ca",
+      "status": "checked",
+      "locator": "Problem 1.2, PDF pp. 10",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-103-0003",
+      "fingerprint": "78e27d19ac165d9123a77b92c3c2321d19c936b4036feda765937bd034684053",
+      "status": "checked",
+      "locator": "Problem 1.3, PDF pp. 10–11",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-103-0004",
+      "fingerprint": "ba010165fefbd76e1679ed03e7a6d42efdcc5b9a2a73562f93a98be7197a670f",
+      "status": "checked",
+      "locator": "Problem 1.4, PDF pp. 11–12",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-103-0005",
+      "fingerprint": "ca235cb3c3389ab3fe6e98db677f9496c3c1394c625f886adf12ea393733d7de",
+      "status": "checked",
+      "locator": "Problem 1.5, PDF pp. 12",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-103-0006",
+      "fingerprint": "95a50854ae20a6c3fbb3c58a65ce700e12af6885c93f185a6fd49abd25eefae3",
+      "status": "checked",
+      "locator": "Problem 1.6, PDF pp. 12",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-103-0007",
+      "fingerprint": "203d0656b627dc2848dd63f3bb1b330333a486d98f54a9cfabd4b9efd9ebe6c2",
+      "status": "checked",
+      "locator": "Problem 1.7, PDF pp. 13",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-103-0008",
+      "fingerprint": "8547139d190bb23676e2ea6c85836bf150f42e753c3b073e2bb69b31907e8b17",
+      "status": "checked",
+      "locator": "Problem 1.8, PDF pp. 13",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-103-0009",
+      "fingerprint": "4300d8eff1b88a0dd96a97a58f2cbab433128c632c3bb7aec7ce96d5ba9e3201",
+      "status": "checked",
+      "locator": "Problem 1.9, PDF pp. 14–15",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-103-0010",
+      "fingerprint": "b2e777823c4fa3154cc7fe5cabe453c5d2309cf7b35700f85a04c7aea2010c6f",
+      "status": "checked",
+      "locator": "Problem 1.10, PDF pp. 15–17",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-103-0011",
+      "fingerprint": "05c48bbcc99fde55ddbcf06da32197e72d5b04fee3a8b0cefe3a13bdb0f4f072",
+      "status": "checked",
+      "locator": "Problem 1.11, PDF pp. 18",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-103-0012",
+      "fingerprint": "ab053c6c2d172db659c0e38216fcd971bc942d325a04da99f6b0dd6bfdeab433",
+      "status": "checked",
+      "locator": "Problem 1.12, PDF pp. 18",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-103-0013",
+      "fingerprint": "4c0d51df18e3ceb999c3c8515f6323ea0e0f3d7a0e4246fbd70ffd414c56a172",
+      "status": "checked",
+      "locator": "Problem 1.13, PDF pp. 19",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-103-0014",
+      "fingerprint": "6b33b35d885d8f5c151b914e6739bcd9149923b523839e16c7f803a25a40ab03",
+      "status": "checked",
+      "locator": "Problem 1.14, PDF pp. 19",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-103-0015",
+      "fingerprint": "20e7ce91c9ebf3f0400990b06abbaa5d55ebe89dac64e12f119e842084a71f71",
+      "status": "checked",
+      "locator": "Problem 1.15, PDF pp. 19–20",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-103-0016",
+      "fingerprint": "38fb35479c0f5997f445e31625ac0b45ae6b76f1437bde9eca0e3e3b35859225",
+      "status": "checked",
+      "locator": "Problem 1.16, PDF pp. 20",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-103-0017",
+      "fingerprint": "1afe4de83b5cc7a621aadedadc7ed16a40ae6d0711c457f5ee8b91619d9c8c1a",
+      "status": "checked",
+      "locator": "Problem 1.17, PDF pp. 20",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-103-0018",
+      "fingerprint": "ffd205b6c622d621aa8d45054cee0ef36813bfce690df7ebf79b91d49e61cb73",
+      "status": "checked",
+      "locator": "Problem 1.18, PDF pp. 20–21",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-103-0019",
+      "fingerprint": "fbbb6cddf2cb1c7bdca553a3d98b89bec8adc6fa48e21613084db82741a00025",
+      "status": "checked",
+      "locator": "Conjecture 1.19, PDF pp. 21–24",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-103-0021",
+      "fingerprint": "3ad2a7145239dbbd7efe37461c2cdc2fe54e6f081467fcfc0524170e3f6147c6",
+      "status": "checked",
+      "locator": "Conjecture 1.21, PDF pp. 24–25",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-103-0022",
+      "fingerprint": "f21efb8c5f913af0ffb337875741df416e823ffd8e8f5ae16d62c3d24f89d181",
+      "status": "checked",
+      "locator": "Problem 1.22, PDF pp. 25",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-103-0031",
+      "fingerprint": "da6971e95937534771778447384b494f5dd8f581838a7e8c70408126e7b55657",
+      "status": "checked",
+      "locator": "Problem 2.9, PDF pp. 31",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-103-0032",
+      "fingerprint": "5ba7c63116409af4bb43331b36b15f7b3c90e5eb3922b4107293430bd6e869f2",
+      "status": "checked",
+      "locator": "Problem 2.10, PDF pp. 31–32",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-103-0033",
+      "fingerprint": "2b02727bbb391eea34aa235eca86143cc0f936b738701f58b07716e0bd333ec8",
+      "status": "checked",
+      "locator": "Conjecture 2.11, PDF pp. 33",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-103-0034",
+      "fingerprint": "8070b1ff9ec74e9ded02baadb2cb72a3ee1fec6d8a37eaa01f13fdbd57e343a1",
+      "status": "checked",
+      "locator": "Problem 2.12, PDF pp. 33–36",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-103-0035",
+      "fingerprint": "82eb24329597ebe2d485e0d60ccf8c0fe69c8f0f454336d8f2d4d4b30f9d79b8",
+      "status": "checked",
+      "locator": "Question 2.13, PDF pp. 36",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-103-0036",
+      "fingerprint": "a0db6508a96f2aba3abdf360c728fbca0673e284f8b88543b596333b247812e1",
+      "status": "checked",
+      "locator": "Problem 2.14, PDF pp. 37",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-103-0037",
+      "fingerprint": "37ce3b84789488f0629065bf241de0f4cbafb379f15aa9b7976c243110394110",
+      "status": "checked",
+      "locator": "Problem 2.15, PDF pp. 37–39",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-103-0040",
+      "fingerprint": "c4aa0d817f8a7ce2107fcda720e089a90c2eece9e84434b8beb18f986434759b",
+      "status": "checked",
+      "locator": "Problem 2.18, PDF pp. 41",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-103-0041",
+      "fingerprint": "c37e03646e226620324b96a5f3148f88310747c2bfa6bde2fa4771e976e16c2b",
+      "status": "checked",
+      "locator": "Problem 2.19, PDF pp. 43",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-103-0042",
+      "fingerprint": "020f7565af17f8d850e342c9505a0ee49d6e7b6957b582eb5753eb2fa01a6ac6",
+      "status": "checked",
+      "locator": "Problem 2.20, PDF pp. 44–45",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-103-0043",
+      "fingerprint": "b32af97b114bcab3b500e6b766eecf60a18370695942a0059cf61c269584ffca",
+      "status": "checked",
+      "locator": "Conjecture 2.21, PDF pp. 46",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-103-0044",
+      "fingerprint": "a1bdbd932500e9ce318605ff95cc12edfb5bef9c25d2b9b477ce51ee509a8b29",
+      "status": "checked",
+      "locator": "Conjecture 2.22, PDF pp. 47",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-103-0046",
+      "fingerprint": "3856f93e1be86d82579cd0f184af286f2eb64a93c1f44dd11f47786749d02aa6",
+      "status": "checked",
+      "locator": "Conjecture 2.24, PDF pp. 47",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-103-0047",
+      "fingerprint": "af3c4d446081a7118e10d9755d8d65dc45c0e5324a6d427aabbb715f62d4d9b3",
+      "status": "checked",
+      "locator": "Problem 2.25, PDF pp. 48",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-103-0048",
+      "fingerprint": "423e15aff6828bfcda9684c5f45164f93202f8601b4852685397423a8e9b5f6c",
+      "status": "checked",
+      "locator": "Problem 2.26, PDF pp. 49",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-103-0049",
+      "fingerprint": "4b5de43dd948a6d5dca1c24258d74df9ad221df35b891cabb89d152f2aa374ed",
+      "status": "checked",
+      "locator": "Problem 2.27, PDF pp. 50",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-103-0050",
+      "fingerprint": "9a98804c2bc9e665bbca1702226b9978dff318505a04095ea1c7e7c7525b2458",
+      "status": "checked",
+      "locator": "Problem 2.28, PDF pp. 51",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-103-0055",
+      "fingerprint": "98915f2e577840ac6dd361a8579ef39d58215484a4832b0f65b3cd031b03864d",
+      "status": "checked",
+      "locator": "Problem 3.5, PDF pp. 53",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-103-0058",
+      "fingerprint": "2c1ee9be31441061fb009d0486dfd3df22ccc5541cc2da8805ea3fc2a1e03d23",
+      "status": "checked",
+      "locator": "Conjecture 3.8, PDF pp. 55",
+      "note": "Read the numbered entry and its surrounding remarks in the original monograph. The supported relationship is recorded in this batch."
+    }
+  ],
+  "connections": [
+    {
+      "a": "AMR-103-0003",
+      "b": "AMR-103-0005",
+      "type": "Roots-of-unity topological specialization",
+      "detail": "Problem 1.3 asks for a three-dimensional topological interpretation of the Jones polynomial. Its discussion identifies special values with homology of branched covers, and Problem 1.5 isolates the general roots-of-unity question by asking for a relationship with branched cyclic coverings of the knot.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=10",
+          "title": "Ohtsuki (ed.) · Problem 1.3 and special-value interpretations (PDF pp. 10–11)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=12",
+          "title": "Ohtsuki (ed.) · Problem 1.5 (PDF p. 12)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0003",
+      "b": "AMR-103-0007",
+      "type": "Intrinsic homological realization",
+      "detail": "Problem 1.3 seeks a three-dimensional topological interpretation of the Jones polynomial. Problem 1.7 proposes a concrete intrinsic realization through homology of local systems, asking whether a configuration-space calculation can be made directly in the knot complement.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=10",
+          "title": "Ohtsuki (ed.) · Problem 1.3 (PDF p. 10)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=13",
+          "title": "Ohtsuki (ed.) · Problem 1.7 and knot-complement formulation (PDF p. 13)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0004",
+      "b": "AMR-103-0011",
+      "type": "Categorification route to polynomiality",
+      "detail": "Problem 1.4 asks for a structural explanation of why the Jones invariant is a Laurent polynomial. Its remarks say that a polynomial should arise as a character and explicitly identify this viewpoint with categorification; Problem 1.11 then asks to understand Khovanov homology, whose Euler characteristic is the Jones polynomial.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=11",
+          "title": "Ohtsuki (ed.) · Problem 1.4 and categorification discussion (PDF pp. 11–12)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=18",
+          "title": "Ohtsuki (ed.) · Problem 1.11 (PDF p. 18)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0005",
+      "b": "AMR-103-0006",
+      "type": "Parallel q-interpretation questions",
+      "detail": "Problem 1.5 relates Jones values at roots of unity to branched cyclic covers, while Problem 1.6 asks for a relation to point counts over finite fields. The source explicitly groups them as two manifestations of the recurring parameter q across topology, deformation theory, and finite fields.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=12",
+          "title": "Ohtsuki (ed.) · Problems 1.5–1.6 and the “key of q” remark (PDF p. 12)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0010",
+      "b": "AMR-103-0019",
+      "type": "First-term shadow of the volume conjecture",
+      "detail": "Problem 1.10 asks how hyperbolic volume correlates with log|V_K(-1)| and its degree-normalized form. The source explicitly says that log|V_K(-1)| is one of the first terms of the colored-Jones asymptotic expansion appearing in Conjecture 1.19.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=15",
+          "title": "Ohtsuki (ed.) · Problem 1.10 and volume-conjecture cross-reference (PDF pp. 15–16)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=21",
+          "title": "Ohtsuki (ed.) · Conjecture 1.19 (PDF p. 21)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0011",
+      "b": "AMR-103-0012",
+      "type": "Generalization beyond the Jones polynomial",
+      "detail": "Problem 1.11 asks to understand Khovanov’s categorification of the Jones polynomial. The immediately following Problem 1.12 broadens the program to categorifications of other knot polynomials, with the remarks giving the Alexander polynomial as an example.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=18",
+          "title": "Ohtsuki (ed.) · Problems 1.11–1.12 (PDF p. 18)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0016",
+      "b": "AMR-103-0018",
+      "type": "Comparison transfers degree bounds",
+      "detail": "Problem 1.16 conjectures, for alternating links, that the minimum HOMFLY l-degree dominates the minimum Kauffman a-degree. Problem 1.18 asks whether that Kauffman degree is bounded by 1−χ(L), and its discussion explains that replacing the HOMFLY degree by the Kauffman degree strengthens Morton’s genus-bound problem; the comparison in 1.16 is the bridge between the two formulations.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=20",
+          "title": "Ohtsuki (ed.) · Problem 1.16 and cross-reference (PDF p. 20)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=21",
+          "title": "Ohtsuki (ed.) · Problem 1.18 and comparison with Morton’s bound (PDF p. 21)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0019",
+      "b": "AMR-103-0021",
+      "type": "Complexification of the volume conjecture",
+      "detail": "Conjecture 1.19 recovers simplicial or hyperbolic volume from the exponential growth of colored Jones invariants. The source explicitly introduces Conjecture 1.21 as its complexification: the real-volume term is paired with the Chern–Simons invariant after choosing a logarithm branch.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=21",
+          "title": "Ohtsuki (ed.) · Conjecture 1.19 (PDF pp. 21–24)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=24",
+          "title": "Ohtsuki (ed.) · Conjecture 1.21 and stated complexification (PDF p. 24)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0021",
+      "b": "AMR-103-0022",
+      "type": "Non-hyperbolic torus-knot test case",
+      "detail": "Conjecture 1.21 gives the complex volume formula for hyperbolic links and notes that a non-hyperbolic version needs an appropriate Chern–Simons definition. Problem 1.22 isolates torus knots as a concrete non-hyperbolic case, asking for both that definition and the matching colored-Jones limit.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=25",
+          "title": "Ohtsuki (ed.) · non-hyperbolic remark and Problem 1.22 (PDF p. 25)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0019",
+      "b": "TOP-002",
+      "type": "Survey formulation of the same conjecture",
+      "detail": "The catalog landmark states the Volume Conjecture relating colored-Jones asymptotics to hyperbolic volume. Conjecture 1.19 in Ohtsuki’s problem collection records the same statement in simplicial-volume form, with v₃ converting simplicial volume to hyperbolic volume for hyperbolic knot complements.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=21",
+          "title": "Ohtsuki (ed.) · Conjecture 1.19, the Volume Conjecture (PDF p. 21)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0032",
+      "b": "AMR-103-0033",
+      "type": "Sharp boundary for the v3 coordinate",
+      "detail": "Problem 2.10 asks for the normalized region of pairs (v₂(K)/n²,v₃(K)/n³) for knots with n-crossing diagrams. Conjecture 2.11 supplies a proposed sharp crossing-number bound for |v₃|, explicitly replacing the weaker bound used to enclose that region; equality is attained by (2,n) torus knots.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=31",
+          "title": "Ohtsuki (ed.) · Problem 2.10 and experimental region (PDF pp. 31–32)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=33",
+          "title": "Ohtsuki (ed.) · Conjecture 2.11 (PDF p. 33)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0034",
+      "b": "AMR-103-0037",
+      "type": "Oriented-arrow-diagram analogue",
+      "detail": "Problem 2.12 asks for dimensions of the ordinary connected Jacobi-diagram spaces dual to primitive Vassiliev invariants. Problem 2.15 asks the corresponding dimension questions for oriented arrow-diagram spaces governing virtual-knot finite-type invariants, and the source emphasizes that the circle and interval dimensions now differ from the unoriented case.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=33",
+          "title": "Ohtsuki (ed.) · Problem 2.12 (PDF pp. 33–36)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=37",
+          "title": "Ohtsuki (ed.) · Problem 2.15 (PDF pp. 37–39)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0040",
+      "b": "AMR-103-0042",
+      "type": "Doubled-delta and loop-move specialization",
+      "detail": "Problem 2.18 asks generally for graded finite-type spaces arising from local moves, explicitly including delta moves. Problem 2.20 specializes the program to doubled-delta moves on knots and loop moves on knot–homology-sphere pairs, and also asks for the image of the natural map between those two filtrations.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=41",
+          "title": "Ohtsuki (ed.) · Problem 2.18 (PDF p. 41)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=44",
+          "title": "Ohtsuki (ed.) · Problem 2.20 (PDF p. 44)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0042",
+      "b": "AMR-103-0048",
+      "type": "Equivalence-class counterpart to loop graded spaces",
+      "detail": "Problem 2.20 asks for the graded spaces of loop finite-type invariants and doubled-delta invariants. Problem 2.26 asks for the corresponding graded abelian group under homology-loop equivalence; its remarks state that this equivalence is exactly the Goussarov–Habiro theory classified by loop finite-type invariants and explicitly refer back to Problem 2.20.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=44",
+          "title": "Ohtsuki (ed.) · Problem 2.20 (PDF pp. 44–45)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=49",
+          "title": "Ohtsuki (ed.) · Problem 2.26 and reference to 2.20 (PDF p. 49)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0044",
+      "b": "AMR-103-0024",
+      "type": "Torsion-freeness reduction input",
+      "detail": "Conjecture 2.22 asserts that the natural map from connected integral Jacobi diagrams to the graded group of knots modulo successive C_d-equivalences is an isomorphism. The source says this may be reduced to Conjecture 2.2, which asserts torsion-freeness of the integral diagram algebra, together with the intervening torsion-free quotient conjecture.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=47",
+          "title": "Ohtsuki (ed.) · Conjecture 2.22 and reduction (PDF p. 47)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=28",
+          "title": "Ohtsuki (ed.) · Conjecture 2.2 (PDF p. 28)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0046",
+      "b": "AMR-103-0047",
+      "type": "Virtual-knot extension of the finite-type equivalence program",
+      "detail": "Conjecture 2.24 characterizes C_d-equivalence of string links by agreement of all lower-degree finite-type invariants. Problem 2.25 asks to build the analogous Goussarov–Habiro theory for virtual knots by defining extensions of C_d-moves whose graded equivalence classes induce virtual-knot finite-type invariants.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=47",
+          "title": "Ohtsuki (ed.) · Conjecture 2.24 (PDF p. 47)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=48",
+          "title": "Ohtsuki (ed.) · Problem 2.25 (PDF p. 48)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0058",
+      "b": "AMR-103-0038",
+      "type": "Explicit computation through the conjectured map",
+      "detail": "Conjecture 2.16 proposes that the symmetrizing maps from ordinary chord diagrams into oriented arrow diagrams are injective. Conjecture 3.8 then uses that same map ι to give an explicit arrow-diagram formula for the Kontsevich invariant of the unknot, making it a concrete computation inside the proposed embedding.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=39",
+          "title": "Ohtsuki (ed.) · Conjecture 2.16 defining ι (PDF pp. 39–40)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=55",
+          "title": "Ohtsuki (ed.) · Conjecture 3.8 using ι (PDF p. 55)"
+        }
+      ]
+    }
+  ]
+}

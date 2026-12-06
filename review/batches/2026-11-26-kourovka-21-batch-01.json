@@ -1,0 +1,349 @@
+{
+  "date": "2026-11-26",
+  "source": "https://arxiv.org/abs/1401.0300",
+  "edition": "https://arxiv.org/pdf/1401.0300",
+  "reviews": [
+    {
+      "id": "KOU-21.1",
+      "fingerprint": "3592caa6c478d4d1f5a71ce65df1145edb6c481b9a42a2f0303640519c2a0b01",
+      "status": "checked",
+      "locator": "Problem 21.1, PDF p. 178",
+      "note": "Read both questions about uniform gaps for twisted norm-one sets and the Hughes–Thompson hypothesis. No distinct live endpoint was supported."
+    },
+    {
+      "id": "KOU-21.10",
+      "fingerprint": "6eb241f349d1e25c974979f80dcfe3e86ab068f2796f70fc22ec599b078132fb",
+      "status": "checked",
+      "locator": "Problem 21.10, PDF p. 179",
+      "note": "Read the just-finite-presentation question, balanced-presentation remark, and the source's 2026 affirmative update. No separate catalog statement was supported."
+    },
+    {
+      "id": "KOU-21.100",
+      "fingerprint": "c2a7ebe94604cd6e497325fefaaa8d329abeb7709534e58af1c526bf38e9108d",
+      "status": "checked",
+      "locator": "Problem 21.100, PDF p. 194",
+      "note": "Read the coprime-action character-count question and its proposed Glauberman–Isaacs criterion, including the source's unverified counterclaim. No distinct endpoint was supported."
+    },
+    {
+      "id": "KOU-21.101",
+      "fingerprint": "80563e84e1b984e22c8434b9ed520b0385a1c31a11a8315d0756c37c28f63426",
+      "status": "checked",
+      "locator": "Problem 21.101, PDF p. 194",
+      "note": "Read the rank-three regular-polytope classification for finite almost simple groups. Its stated extension of solved Problem 7.30 is already represented in the catalog, so no duplicate edge was added."
+    },
+    {
+      "id": "KOU-21.102",
+      "fingerprint": "647537b854add66754f66b340f82c5928d1b371b3ee178ae1cbc7fcb7f6b4f97",
+      "status": "checked",
+      "locator": "Problem 21.102, PDF p. 194",
+      "note": "Read the limit and integrality question for growth of free groups in a finitely generated variety. No distinct live endpoint was supported."
+    },
+    {
+      "id": "KOU-21.103",
+      "fingerprint": "47ac1a860fb8ca312ba6de2a4a142282fa056758bdbf57b40ab2aba4038419bc",
+      "status": "checked",
+      "locator": "Problem 21.103, PDF p. 194",
+      "note": "Read the arbitrary-product question for Raikov-complete minimal topological groups and the known centre-free case. No distinct endpoint was supported."
+    },
+    {
+      "id": "KOU-21.104",
+      "fingerprint": "5ab0ae4ad053c8abee0b22c120eaf2367097fd9fb33d9407e39be4e37c07aee1",
+      "status": "checked",
+      "locator": "Problem 21.104, PDF p. 194",
+      "note": "Read the Engel-type iterated-identity conjecture for finitely generated branch groups and the proved commutator-word case. No precise implication to another live statement was established."
+    },
+    {
+      "id": "KOU-21.105",
+      "fingerprint": "2021fae5b82495a38cd8675bb44e105cf1f69c976ebeaf7e1d0f0f88435f29e0",
+      "status": "checked",
+      "locator": "Problem 21.105, PDF p. 195",
+      "note": "Read the word-conciseness question for residually finite groups. Its logical generalization to first-order formulas in Problem 21.106 is already represented in the catalog."
+    },
+    {
+      "id": "KOU-21.106",
+      "fingerprint": "eb9396e6c030031a10e534ed957bae5258476ef8269874de54f40e466a39be74",
+      "status": "checked",
+      "locator": "Problem 21.106, PDF p. 195",
+      "note": "Read the formula-conciseness generalization and the source's 2026 negative update. The existing 21.105–21.106 edge already records the precise generalization."
+    },
+    {
+      "id": "KOU-21.107",
+      "fingerprint": "304da7f6e44a081d93a71012e2ea39c98ce5416f4e114223de33a20b805787b4",
+      "status": "checked",
+      "locator": "Problem 21.107, PDF p. 195",
+      "note": "Read the expansive-sequence question for countable groups and followed its explicit comparison to Problem 15.80. The surviving countable restriction is recorded below."
+    },
+    {
+      "id": "KOU-21.108",
+      "fingerprint": "1f26c75b4d29398e449f1274a2e0bd7b80adfc6e38da9421d4b298545c308a92",
+      "status": "checked",
+      "locator": "Problem 21.108, PDF p. 195",
+      "note": "Read the proposed constant-four bound comparing prime divisors of |G| with those in an irreducible character codegree. The reference to 20.78 supplies notation, not a stated implication."
+    },
+    {
+      "id": "KOU-21.109",
+      "fingerprint": "2a64a07b47912fa73bf027aaecbb9767af12a891ce59e6cf600f8a635ea515c9",
+      "status": "checked",
+      "locator": "Problem 21.109, PDF p. 195",
+      "note": "Read the codegree-count bound on derived length and the known Fitting-height estimate. No precise relationship to another numbered statement was established."
+    },
+    {
+      "id": "KOU-21.11",
+      "fingerprint": "3a627fb28a71b8f5fd51b9b773a7d3e4d87159fd10ce78ae8585d432c7990048",
+      "status": "checked",
+      "locator": "Problem 21.11, PDF p. 180",
+      "note": "Read both ultraproduct-image questions and the permutation-group obstruction. The conditional route through Problem 21.12 is recorded below."
+    },
+    {
+      "id": "KOU-21.110",
+      "fingerprint": "75e8a36d49f785c13c8e8b23e58991309f62a5517cb2ec81c48183b42618930f",
+      "status": "checked",
+      "locator": "Problem 21.110, PDF p. 195",
+      "note": "Read the five-conjugate conjecture and extremal α(x) problem for exceptional simple groups. No precise implication to another live statement was supported."
+    },
+    {
+      "id": "KOU-21.111",
+      "fingerprint": "62fd1ecec32195379946babcc8ec08e6e6a733121a8941eb5ede3df08253fe0a",
+      "status": "checked",
+      "locator": "Problem 21.111, PDF p. 196",
+      "note": "Read the classification and odd-order questions for τ-automorphisms. Shared use of automorphism conjugates with Problem 21.110 does not establish an implication."
+    },
+    {
+      "id": "KOU-21.112",
+      "fingerprint": "54707763b78dd2e826abae553c7873f7961cfa8811681840a037c072054384c1",
+      "status": "checked",
+      "locator": "Problem 21.112, PDF p. 196",
+      "note": "Read the extremal Baer–Suzuki-width questions for complete classes of fixed symmetric boundary. No distinct live endpoint was supported."
+    },
+    {
+      "id": "KOU-21.113",
+      "fingerprint": "8f6fb8716d310b1e5a586036931660a80cc319a05d5915c296c1f1098ad78129",
+      "status": "checked",
+      "locator": "Problem 21.113, PDF p. 196",
+      "note": "Read the character and projective-module questions for Ψ_{p,G}, including the symmetric-group case. No distinct endpoint was supported."
+    },
+    {
+      "id": "KOU-21.114",
+      "fingerprint": "563893493d72eb3a4c1ca91ff32c96a0c7112f6aeacd0aade861bbdd46e2ebb9",
+      "status": "checked",
+      "locator": "Problem 21.114, PDF p. 196",
+      "note": "Read the bounded-derived-length question for weakly ab-maximal groups and the direct-product reduction to p-groups. No distinct endpoint was supported."
+    },
+    {
+      "id": "KOU-21.115",
+      "fingerprint": "df3450ebca94b2a140cec42f08d855722f664d87e1904e911683b4a5bc3d6222",
+      "status": "checked",
+      "locator": "Problem 21.115, PDF pp. 196–197",
+      "note": "Read the coset-union complement bound, special cases, and the source's 2026 affirmative update. No distinct live endpoint was supported."
+    },
+    {
+      "id": "KOU-21.116",
+      "fingerprint": "7d03641e2ebad88cdfbfe51bdfe9a0b1e6b1cf5ce5540e5fedaab9f130ae150f",
+      "status": "checked",
+      "locator": "Problem 21.116, PDF p. 197",
+      "note": "Read the bounded-acyclicity question for branch groups. No precise relationship to another numbered statement was established."
+    },
+    {
+      "id": "KOU-21.117",
+      "fingerprint": "3c956ba87318c2f33b7ea326d77832fcd80d1b00a427f22f3a45be286a3b242a",
+      "status": "checked",
+      "locator": "Problem 21.117, PDF p. 197",
+      "note": "Read the simple and hereditarily just-infinite nonuniform-growth existence questions and the source's Thompson-group update. Both clauses share one catalog statement, so no pair was created."
+    },
+    {
+      "id": "KOU-21.118",
+      "fingerprint": "bea2706d5b29ca04264f8a57131dcb4b101aee0a5b34bccaa65eeb18fc5b1cff",
+      "status": "checked",
+      "locator": "Problem 21.118, PDF p. 197",
+      "note": "Read the quotient-of-residually-finite-by-amenable question. No distinct endpoint was supported."
+    },
+    {
+      "id": "KOU-21.119",
+      "fingerprint": "b5111678abbe449a6de145406bb622c7b162e992be38be9c2e2bbbd31ec2273e",
+      "status": "checked",
+      "locator": "Problem 21.119, PDF p. 197",
+      "note": "Read the construction problem for finite-index subgroups with kernels of exactly successive finiteness types. No distinct endpoint was supported."
+    },
+    {
+      "id": "KOU-21.12",
+      "fingerprint": "ec287848d7732a1c858bd6067e8471cf7375c6aa7e6570d3674f411fd7c11af2",
+      "status": "checked",
+      "locator": "Problem 21.12, PDF p. 180",
+      "note": "Read the local-to-global ultraproduct-image question, its stated implication for both parts of 21.11, and the source's negative resolution. The conditional relationship is recorded below."
+    },
+    {
+      "id": "KOU-21.120",
+      "fingerprint": "47580978616668462579468deb7320b9b8ae015e80f59826fe3d8565da1506c5",
+      "status": "checked",
+      "locator": "Problem 21.120, PDF p. 197",
+      "note": "Read both finite-axiomatizability questions for strictly finitely presented and free pro-p groups. No separate catalog endpoint was supported."
+    },
+    {
+      "id": "KOU-21.121",
+      "fingerprint": "5c076774073803d081d26778984abac36efd7298eae44e1d697bdc8817db8853",
+      "status": "checked",
+      "locator": "Problem 21.121, PDF p. 197",
+      "note": "Read the attainment and universal-three-bound questions for p-Jordan exponents, including the source's negative update for attainment. No distinct endpoint was supported."
+    },
+    {
+      "id": "KOU-21.122",
+      "fingerprint": "64fe1aa4017cd45c248d33c7ee1793b1ab0cd5f35c9a3f7848653039ff59f3dd",
+      "status": "checked",
+      "locator": "Problem 21.122, PDF pp. 197–198",
+      "note": "Read the finite-or-continuum dichotomy for word values in profinite groups and the known cases. No precise relationship to the conciseness problems was stated."
+    },
+    {
+      "id": "KOU-21.123",
+      "fingerprint": "a045d2e31ba23fa66785ed7e6115df7305b6199be67e2ae9331f47a79b33c5d9",
+      "status": "checked",
+      "locator": "Problem 21.123, PDF p. 198",
+      "note": "Read the extended pre-Lie-ring construction question and its consequences for braces and Yang–Baxter solutions. No distinct endpoint was supported."
+    },
+    {
+      "id": "KOU-21.124",
+      "fingerprint": "5b2ae6dd1dfa12e1568a473078afb8f78f04a583a04d1b438b66a77e5b624c8c",
+      "status": "checked",
+      "locator": "Problem 21.124, PDF p. 198",
+      "note": "Read the virtual-specialness and virtual-RAAG-embedding questions for CAT(0) free-by-cyclic groups. The adjacent Problem 21.125 lacks the CAT(0) hypothesis, so the source does not justify a specialization edge."
+    },
+    {
+      "id": "KOU-21.125",
+      "fingerprint": "353f63f42d4fcffe8aff3ae2420ad156c64bf4055e063a5c27d5b8190fb61d41",
+      "status": "checked",
+      "locator": "Problem 21.125, PDF p. 198",
+      "note": "Read the virtual-specialness questions for maximally polynomially growing free-by-cyclic groups and Hydra groups. No precise implication to another statement was established."
+    },
+    {
+      "id": "KOU-21.126",
+      "fingerprint": "5604c1ca9d0e4866bbd515d1e9faeabbadeb7d01c13b6c69338c46c1b45e554c",
+      "status": "checked",
+      "locator": "Problem 21.126, PDF p. 198",
+      "note": "Read the Dehn-function realization question for finitely presented RAAG subgroups and the known CAT(0) comparison. No distinct endpoint was supported."
+    },
+    {
+      "id": "KOU-21.127",
+      "fingerprint": "28b0f89011ac48d0e8f5ea053cdcbf7375327160962dc12c80b3aff8c0195051",
+      "status": "checked",
+      "locator": "Problem 21.127, PDF p. 198",
+      "note": "Read the rationality question for stable commutator length in RAAGs and the free-group theorem. No distinct endpoint was supported."
+    },
+    {
+      "id": "KOU-21.128",
+      "fingerprint": "c60582509620ab5020406c99659358f2c775b90e1af4e7153e07a0eada95cece",
+      "status": "checked",
+      "locator": "Problem 21.128, PDF p. 198",
+      "note": "Read the commensurability question for the spherical Artin groups A[F₄] and A[H₄]. The source does not state that this pair satisfies the quasi-isometry hypothesis of 21.129, so no edge was added."
+    },
+    {
+      "id": "KOU-21.129",
+      "fingerprint": "9743f49feb241ab31c9bea44418609c1b33aec55f19694c58d5b801a5bd1d0b5",
+      "status": "checked",
+      "locator": "Problem 21.129, PDF p. 198",
+      "note": "Read the quasi-isometry-implies-commensurability question for spherical-type Artin groups and the RAAG countercomparison. No precise endpoint implication was established."
+    },
+    {
+      "id": "KOU-21.13",
+      "fingerprint": "4f92669d905bcecf7913546432809f9b5ff934ab9b0dba604bcb50f26194eaa3",
+      "status": "checked",
+      "locator": "Problem 21.13, PDF p. 180",
+      "note": "Read the strengthened rank question for duals of subgroups of ℤ^ω. Its dependence on solved Problem 17.24 is already represented in the catalog."
+    },
+    {
+      "id": "KOU-21.130",
+      "fingerprint": "1ee2d17010543fa75d8a0a2d89d615c0cebb8493ef9b912a74b6e0c8ca1a765f",
+      "status": "checked",
+      "locator": "Problem 21.130, PDF pp. 198–199",
+      "note": "Read the cyclic ordering conjecture for distinct adjacent sums in odd-order finite abelian groups. No distinct endpoint was supported."
+    },
+    {
+      "id": "KOU-21.131",
+      "fingerprint": "5d25e31cb0f6c73c3c7b5bf13093d0c33ea19d91e6fd58cf696098f541c72a25",
+      "status": "checked",
+      "locator": "Problem 21.131, PDF p. 199",
+      "note": "Read the subquotient construction of an infinite AT-group from a Golod group. Its comparison to Problem 13.55 is already represented in the catalog."
+    },
+    {
+      "id": "KOU-21.132",
+      "fingerprint": "81f4a9ef72e26ec08f8c607f5fd3ee1a108ffae892e052a14177b7dd3e6fa0b8",
+      "status": "checked",
+      "locator": "Problem 21.132, PDF p. 199",
+      "note": "Read the construction target of a finitely generated residually finite p-group with finite nontrivial centre. The existing edge to the trivial-centre case and the additional infinite-centre boundary are accounted for below."
+    },
+    {
+      "id": "KOU-21.133",
+      "fingerprint": "b59efdb39f7279f018b9d2e5cd848e660cf30acdd013e2ee452f69f0bcc8a0fd",
+      "status": "checked",
+      "locator": "Problem 21.133, PDF p. 199",
+      "note": "Read the local-to-global question for subnormal abelian series over countable subgroups. No distinct endpoint was supported."
+    },
+    {
+      "id": "KOU-21.134",
+      "fingerprint": "58234f2d0894c8cf9020165e34cedf709c7273cd41e4047a686d17099e61be76",
+      "status": "checked",
+      "locator": "Problem 21.134, PDF p. 199",
+      "note": "Read both group-type recognition questions, the source's negative update, and the stated simple-group consequence of solved Problem 12.39. That precise relationship is recorded below."
+    }
+  ],
+  "connections": [
+    {
+      "a": "KOU-21.11",
+      "b": "KOU-21.12",
+      "type": "Conditional local-to-global route",
+      "detail": "Problem 21.11 asks whether two classes of groups are homomorphic images of nonprincipal ultraproducts. Problem 21.12 proposes a local-to-global criterion for such images and explicitly states that an affirmative answer would give positive answers to both parts of 21.11; the notebook now records that this proposed criterion is false.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1401.0300#page=180",
+          "title": "Kourovka Notebook · Problems 21.11–21.12 and the stated conditional implication (PDF p. 180)"
+        }
+      ]
+    },
+    {
+      "a": "KOU-21.107",
+      "b": "KOU-15.80",
+      "type": "Countable-group restriction after the general counterexample",
+      "detail": "Problem 15.80 asks whether any group partitionable into countably many dense sets has an expansive sequence; the notebook records counterexamples with uncountable underlying groups. Problem 21.107 repeats the question under the added hypothesis that G is countable, isolating the case not addressed by those counterexamples.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1401.0300#page=97",
+          "title": "Kourovka Notebook · Problem 15.80 and its counterexamples (PDF p. 97)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1401.0300#page=195",
+          "title": "Kourovka Notebook · countable restriction in Problem 21.107 (PDF p. 195)"
+        }
+      ]
+    },
+    {
+      "a": "KOU-21.132",
+      "b": "KOU-9.76",
+      "type": "Finite-centre boundary between known Golod constructions",
+      "detail": "Problem 9.76 notes known Golod groups with infinite centre. Problem 21.132, explicitly citing 9.76, asks the complementary construction for every prime p: a finitely generated residually finite p-group based on Golod's method whose centre is finite but nontrivial.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1401.0300#page=38",
+          "title": "Kourovka Notebook · Problem 9.76 and infinite-centre Golod groups (PDF p. 38)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1401.0300#page=199",
+          "title": "Kourovka Notebook · Problem 21.132, finite nontrivial centre (PDF p. 199)"
+        }
+      ]
+    },
+    {
+      "a": "KOU-21.134",
+      "b": "KOU-12.39",
+      "type": "Simple-group recognition base case",
+      "detail": "Problem 21.134(b) asks whether equality of the full type function—counts of solutions to xⁿ=1 for every n—forces a finite group to equal an almost simple comparison group. The source says the simple comparison-group case follows from solved Problem 12.39, because equality of type supplies equal order and the same element orders.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1401.0300#page=265",
+          "title": "Kourovka Notebook · solved Problem 12.39 (PDF p. 265)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1401.0300#page=199",
+          "title": "Kourovka Notebook · Problem 21.134 and the stated simple-group base case (PDF p. 199)"
+        }
+      ]
+    }
+  ]
+}

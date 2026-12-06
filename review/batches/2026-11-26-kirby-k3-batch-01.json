@@ -1,0 +1,533 @@
+{
+  "source": "https://aimath.org/pastworkshops/kirbylistrep.pdf",
+  "edition": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf",
+  "date": "2026-11-26",
+  "reviews": [
+    {
+      "id": "KP-1.1",
+      "fingerprint": "3f48ee76e9d2c99c9fdb72c314b50bb27f9a4c7b045bc8729856e4ea86287322",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.1, PDF pp. 12",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition. No distinct live catalog endpoint was supported beyond shared subject matter or historical numbering."
+    },
+    {
+      "id": "KP-1.10",
+      "fingerprint": "bec5321526fbbee7ef0a0a64f106e89762b6de14e25f588518df6dfe1d63d9a2",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.10, PDF pp. 19–20",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition; the supported relationship is recorded below with the exact implication, specialization, or comparison stated by the source."
+    },
+    {
+      "id": "KP-1.11",
+      "fingerprint": "8504c5591563b9e2a402d85ab25d34608d2e6c7a5f77892a2e0a22527854679b",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.11, PDF pp. 20–21",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition. No distinct live catalog endpoint was supported beyond shared subject matter or historical numbering."
+    },
+    {
+      "id": "KP-1.12",
+      "fingerprint": "fdba8dcb4308e3f2ccebf0426d93ccc6fffe06837c27a1ad274e231558266194",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.12, PDF pp. 21–23",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition. No distinct live catalog endpoint was supported beyond shared subject matter or historical numbering."
+    },
+    {
+      "id": "KP-1.13",
+      "fingerprint": "32395d18acc208611e331ce9b2bef96dbde3f4366cb5505e7c6c6047a683b0f8",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.13, PDF pp. 23–24",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition. No distinct live catalog endpoint was supported beyond shared subject matter or historical numbering."
+    },
+    {
+      "id": "KP-1.14",
+      "fingerprint": "12bdd8e9c70d3d7174c0033b147da99d6299eb7643f60090a96474be0022201c",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.14, PDF pp. 24",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition; the supported relationship is recorded below with the exact implication, specialization, or comparison stated by the source."
+    },
+    {
+      "id": "KP-1.15",
+      "fingerprint": "5348f043493d3da78244ada0a534ff8dbb4690ed1420d214f31e71cf382bcf4e",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.15, PDF pp. 24–25",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition; the supported relationship is recorded below with the exact implication, specialization, or comparison stated by the source."
+    },
+    {
+      "id": "KP-1.16",
+      "fingerprint": "d8234d924c324990e464778e01d8d0f1dd77ff8f892b4f5d308fb6ae30fab9f8",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.16, PDF pp. 25–26",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition; the supported relationship is recorded below with the exact implication, specialization, or comparison stated by the source."
+    },
+    {
+      "id": "KP-1.17",
+      "fingerprint": "cd844ea1105ec4f78076cfde740517f76651a5dfc07ada1f7a437d54aa5ec308",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.17, PDF pp. 26",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition; the supported relationship is recorded below with the exact implication, specialization, or comparison stated by the source."
+    },
+    {
+      "id": "KP-1.18",
+      "fingerprint": "1ce8627cd302e9008808ebbeb1d79f9205b1f5f3106fcc3c5fe193f94c0dafd9",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.18, PDF pp. 27–28",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition; the supported relationship is recorded below with the exact implication, specialization, or comparison stated by the source."
+    },
+    {
+      "id": "KP-1.28",
+      "fingerprint": "d83e5c439748650c037c4f525732790913574802844c086517fd4964562a0b55",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.28, PDF pp. 34",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition. No distinct live catalog endpoint was supported beyond shared subject matter or historical numbering."
+    },
+    {
+      "id": "KP-1.29",
+      "fingerprint": "2d9ebe784325574fdd893e54e4e233f2afa7f5ee80aad1861daa19925bffa3d5",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.29, PDF pp. 35",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition; the supported relationship is recorded below with the exact implication, specialization, or comparison stated by the source."
+    },
+    {
+      "id": "KP-1.3",
+      "fingerprint": "415974982572eefd1a997136ba1d82d4184a589af6e75611d6ed9f54213ce32a",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.3, PDF pp. 13",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition. No distinct live catalog endpoint was supported beyond shared subject matter or historical numbering."
+    },
+    {
+      "id": "KP-1.30",
+      "fingerprint": "20f67ef7999a91c336b350c1fb2a4e01f608440845c7823e086cf5ffaa937381",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.30, PDF pp. 35–36",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition. No distinct live catalog endpoint was supported beyond shared subject matter or historical numbering."
+    },
+    {
+      "id": "KP-1.31",
+      "fingerprint": "6c9a5808874761b76862bf5a8fabeb42482b1a4648781ee6b8982d87f3aea6f7",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.31, PDF pp. 36",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition. No distinct live catalog endpoint was supported beyond shared subject matter or historical numbering."
+    },
+    {
+      "id": "KP-1.32",
+      "fingerprint": "375101c4e81e88766a0134382befa461a54b7ffb2b377c286c336b4e542472d6",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.32, PDF pp. 36–37",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition. No distinct live catalog endpoint was supported beyond shared subject matter or historical numbering."
+    },
+    {
+      "id": "KP-1.33",
+      "fingerprint": "5df8c7af9a0974779599db2d56e5807a24030885900f61ff49cf405e2031bf68",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.33, PDF pp. 38",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition. No distinct live catalog endpoint was supported beyond shared subject matter or historical numbering."
+    },
+    {
+      "id": "KP-1.34",
+      "fingerprint": "925f263d2b97c8afc6ea241fad64d2a696766b2d4b264543fadff8482a445585",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.34, PDF pp. 38–39",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition; the supported relationship is recorded below with the exact implication, specialization, or comparison stated by the source."
+    },
+    {
+      "id": "KP-1.35",
+      "fingerprint": "11edae2cda3822fa47f0e3ad4573ae92558a8041eddf42ab6421d82249060861",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.35, PDF pp. 39",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition; the supported relationship is recorded below with the exact implication, specialization, or comparison stated by the source."
+    },
+    {
+      "id": "KP-1.36",
+      "fingerprint": "31f2566e30d12cb1d954bec80efddb51747f9b6f3e1324e61ac7ee19dd65155a",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.36, PDF pp. 39–40",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition. No distinct live catalog endpoint was supported beyond shared subject matter or historical numbering."
+    },
+    {
+      "id": "KP-1.37",
+      "fingerprint": "88ebf6ee13b80c30236144b5aff9be39d4a5c56fc6e4407eede7e441cb461024",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.37, PDF pp. 40–41",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition; the supported relationship is recorded below with the exact implication, specialization, or comparison stated by the source."
+    },
+    {
+      "id": "KP-1.38",
+      "fingerprint": "733757098f67acb92e08dc6bb67286e2c808f1d9f089b700da03de5cfd881a7a",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.38, PDF pp. 41–42",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition; the supported relationship is recorded below with the exact implication, specialization, or comparison stated by the source."
+    },
+    {
+      "id": "KP-1.39",
+      "fingerprint": "1e9af375def6c2b5ca349225dc6422935d77af324b9cc4a0a8e53152237d65ce",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.39, PDF pp. 42–43",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition; the supported relationship is recorded below with the exact implication, specialization, or comparison stated by the source."
+    },
+    {
+      "id": "KP-1.4",
+      "fingerprint": "8c289f292cce153f399c35fa8801e1f768d263ef7d0c434d61b9cf720a246bf0",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.4, PDF pp. 13",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition. No distinct live catalog endpoint was supported beyond shared subject matter or historical numbering."
+    },
+    {
+      "id": "KP-1.40",
+      "fingerprint": "ffe6954db20a681e3126feea5c9c02a275d7dc1252a5bd6802c8fcbf3f7e4013",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.40, PDF pp. 43",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition. No distinct live catalog endpoint was supported beyond shared subject matter or historical numbering."
+    },
+    {
+      "id": "KP-1.41",
+      "fingerprint": "d0fcd4a506237dadf101d7b58ab6b7380194557a7c20c0853d88cf07217d08da",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.41, PDF pp. 44",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition; the supported relationship is recorded below with the exact implication, specialization, or comparison stated by the source."
+    },
+    {
+      "id": "KP-1.42",
+      "fingerprint": "84007e6af843c3dfbcd07079ebe822651bed9f301a86d844eee33b0a31b8eb5a",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.42, PDF pp. 44–45",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition. No distinct live catalog endpoint was supported beyond shared subject matter or historical numbering."
+    },
+    {
+      "id": "KP-1.43",
+      "fingerprint": "192c8f78c7039a0b47583b6bb0af43819b9ac62956fdd50ec1923244251356e0",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.43, PDF pp. 45–46",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition. No distinct live catalog endpoint was supported beyond shared subject matter or historical numbering."
+    },
+    {
+      "id": "KP-1.44",
+      "fingerprint": "71606acd5932101c3397aa768ab902d7451a64cf001a5db876587cbdb2053f9b",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.44, PDF pp. 46",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition; the supported relationship is recorded below with the exact implication, specialization, or comparison stated by the source."
+    },
+    {
+      "id": "KP-1.45",
+      "fingerprint": "53806fc842ad99ddd556ff5b30366882e8057410d5bf642d8033f0b2dc4e70e5",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.45, PDF pp. 46–47",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition; the supported relationship is recorded below with the exact implication, specialization, or comparison stated by the source."
+    },
+    {
+      "id": "KP-1.64",
+      "fingerprint": "d6552f138986b52dad274837f847c9e01c5a03549c83b419aff7db948e467950",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.64, PDF pp. 62–63",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition; the supported relationship is recorded below with the exact implication, specialization, or comparison stated by the source."
+    },
+    {
+      "id": "KP-1.65",
+      "fingerprint": "3e3a7a7452cf6e6e240372d21271c7ff4e6f6fd4327c36b244e1b6f43e002c0a",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.65, PDF pp. 63–64",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition; the supported relationship is recorded below with the exact implication, specialization, or comparison stated by the source."
+    },
+    {
+      "id": "KP-1.66",
+      "fingerprint": "9a5221b59362ca6b38dbb33d1f0ec57836b4771c869f7f642427e3545694b227",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.66, PDF pp. 64",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition. No distinct live catalog endpoint was supported beyond shared subject matter or historical numbering."
+    },
+    {
+      "id": "KP-1.67",
+      "fingerprint": "8a983543a7884b2484e032329416950e30c2b51dba8628d39d22d7ae48cbfc5a",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.67, PDF pp. 64",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition; the supported relationship is recorded below with the exact implication, specialization, or comparison stated by the source."
+    },
+    {
+      "id": "KP-1.68",
+      "fingerprint": "0e4de2a86e8c2a5589e8ac215d5f10990a0fddcc854a23171ce37bdde08d2435",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.68, PDF pp. 65",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition; the supported relationship is recorded below with the exact implication, specialization, or comparison stated by the source."
+    },
+    {
+      "id": "KP-1.69",
+      "fingerprint": "d707d1c7243ba71dc7a4a69b6071bc862353ae42e3a7cc984f68dad4e03bd54d",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.69, PDF pp. 65–66",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition; the supported relationship is recorded below with the exact implication, specialization, or comparison stated by the source."
+    },
+    {
+      "id": "KP-1.7",
+      "fingerprint": "412abcee5f02092b9b38abb2c3e28c015593133ba1d9aba0761c7440bd1bc6cc",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.7, PDF pp. 15–16",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition. No distinct live catalog endpoint was supported beyond shared subject matter or historical numbering."
+    },
+    {
+      "id": "KP-1.70",
+      "fingerprint": "b636f35d097157c2acf99707d9f89ebc04c94287c7206e9507e400151b6a0909",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.70, PDF pp. 66",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition. No distinct live catalog endpoint was supported beyond shared subject matter or historical numbering."
+    },
+    {
+      "id": "KP-1.71",
+      "fingerprint": "ce066fe0ab16187fdefe10a6564c284ac903fe2b9b85e71ae3c4d191fb189957",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.71, PDF pp. 67",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition; the supported relationship is recorded below with the exact implication, specialization, or comparison stated by the source."
+    },
+    {
+      "id": "KP-1.72",
+      "fingerprint": "cbfde259bf101c9330a14d8d38d5f03216c318a85c685426546f76216b6efe94",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.72, PDF pp. 67–68",
+      "note": "Read the numbered statement and its remarks in the preliminary AMS edition; the supported relationship is recorded below with the exact implication, specialization, or comparison stated by the source."
+    }
+  ],
+  "connections": [
+    {
+      "a": "KP-1.10",
+      "b": "KP-5.10",
+      "type": "Conjectural implication",
+      "detail": "Problem 1.10 asks whether every R-link can be handleslid to the unlink. Its remarks associate an R-link to a balanced presentation of the trivial group and state that Generalized Property R would imply the Andrews–Curtis Conjecture formulated in Problem 5.10.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=20",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 1.10 on Andrews–Curtis (PDF p. 20)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.10",
+      "b": "KP-4.23",
+      "type": "Shared reembedding strategy",
+      "detail": "Problem 4.23 asks whether the complementary regions of every smooth 3-sphere in the 4-sphere are standard 4-balls. Its remarks explain that Scharlemann's reembedding argument extends a Schoenflies special case using ideas tied to Generalized Property R in Problem 1.10.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=209",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 4.23 on Generalized Property R (PDF p. 209)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.14",
+      "b": "KP-3.51",
+      "type": "SU(2)-abelian counterpart",
+      "detail": "Problem 1.14 asks which surgery slopes always produce a nonabelian SU(2) representation. Problem 3.51 studies the complementary SU(2)-abelian situation for rational homology spheres and asks whether it forces the instanton L-space rank equality; the source explicitly identifies 3.51 as the related characterization problem.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=24",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 1.14 and reference to 3.51 (PDF p. 24)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.15",
+      "b": "KP-3.39",
+      "type": "Group-theoretic lower-bound route",
+      "detail": "Problem 1.15 asks for homology spheres of arbitrarily large Dehn surgery number. Problem 3.39 asks for homology-sphere groups of large weight; because surgery on an n-component link normally generates the resulting fundamental group with at most n meridians, group weight is a lower bound for surgery number.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=25",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 1.15 and reference to 3.39 (PDF p. 25)"
+        },
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=164",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 3.39 on surgery number (PDF p. 164)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.16",
+      "b": "KP-1.17",
+      "type": "Alternating-versus-nonalternating subproblem",
+      "detail": "Problem 1.16 seeks a classification of links with the same branched double cover. Problem 1.17 isolates the sharp case of whether one such pair can consist of an alternating and a nonalternating link; both entries explicitly cross-reference that classification.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=25",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 1.16 and reference to 1.17 (PDF p. 25)"
+        },
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=26",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 1.17 (PDF p. 26)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.18",
+      "b": "KP-4.117",
+      "type": "Four-dimensional analogue",
+      "detail": "Problem 1.18 asks whether bridge number equals meridional rank for classical links. Problem 4.117 formulates the bridge-trisection analogue for knotted surfaces in the 4-sphere, comparing bridge number with Euler characteristic and meridional rank; both entries explicitly make this comparison.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=27",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 1.18 (PDF p. 27)"
+        },
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=283",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 4.117 comparison with 1.18 (PDF p. 283)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.29",
+      "b": "TOP-002",
+      "type": "More approachable volume–quantum analogue",
+      "detail": "The Volume Conjecture relates hyperbolic volume to asymptotics of colored Jones polynomials. Problem 1.29 proposes finite inequalities bounding volume by determinant or reduced Khovanov rank and describes them as more approachable conjectures in the same quantum-topology/hyperbolic-geometry style.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=35",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 1.29 and the Volume Conjecture comparison (PDF p. 35)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.34",
+      "b": "KP-1.37",
+      "type": "Functoriality special case",
+      "detail": "Problem 1.37 asks for functorial bigraded link homologies for every simple Lie algebra and coloring. Problem 1.34 focuses that broader program on HOMFLYPT and Cautis link homologies, asking for planar-diagram constructions and functoriality under link cobordisms.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=38",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 1.34 (PDF p. 38)"
+        },
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=40",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 1.37 (PDF p. 40)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.35",
+      "b": "KP-1.37",
+      "type": "Odd Khovanov special case",
+      "detail": "Problem 1.37(b) asks for odd versions of the link homology theories in its general Lie-theoretic program. Problem 1.35(b) is the symplectic Khovanov instance: construct odd symplectic Khovanov homology corresponding to odd Khovanov homology.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=39",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 1.35 (PDF p. 39)"
+        },
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=40",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 1.37 (PDF p. 40)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.41",
+      "b": "KP-1.38",
+      "type": "Stable-genus criterion for torsion",
+      "detail": "Problem 1.38 asks about torsion in the smooth concordance group. Problem 1.41(d) proposes the exact criterion that a knot represents a torsion class if and only if its stable 4-genus is zero, and its remarks explicitly point back to 1.38.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=44",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 1.41 on torsion and Problem 1.38 (PDF p. 44)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.38",
+      "b": "KP-1.48",
+      "type": "Double-concordance torsion analogue",
+      "detail": "Problem 1.38 asks about torsion in the smooth concordance group. Problem 1.48 asks parallel torsion questions for the double concordance group and explains that techniques producing 2-torsion in ordinary concordance appear difficult to transfer to double concordance.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=42",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 1.38 (PDF p. 42)"
+        },
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=50",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 1.48 comparison with smooth concordance (PDF p. 50)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.39",
+      "b": "KP-1.50",
+      "type": "Conditional consequence",
+      "detail": "Problem 1.39 asks whether algebraic knots freely generate a subgroup of the concordance group. Its remarks state that the Slice–Ribbon Conjecture in Problem 1.50 would imply this, because nontrivial linear combinations of iterated torus knots are known not to be ribbon.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=42",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 1.39 on the Slice–Ribbon Conjecture (PDF p. 42)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.45",
+      "b": "KP-1.44",
+      "type": "Quantitative filtration refinement",
+      "detail": "Problem 1.44 asks whether lying in every level of the solvable or bipolar filtration forces topological or smooth sliceness. Problem 1.45 uses the same filtrations to ask the quantitative companion question: can knots lie arbitrarily deep while retaining arbitrarily large slice genus?",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=46",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 1.44 (PDF p. 46)"
+        },
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=47",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 1.45 (PDF p. 47)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.64",
+      "b": "KP-1.69",
+      "type": "Sharp-bound route from fillability",
+      "detail": "Problem 1.64 asks whether Stein fillability of a cyclic branched cover characterizes quasipositive transverse links and whether fillability forces the slice–Bennequin bound to be sharp. Problem 1.69 asks whether sharpness of the corresponding Bennequin bound forces strong quasipositivity.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=63",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 1.64 and references to 1.69–1.70 (PDF p. 63)"
+        },
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=65",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 1.69 (PDF p. 65)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.65",
+      "b": "KP-1.67",
+      "type": "Decomposability question inside the filling-classification program",
+      "detail": "Problem 1.65 asks whether exact Lagrangian fillings, viewed as cobordisms with empty negative boundary, must be isotopic to decomposable ones. Problem 1.67 asks for the full Hamiltonian-isotopy classification of exact Lagrangian fillings, so decomposability is a structural subquestion within that classification.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=63",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 1.65 and its filling variant (PDF p. 63)"
+        },
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=64",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 1.67 (PDF p. 64)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.67",
+      "b": "KP-1.68",
+      "type": "Classification versus existence by knot type",
+      "detail": "Problem 1.67 asks to classify all exact Lagrangian fillings of a given Legendrian link. Problem 1.68 asks the complementary existence problem at the smooth-knot-type level: which knot types possess any Legendrian representative with an orientable exact filling.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=64",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 1.67 (PDF p. 64)"
+        },
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=65",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problem 1.68 (PDF p. 65)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.71",
+      "b": "KP-1.72",
+      "type": "Discrete fixed-edge analogue",
+      "detail": "Problem 1.71 asks for an unknot trapped under isotopies preserving rope length and thickness. Problem 1.72 asks the polygonal analogue under the fixed-edge-length constraint, specialized further to equilateral polygons.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=67",
+          "title": "K³: A New Problem List in Low-Dimensional Topology · Problems 1.71–1.72 (PDF p. 67)"
+        }
+      ]
+    }
+  ]
+}

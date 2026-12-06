@@ -1,0 +1,373 @@
+{
+  "date": "2026-11-26",
+  "source": "https://arxiv.org/abs/1809.07200",
+  "edition": "https://arxiv.org/pdf/1809.07200",
+  "reviews": [
+    {
+      "id": "AMR-022-6081",
+      "fingerprint": "5bb387ec3502f53c3c6f7251ad322fd11a68ea0aab506a57add1f90e697f5ad2",
+      "status": "checked",
+      "locator": "Problem 6.81, PDF pp. 146–147",
+      "note": "Read the extremal derivative-distortion ratio for analytic nonunivalent functions and the known exponential bounds. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-022-6082",
+      "fingerprint": "cff7a2afe9f220e1146ec07f02bf444a56fdd2493f4e8fb78ffc4dc77acfca7a",
+      "status": "checked",
+      "locator": "Problem 6.82, PDF p. 147",
+      "note": "Read the coefficient and successive-coefficient questions for bi-univalent functions. The same class supplies the functions used in Problem 6.95, recorded below."
+    },
+    {
+      "id": "AMR-022-6083",
+      "fingerprint": "6699eedaebb57a547a60c9a054b1f9f1c6c489d151a4e3800a86e442ece39aa3",
+      "status": "checked",
+      "locator": "Problem 6.83, PDF p. 147",
+      "note": "Read the interior coincidence-set characterization for pairs of normalized univalent functions and its Hardy-space necessary condition. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-022-6084",
+      "fingerprint": "2bffc76cbdcae94ce71af6acbe4c4020855db664dc120ae2401f7509a7eebe5f",
+      "status": "checked",
+      "locator": "Problem 6.84, PDF pp. 147–148",
+      "note": "Read the converse question connecting logarithmic coefficients to all p-root coefficient bounds and the update on Szegő's conjecture. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-022-6086",
+      "fingerprint": "69e7cc940c83e6719f66c1ee202f320823d12a3efba331203b8dbb558cb2489f",
+      "status": "checked",
+      "locator": "Problem 6.86, PDF p. 148",
+      "note": "Read the pre-Schwarzian improvement problem under real coefficients. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-022-6087",
+      "fingerprint": "d0cdc2f8177900dcb4f837b4aedb0bee8ca7562c73e6ae23a4e8f5f7fec3825d",
+      "status": "checked",
+      "locator": "Problem 6.87, PDF p. 148",
+      "note": "Read the simultaneous extremal-functional characterization of rotations of the Koebe function and the partial update. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-022-6088",
+      "fingerprint": "63cf862cfe36a94ec20bd5894b5341e47db31b66f5c7a59e5696192d9edf21ca",
+      "status": "checked",
+      "locator": "Problem 6.88, PDF p. 149",
+      "note": "Read the sharp area-dependent improvement of Bieberbach's a₂ bound and the related boundary-length conjecture. No precise relationship to another statement was established."
+    },
+    {
+      "id": "AMR-022-6089",
+      "fingerprint": "e23c505d0fae873c40e9c771857c059febdb77856f5b78e2abf3c599a003eab5",
+      "status": "checked",
+      "locator": "Problem 6.89, PDF p. 149",
+      "note": "Read the radial length-to-chord bound in S*(1/2) and the convex-class two-point variant. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-022-6090",
+      "fingerprint": "0fd39374b95938264e8fabcaa32a7e6960cf35a6b9da985f38d39c9d0091e442",
+      "status": "checked",
+      "locator": "Problem 6.90, PDF p. 149",
+      "note": "Read the boundary uniqueness-set question and the recorded counterexample. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-022-6091",
+      "fingerprint": "fe43abb8e44b090e3c1df1c3a21b6e2aab0a843305bc5d2e426763cbd24e5e91",
+      "status": "checked",
+      "locator": "Problem 6.91, PDF p. 150",
+      "note": "Read the full-harmonic-measure boundary-density question, the simply connected theorem, and the general sequential bound. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-022-6092",
+      "fingerprint": "c1e3af182dfc27d8e1666715383653cd8d3c02f579419e92367a0c0ce055bbfc",
+      "status": "checked",
+      "locator": "Problem 6.92, PDF pp. 150–151",
+      "note": "Read the converse Lindelöf thickness question for conformal approach sets in the upper half-plane. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-022-6093",
+      "fingerprint": "55790e6416758a8e923236dba5f36f0492743b3165edc54e046987c3e8b0c646",
+      "status": "checked",
+      "locator": "Problem 6.93, PDF p. 151",
+      "note": "Read the Lᵖ integrability problem for the inverse conformal derivative along the real slice. The sufficient ball-and-chain estimate in Problem 6.110 is already represented in the catalog."
+    },
+    {
+      "id": "AMR-022-6094",
+      "fingerprint": "982ab79e7c659b1d8f2e26b64a0dd19ae2e22193c360c53650df284ad6423aea",
+      "status": "checked",
+      "locator": "Problem 6.94, PDF p. 151",
+      "note": "Read Brennan's area-integrability exponent problem and its update. The stronger negative integral-means estimate in Problem 6.109 is already represented."
+    },
+    {
+      "id": "AMR-022-6095",
+      "fingerprint": "72461169aeac47c0908e6d6e8838135450df8452151aa0e6777cc590dfdbdb26",
+      "status": "checked",
+      "locator": "Problem 6.95, PDF p. 151",
+      "note": "Read the intrinsic characterization of averages of a univalent function and its analytically continued inverse. Its bi-univalent input class is recorded below."
+    },
+    {
+      "id": "AMR-022-6096",
+      "fingerprint": "51c3818da3d5a5d71cfb964057976d7f217eb394c7b858d3b0574d240cbe82c4",
+      "status": "checked",
+      "locator": "Problem 6.96, PDF pp. 151–152",
+      "note": "Read the universal integral-means spectrum and BCJK/Brennan formulas. Its exponent-level formulation of Problem 6.108 is recorded below."
+    },
+    {
+      "id": "AMR-022-6097",
+      "fingerprint": "af5c622d4bd47a22dc837e02152ce75716951bcaf810f06039a9ff5b4b9d02ed",
+      "status": "checked",
+      "locator": "Problem 6.97, PDF p. 152",
+      "note": "Read Goodman's sharp coefficient conjecture for p-valent functions in terms of the first p coefficients. No implication to the zero-controlled bound in 6.98 was stated."
+    },
+    {
+      "id": "AMR-022-6098",
+      "fingerprint": "504792c6e627aa1240af941be8599edc50b75d38d365f459d3ea35da133c4ae1",
+      "status": "checked",
+      "locator": "Problem 6.98, PDF pp. 152–153",
+      "note": "Read the p-valent coefficient conjecture controlled by interior zeros and its star-like special case. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-022-6099",
+      "fingerprint": "4d8622fcd50831a775e81184025aab3529757a6ac0a320eeaf9a5d00fb9999db",
+      "status": "checked",
+      "locator": "Problem 6.99, PDF p. 153",
+      "note": "Read the sharp a₂ problem for convex functions under two-sided boundary-curvature bounds. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-022-6100",
+      "fingerprint": "afd51dad8b126dc6351f6b908e9e4f41f3118c48b34800e202312b5d48bba660",
+      "status": "checked",
+      "locator": "Problem 6.100, PDF p. 153",
+      "note": "Read the valence question for arithmetic and geometric means of two functions in S near the endpoint weight regimes. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-022-6101",
+      "fingerprint": "570e34ab0217fdf1324c2899958608aaaa62ea80b1403e0ca976712188f9b4aa",
+      "status": "checked",
+      "locator": "Problem 6.101, PDF p. 153",
+      "note": "Read the maximal p-valence domain problem for positive-residue rational functions with poles in a closed set. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-022-6102",
+      "fingerprint": "859b6baff57468a3df571e07c98cbc11ae2f6206f6a038a42a0eab99873025ee",
+      "status": "checked",
+      "locator": "Problem 6.102, PDF pp. 153–154",
+      "note": "Read the necessary-and-sufficient condition problem for derivative valence sequences. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-022-6103",
+      "fingerprint": "4ac776f24ab5d374cd448432f2289882770bf071130e976313b094096180bf2b",
+      "status": "checked",
+      "locator": "Problem 6.103, PDF p. 154",
+      "note": "Read the proposed coefficient-extremal harmonic map k and the known real-coefficient and close-to-convex cases. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-022-6104",
+      "fingerprint": "d0982c446a3cfc530cbca7b6af29d5bc9245035b426be4b1455d3ccf98615f50",
+      "status": "checked",
+      "locator": "Problem 6.104, PDF pp. 154–155",
+      "note": "Read the sharp Koebe constant and second-coefficient problems for S_H⁰, including the model function and d–α bound. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-022-6105",
+      "fingerprint": "eee79504d980d3f2abbac6b56aa40cbf093529dd99c688aae3de5a05e44b6dd6",
+      "status": "checked",
+      "locator": "Problem 6.105, PDF p. 155",
+      "note": "Read the convolution-multiplier and radius-of-convexity questions for convex harmonic univalent functions. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-022-6106",
+      "fingerprint": "fa0e86bb39753d1a525697ccc0328c3cba9a2ee2b341c096a0a01c86554c2d43",
+      "status": "checked",
+      "locator": "Problem 6.106, PDF p. 155",
+      "note": "Read the harmonic-extension homeomorphism problem for a Jordan domain and its convex and smooth-boundary cases. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-022-6107",
+      "fingerprint": "6cc2d59aa63c8f43289cc406651723ad4baeb4434f3b6ebf14e87d563fc929cf",
+      "status": "checked",
+      "locator": "Problem 6.107, PDF p. 155",
+      "note": "Read the harmonic Bieberbach-type coefficient inequality and its three known geometric cases. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-022-6108",
+      "fingerprint": "ffad395a4932e3078b012209b5fdb73addba4b60f6afcf9ee3788122c1c12456",
+      "status": "checked",
+      "locator": "Problem 6.108, PDF pp. 155–156",
+      "note": "Read both positive integral-means growth questions and the known Koebe extremality ranges. The source's update points to the universal spectrum in Problem 6.96, recorded below."
+    },
+    {
+      "id": "AMR-022-6109",
+      "fingerprint": "07030fd116d20d04ee8e98e26122ed835ceecab991562cca2246320736a464c4",
+      "status": "checked",
+      "locator": "Problem 6.109, PDF p. 156",
+      "note": "Read the negative integral-means conjecture and its explicitly stronger relation to Brennan's Problem 6.94. That edge is already present."
+    },
+    {
+      "id": "AMR-022-6110",
+      "fingerprint": "7f58cfd94ae61a330b20a5816bf90404716f04574b074f5d6748ddb6485b028d",
+      "status": "checked",
+      "locator": "Problem 6.110, PDF pp. 156–157",
+      "note": "Read the ball-and-chain harmonic-measure estimate and its explicit implication for Problem 6.93. That edge is already present."
+    },
+    {
+      "id": "AMR-022-6111",
+      "fingerprint": "4e8382aeeda51d66e014cf28c3ef94b91088a32b72541a451c4ddbfca2b1bbfb",
+      "status": "checked",
+      "locator": "Problem 6.111, PDF p. 157",
+      "note": "Read the coefficient-neighbourhood definition and Janowski-class starlikeness extension. Its larger Σ-neighbourhood generalization is already represented."
+    },
+    {
+      "id": "AMR-022-6112",
+      "fingerprint": "e1420af56186f2a8bed36f93862f7ff499c0c74c4329cead981712c85defdc0d",
+      "status": "checked",
+      "locator": "Problem 6.112, PDF pp. 157–158",
+      "note": "Read the larger Σ-neighbourhood, dual-family formulation, and Bieberbach-equivalent motivation. Existing edges to Problems 6.111 and 6.113 cover its precise relationships."
+    },
+    {
+      "id": "AMR-022-6113",
+      "fingerprint": "5cd31569b6c58d03a839f48c0655fcdf4ee52d5a939c2db5d8a02895cfb081c4",
+      "status": "checked",
+      "locator": "Problem 6.113, PDF p. 158",
+      "note": "Read the special Σ-neighbourhood inclusion for z/(1−xz) and the obstruction to arbitrary convex centers. Its stronger relation to 6.112 is already present."
+    },
+    {
+      "id": "AMR-022-6114",
+      "fingerprint": "8f6ab85388414585ce3af41588190af16af04b7f4b0b555164b0df59789d4148",
+      "status": "checked",
+      "locator": "Problem 6.114, PDF p. 158",
+      "note": "Read the finite-length preimage question for regular curves under conformal maps. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-022-6115",
+      "fingerprint": "51d929bf1878c5caa5153cf52960f0fdfb6c881e08638f8e6cb401bb12a19965",
+      "status": "checked",
+      "locator": "Problem 6.115, PDF p. 158",
+      "note": "Read the harmonic-measure nullity question for zero-length subsets of rectifiable curves. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-022-6116",
+      "fingerprint": "3122d457e7d8cd8352101652b595a549d5ecf2b851f3d0e4b8cb3860e2efe5fb",
+      "status": "checked",
+      "locator": "Problem 6.116, PDF pp. 158–159",
+      "note": "Read the characterization, rigidity, reconstruction, and topology questions for radial harmonic-measure distribution functions. No precise implication to another statement was established."
+    },
+    {
+      "id": "AMR-022-6117",
+      "fingerprint": "efc88c99b06a3b95c5dc54eef8c7b5f0d68ccf8e28ebacd791404df752ff4ddc",
+      "status": "checked",
+      "locator": "Problem 6.117, PDF p. 159",
+      "note": "Read the horizontal and vertical harmonic-measure reconstruction questions for axially symmetric domains. These are analogous to 6.116 but use different cut families, so no implication edge was added."
+    },
+    {
+      "id": "AMR-022-6802",
+      "fingerprint": "abd8832dbdc14c448f07c4787b33b6b0e88d5291ad30f9bd27a1a088d42a8155",
+      "status": "checked",
+      "locator": "Problem 6.2′, PDF p. 125",
+      "note": "Read the mean-p-valent coefficient asymptotic and its fixed-function precursor. Its explicit modification of Problem 6.2 is recorded below."
+    },
+    {
+      "id": "AMR-022-6807",
+      "fingerprint": "bd42e6425d9043d99d0b551eff98e10078a90ec958424e3e5a16364099a9d0bc",
+      "status": "checked",
+      "locator": "Problem 6.7′, PDF p. 125",
+      "note": "Read the sharp o(n^{-1/2}) statement for bounded mean-p-valent functions. Its extension of Problem 6.7 is recorded below."
+    },
+    {
+      "id": "AMR-022-6808",
+      "fingerprint": "773977c2b4da9c5909e4e2893469b51d29aa3b351858d4920cdd51ddc2d2d4c4",
+      "status": "checked",
+      "locator": "Problem 6.8′, PDF p. 125",
+      "note": "Read the mean-p-valent analogue of the integral-means questions and its sharp I₁ order. The base Problem 6.8 has no separate active catalog record, so no pair was created."
+    },
+    {
+      "id": "AMR-022-6813",
+      "fingerprint": "24c49abf75a78d08550454e04ce483bf5a55f1f509001899ad6768c1b1292b77",
+      "status": "checked",
+      "locator": "Problem 6.13′, PDF pp. 125–126",
+      "note": "Read the mean-p-valent coefficient-relation exponents, conjectural regimes, and counterexamples. Its explicit extension of Problem 6.13 is recorded below."
+    }
+  ],
+  "connections": [
+    {
+      "a": "AMR-022-6082",
+      "b": "AMR-022-6095",
+      "type": "Bi-univalent input to the mean-decomposition class",
+      "detail": "Problem 6.82 defines the bi-univalent class σ by requiring both f and its analytically continued inverse f⁻¹ to be univalent in the disc. Problem 6.95 uses exactly such an f and asks for an intrinsic characterization of the functions h=(f+f⁻¹)/2 produced from that class.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=147",
+          "title": "Research Problems in Function Theory · bi-univalent class in Problem 6.82 (PDF p. 147)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=151",
+          "title": "Research Problems in Function Theory · Problem 6.95 (PDF p. 151)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-6108",
+      "b": "AMR-022-6096",
+      "type": "Universal spectrum formulation of integral-means growth",
+      "detail": "Problem 6.108 asks for the maximal boundary-growth order of positive integral means of |f′| and for Koebe extremality. Problem 6.96 packages those power-growth exponents into the universal integral-means spectrum B(p); its proposed piecewise formula therefore supplies the exponent-level answer to the growth part of 6.108.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=151",
+          "title": "Research Problems in Function Theory · definition of B(p) in Problem 6.96 (PDF p. 151)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=156",
+          "title": "Research Problems in Function Theory · Problem 6.108 and update pointing to 6.96 (PDF p. 156)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-6802",
+      "b": "AMR-022-6002",
+      "type": "Mean-p-valent coefficient generalization",
+      "detail": "Problem 6.2 asks for the limiting normalized maximal coefficient A_n/n in the univalent class S. In the section explicitly devoted to modifications for mean-p-valent functions, Problem 6.2′ replaces S by S(p), the normalization by n^{2p−1}, and asks for the corresponding constant K_p.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=116",
+          "title": "Research Problems in Function Theory · Problem 6.2 (PDF p. 116)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=125",
+          "title": "Research Problems in Function Theory · mean-p-valent Problem 6.2′ (PDF p. 125)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-6807",
+      "b": "AMR-022-6007",
+      "type": "Mean-p-valent bounded-coefficient extension",
+      "detail": "Problem 6.7 establishes o(n^{-1/2}) as the baseline coefficient decay for bounded univalent functions and asks for the true magnitude. Problem 6.7′ states that the same o(n^{-1/2}) order is best possible in the normalized mean-p-valent class S(p), extending the bounded-function phenomenon beyond univalence.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=118",
+          "title": "Research Problems in Function Theory · Problem 6.7 (PDF p. 118)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=125",
+          "title": "Research Problems in Function Theory · Problem 6.7′ (PDF p. 125)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-6813",
+      "b": "AMR-022-6013",
+      "type": "Mean-p-valent exponent generalization",
+      "detail": "Problem 6.13 seeks the optimal exponents α_m in bounded linear relations among consecutive coefficients of univalent functions. Problem 6.13′ explicitly extends those relations to mean-p-valent functions, gives a p-dependent bound, and asks for the sharp exponents in that broader class.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=121",
+          "title": "Research Problems in Function Theory · Problem 6.13 (PDF p. 121)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=125",
+          "title": "Research Problems in Function Theory · Problem 6.13′ (PDF p. 125)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=126",
+          "title": "Research Problems in Function Theory · bounds and counterexamples for 6.13′ (PDF p. 126)"
+        }
+      ]
+    }
+  ]
+}

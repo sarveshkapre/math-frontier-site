@@ -1,0 +1,413 @@
+{
+  "date": "2026-11-26",
+  "source": "https://arxiv.org/abs/1809.07200",
+  "edition": "https://arxiv.org/pdf/1809.07200",
+  "reviews": [
+    {
+      "id": "AMR-022-5059",
+      "fingerprint": "746bf95640244e6a62e0bdbd4759dc93384a0c4c537c1a1d9e4cd9e63a54b127",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 5.59, arXiv v2 PDF p. 106",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5060",
+      "fingerprint": "94cf9791ed6a88996c1a61e3490ac62d97c3a2bb93cd40fdd8b863a5445139bc",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 5.60, arXiv v2 PDF p. 106",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5062",
+      "fingerprint": "01b2d1390f1bbb7aeb655304fd0298a4e9fc3b81dbe8a83cc257e0b16b2cd3f5",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 5.62, arXiv v2 PDF p. 108",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5063",
+      "fingerprint": "7b33c3df4b7499d6a61190f5e7bdb3a02a2c75b8ea735a565f5d6b621842fb1c",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 5.63, arXiv v2 PDF p. 108",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5064",
+      "fingerprint": "8d1c3a93083d6b30363ea96d5587fbb68e34322b0ca0a3527ef78e350e9b8691",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 5.64, arXiv v2 PDF p. 109",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5066",
+      "fingerprint": "59f15c93f694b6aa01df3aa356648fc3cea82074558527fe97bf6e3f8666a5a1",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 5.66, arXiv v2 PDF p. 109",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5067",
+      "fingerprint": "9739162e385d837136cd2a9efa5f62d3d158c2f4a2f57b26633541d88b2e4749",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 5.67, arXiv v2 PDF p. 110",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5068",
+      "fingerprint": "969a8bbd9b30320ea9eba18a7565ddfbe531d575685e36d2152b24d7c6314af9",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 5.68, arXiv v2 PDF p. 110",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-5069",
+      "fingerprint": "5606616f0b21bdece15d0cb0ebe3a59f9599a7df4983c127e6d08906acb996d9",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 5.69, arXiv v2 PDF p. 110",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-5070",
+      "fingerprint": "b53600c8009b27aa93c17a0a3b2970fa93d798ffc58b969751fd43e22ddeb1c5",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 5.70, arXiv v2 PDF p. 111",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5071",
+      "fingerprint": "a5ff32e9ff22091ea4232025d4ef0a8bbbbf6a75e9060dd580ccc22f196f28ea",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 5.71, arXiv v2 PDF p. 111",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-5072",
+      "fingerprint": "5dddf8134ecfb7c872d91782bfd95a4dfa07fbbf840812a1cda13fd47791b9d8",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 5.72, arXiv v2 PDF p. 111",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5073",
+      "fingerprint": "95ec09420333decbfad40992bf632b755f96015ef1f03ae677a3207c9b0d8e7c",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 5.73, arXiv v2 PDF p. 111",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-5074",
+      "fingerprint": "c8a03e60f81e5ef9244ae9aad5f37fdf6abe1e8d503a3d77f182a9c1e171060f",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 5.74, arXiv v2 PDF p. 112",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-5075",
+      "fingerprint": "c16303a4a81245b148834ab016af0f2e0a8931dd3304e92a1a40c8d1976d2f94",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 5.75, arXiv v2 PDF p. 112",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5076",
+      "fingerprint": "2cfdfcf48227c3e8de32cfb4fc3ed0c475aab8e857d9a7189956ba9ad576d4cd",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 5.76, arXiv v2 PDF p. 112",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5077",
+      "fingerprint": "7fbb8a59de47b1c343436085a42736b09d73608cbaec9c21f3ec573aae8ab522",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 5.77, arXiv v2 PDF p. 112",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5078",
+      "fingerprint": "e205aa34e65904ca534a8ae815142d9d2a16544178c8c5127f8dca2426948673",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 5.78, arXiv v2 PDF p. 113",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-5079",
+      "fingerprint": "f27e914f46fe9a669a7db35e1be6c67c3424fabfad7c349739ac41536ff733e7",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 5.79, arXiv v2 PDF p. 113",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-6001",
+      "fingerprint": "33c7f01bb8e6e40fa5cd4d32f6cc7ea48911210c6a10afc67174ecb19c994b50",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 6.1, arXiv v2 PDF p. 115",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-6002",
+      "fingerprint": "962726432e98c48e7bb1bd61e2ed0c3cfedae2b47d052ce27059fdd1b046129e",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 6.2, arXiv v2 PDF p. 115",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-6003",
+      "fingerprint": "40768dfd3821f6c9b9bfbc5fd28bf7ad16d0b95f4dc9910aa7acb898634d9cf0",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 6.3, arXiv v2 PDF p. 116",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-6005",
+      "fingerprint": "cae811bf5f8a3e1adda1482e2f0517578e67bf9c09f62cfb59a6adcb57ee218b",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 6.5, arXiv v2 PDF p. 117",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-6006",
+      "fingerprint": "f4f1d03510d65441fd879ab3ad09f106e676d620a5baf02d7cf10104af352403",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 6.6, arXiv v2 PDF p. 117",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-6007",
+      "fingerprint": "c3e61a0b744c5915ebd9252cd8d7a0a93c7b6264d5d5f302f22ab2e866298fd7",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 6.7, arXiv v2 PDF p. 117",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-6009",
+      "fingerprint": "001820af85f750d0b4a5f1e699169ed75f36d794ff8deb13d3d1fc43b5515c4f",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 6.9, arXiv v2 PDF p. 119",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-6010",
+      "fingerprint": "bb12736e095147e1fa179aa8fbb09710e91343af2fbaf9117e4eafc2798f3335",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 6.10, arXiv v2 PDF p. 119",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-6012",
+      "fingerprint": "cc69c9b74c3f93bf8aed4e4bc3b225c1912de1341480dfeb270882b67ac4893a",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 6.12, arXiv v2 PDF p. 119",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-6013",
+      "fingerprint": "292eae284db8020d08d65aab944008141a37cb0a64113ea080e396801bf94193",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 6.13, arXiv v2 PDF p. 120",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-6014",
+      "fingerprint": "1e4e805d714120a60e08329e798f17efed78f56bfca1543afd60b369a5ac8581",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 6.14, arXiv v2 PDF p. 120",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-022-6015",
+      "fingerprint": "39a0ac55ed1add477fde901ae1b1fa9f8c0cc11e68ebbbefab5cccdc75bb2bc3",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 6.15, arXiv v2 PDF p. 121",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-6017",
+      "fingerprint": "936e3e994c066f94e50aac6561e557684c1e2114b8433951c2e38a0f4bbaa37b",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 6.17, arXiv v2 PDF p. 121",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-6018",
+      "fingerprint": "32bb7d789a583cbb195ac5f93acc65413a287172c3d7402970fa3c36f17958d8",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 6.18, arXiv v2 PDF p. 122",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-6019",
+      "fingerprint": "f4a6541af7808a98c34a5da9d2a07811f1031639a8a88a104d77d389d29405cd",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 6.19, arXiv v2 PDF p. 122",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-6020",
+      "fingerprint": "a399c328011fc8e6ad7d1975b4eb076eb35d5a2bb8385062fa2528075677d79c",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 6.20, arXiv v2 PDF p. 122",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-6021",
+      "fingerprint": "153d296c2b43a95a20f81eec25804f31c42c9b0770be860f787c71fbadbc3620",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 6.21, arXiv v2 PDF p. 122",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-6022",
+      "fingerprint": "a82ae0e04f177f82d72c6c0c843b9211fea0c1574f4466e834f2e4a4b5be4fa4",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 6.22, arXiv v2 PDF p. 124",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-6023",
+      "fingerprint": "681ecea3a09f55fe06099ec3594d2f498065c678fcffc45839bcd4f5a0b9e334",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 6.23, arXiv v2 PDF p. 125",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-6024",
+      "fingerprint": "fe5735cee996a6c400958f55c5c552039711e24955e534756903e7974eccae66",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 6.24, arXiv v2 PDF p. 125",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-6025",
+      "fingerprint": "a42b794ef423da01a8afb5b2257fef39cdfe7312178b0e0830d68227372bf7e6",
+      "status": "checked",
+      "locator": "Research Problems in Function Theory — Problem 6.25, arXiv v2 PDF p. 126",
+      "note": "Read the numbered entry and its update or surrounding remarks in the arXiv v2 edition. No distinct live catalog endpoint was supported beyond shared subject matter."
+    }
+  ],
+  "connections": [
+    {
+      "a": "AMR-022-5069",
+      "b": "AMR-022-5068",
+      "type": "Nonnegative-coefficient special case",
+      "detail": "Problem 5.68 asks for the growth of the partial sums Σ_{n≤N}|a_n|² for Bloch functions with positive real part. Problem 5.69 imposes the additional restriction a_n≥0 and asks the sharper endpoint question whether the full square sum is finite.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=110",
+          "title": "Hayman & Lingham · Problems 5.68 and 5.69 (PDF p. 110)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-5074",
+      "b": "AMR-022-5073",
+      "type": "Proposed approach",
+      "detail": "Problem 5.73 asks which functions on the line can be dominated by a Riesz potential. Korenblum proposes this as a route toward the boundary-value domination problem on the circle in 5.74.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=113",
+          "title": "Hayman & Lingham · Problems 5.74 and 5.73 (PDF p. 113)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-5079",
+      "b": "AMR-022-1038",
+      "type": "MacLane-class counterpart",
+      "detail": "Problem 1.38 studies when differential monomials and linear differential polynomials in a meromorphic disc function take every nonzero finite value infinitely often under growth hypotheses. Problem 5.79 asks parallel questions for analytic functions in MacLane’s class A, including broader differential monomials and small-function coefficients, and explicitly directs the reader to compare 1.38.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=18",
+          "title": "Hayman & Lingham · Problem 1.38 (PDF p. 18)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=113",
+          "title": "Hayman & Lingham · Problem 5.79 and comparison with 1.38 (PDF p. 113)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-5071",
+      "b": "AMR-022-5036",
+      "type": "Nevanlinna refinement for gap series",
+      "detail": "Problem 5.36 asks whether a divergent Hadamard-gap series takes every finite value, infinitely often and in every sector. Problem 5.71 returns to Hadamard-gap series under the growth condition T(r,f)→∞ and asks the finer Nevanlinna question whether every finite value has zero deficiency.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=97",
+          "title": "Hayman & Lingham · Problem 5.36 (PDF p. 97)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=111",
+          "title": "Hayman & Lingham · Problem 5.71 (PDF p. 111)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-6002",
+      "b": "AMR-022-6001",
+      "type": "Asymptotic consequence",
+      "detail": "Problem 6.1 is the coefficientwise Bieberbach bound |a_n|≤n. Problem 6.2 asks whether the asymptotic extremal ratio A_n/n tends to 1; the update records that de Branges proved A_n=n for every n, which simultaneously settles the coefficientwise conjecture and its asymptotic consequence.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=115",
+          "title": "Hayman & Lingham · Problems 6.1 and 6.2 with de Branges update (PDF p. 115)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-6006",
+      "b": "AMR-022-6005",
+      "type": "Complementary inverse coefficients",
+      "detail": "Both problems relax the exact coefficient bounds requested in Problem 6.4 to order-of-magnitude questions. Problem 6.5 treats the exterior univalent map’s coefficients b_n, while Problem 6.6 treats the coefficients c_n of its inverse map.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=117",
+          "title": "Hayman & Lingham · Problems 6.5 and 6.6 (PDF p. 117)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-6007",
+      "b": "AMR-022-6005",
+      "type": "Equivalent bounded-function form",
+      "detail": "Problem 6.5 asks for coefficient decay in the exterior univalent class Σ; Problem 6.7 asks the analogous question for bounded functions in S. The update states that Carleson and Jones proved the two problems equivalent and that both have coefficient bounds of the same exponent form n^{-γ+o(1)}.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=117",
+          "title": "Hayman & Lingham · Problem 6.5 (PDF p. 117)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=118",
+          "title": "Hayman & Lingham · Problem 6.7 and equivalence update (PDF p. 118)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-6014",
+      "b": "AMR-022-6013",
+      "type": "Determinant bound derived from coefficient relation",
+      "detail": "Problem 6.13 seeks a short linear relation among nearby coefficients of a univalent function, quantified by equation (6.5). Problem 6.14 explicitly uses (6.5) to bound Hankel-type determinants A_n^(k) and asks for the optimal decay exponent.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=120",
+          "title": "Hayman & Lingham · Problems 6.13 and 6.14 (PDF p. 120)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-5023",
+      "b": "AMR-022-6009",
+      "type": "Solved convex-multiplier subcase",
+      "detail": "Problem 5.23 asks for coefficient multipliers between several univalent-function classes. Its discussion states that the solution of Schoenberg’s convolution problem 6.9 gives an exact characterization for convex functions: (λ_n) maps the convex class C into itself exactly when Σ λ_n z^n is convex.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=93",
+          "title": "Hayman & Lingham · Problem 5.23 and its reference to 6.9 (PDF p. 93)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=119",
+          "title": "Hayman & Lingham · Problem 6.9 and update (PDF p. 119)"
+        }
+      ]
+    }
+  ]
+}

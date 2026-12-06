@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#080a0e"><meta name="description" content="Navigate a map of mathematical problems, follow research milestones and explore open questions.">
+<title>Math Frontier · Problem atlas</title><link rel="icon" type="image/svg+xml" href="mark.svg"><link rel="stylesheet" href="style.css"><link rel="stylesheet" href="vendor/katex/katex.min.css"><script defer src="vendor/katex/katex.min.js"></script><script defer src="vendor/katex/auto-render.min.js"></script>
+</head>
+<body data-view="atlas">
+<header class="top">
+  <h1 class="identity"><a class="brand" href="#atlas" aria-label="Math Frontier home"><img src="mark.svg" width="26" height="26" alt=""><span>Math Frontier</span></a></h1>
+  <div class="header-tools">
+    <button id="search-launch" aria-label="Search problems" title="Search problems (/)" aria-keyshortcuts="/"><i data-icon="search"></i><span>Search problems</span><kbd aria-hidden="true">/</kbd></button>
+    <button id="views-toggle" popovertarget="views-menu" aria-label="Views and sources" title="Views and sources"><span>Views</span><i data-icon="down"></i><i data-icon="menu"></i></button>
+  </div>
+  <div class="atlas-summary">
+    <p id="coverage" aria-live="polite">Loading the atlas…</p>
+    <div id="status-counts" role="group" aria-label="Filter by problem status" hidden></div>
+    <button type="button" id="changes-launch" hidden><span id="changes-count"></span><span aria-hidden="true">→</span></button>
+    <div id="match-actions" hidden><button class="control" id="pick-match">Pick a problem</button><button class="quiet" id="clear-match">Clear filters</button></div>
+  </div>
+  <nav id="views-menu" popover aria-label="Views and sources">
+    <button data-view="atlas" class="current" aria-current="page" popovertarget="views-menu" popovertargetaction="hide"><i data-icon="atlas"></i>Atlas</button>
+    <button data-view="connections" popovertarget="views-menu" popovertargetaction="hide"><i data-icon="branch"></i>Documented connections</button>
+    <button data-view="discover" popovertarget="views-menu" popovertargetaction="hide"><i data-icon="discover"></i>Discover</button>
+    <button data-view="proofs" popovertarget="views-menu" popovertargetaction="hide"><i data-icon="branch"></i>Proof histories</button>
+    <button data-view="activity" popovertarget="views-menu" popovertargetaction="hide"><i data-icon="activity"></i>Activity</button>
+    <button id="changes-menu" hidden><i data-icon="activity"></i>What changed?</button>
+    <button id="source-info" popovertarget="views-menu" popovertargetaction="hide"><i data-icon="info"></i><span>Sources and map guide<small id="source-text">Atlas sources</small></span></button>
+  </nav>
+</header>
+<main id="stage">
+  <div id="map-surface">
+  <canvas id="graph" tabindex="0" role="application" aria-label="Mathematical problem map" aria-describedby="map-instructions"></canvas>
+  <div id="star-flight" aria-hidden="true"><div class="star-track"></div></div>
+  <span class="sr foot-hint" id="map-instructions">Drag to pan. Scroll or pinch to zoom. Hover or focus a field name for its status counts. Tap it to explore that field. Choose a status count to filter the map, then select a point or pick a problem by name. Hover over or tap a line to inspect its meaning. Use the arrow keys to pan and plus or minus to zoom. Press slash to search for a problem. Open a problem, then choose Explore related open problems for sourced connections and suggestions.</span>
+  <div id="map-labels"></div>
+  <svg id="change-trace" hidden aria-hidden="true" focusable="false">
+    <path class="trace-halo" fill="none"/><path class="trace-line" fill="none" pathLength="1" stroke-dasharray="1 1"/>
+    <g class="trace-marker"><circle r="4"/><text>A</text></g>
+    <g class="trace-marker"><circle r="4"/><text>B</text></g>
+  </svg>
+  </div>
+  <aside class="detail" id="change-tour" aria-labelledby="tour-title" hidden>
+    <div class="tour-head"><h2 id="tour-title">What changed?</h2><button class="icon-button" id="tour-close" aria-label="Close tour"><i data-icon="x"></i></button></div>
+    <div id="tour-body"></div>
+    <div class="tour-sources" id="tour-sources" aria-label="Sources"></div>
+    <nav class="tour-nav" aria-label="Connection tour"><button id="tour-prev" class="control">Previous</button><span id="tour-position" aria-live="polite" aria-atomic="true"></span><button id="tour-next" class="control">Next</button></nav>
+  </aside>
+  <div class="map-dock" aria-label="Map display controls" role="group">
+    <div class="map-heading">
+      <div class="map-options">
+        <button class="control" id="lens" aria-label="Choose map coloring" aria-expanded="false" title="Choose map coloring"><i data-icon="layers"></i><span>Color by field</span><i data-icon="up"></i></button>
+        <button class="control" id="filters" aria-label="Filter problems" aria-expanded="false" title="Filter problems"><i data-icon="sliders"></i><span class="control-text">Filters</span><span id="filter-count"></span></button>
+      </div>
+      <div id="map-menu" class="popover" hidden></div>
+    </div>
+    <div class="legend-wrap">
+      <button class="legend-button" id="key-btn" aria-expanded="false" aria-label="Map key" title="Map key"><i data-icon="key"></i><span class="control-text">Map key</span></button>
+      <div id="legend" class="popover" hidden></div>
+    </div>
+  </div>
+  <div id="map-tip" class="pop-tip" hidden></div>
+  <div class="map-tools" aria-label="Zoom controls" role="group">
+    <button id="zoom-out" title="Zoom out" aria-label="Zoom out"><i data-icon="minus"></i></button>
+    <output id="zoom-value" aria-label="Zoom level">100%</output>
+    <button id="zoom-in" title="Zoom in" aria-label="Zoom in"><i data-icon="plus"></i></button>
+    <button id="fit" title="Fit the atlas" aria-label="Fit the atlas"><i data-icon="fit"></i></button>
+  </div>
+  <div id="empty-map" hidden><h2>No matching problems</h2><button class="control" id="clear-filters">Clear filters</button></div>
+  <aside id="detail" class="detail" hidden aria-label="Problem detail"></aside>
+  <section id="workspace" hidden></section>
+</main>
+<dialog id="dialog"><div id="dialog-content"></div></dialog>
+<div id="announcement" class="sr" aria-live="polite"></div>
+<script src="app.js" type="module"></script>
+</body>
+</html>

@@ -1,0 +1,466 @@
+{
+  "date": "2026-11-26",
+  "source": "https://aimath.org/pastworkshops/kirbylistrep.pdf",
+  "edition": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf",
+  "source_sha256": null,
+  "reviews": [
+    {
+      "id": "KP-3.20",
+      "fingerprint": "3d17baf66c530dc7c2559d5a033ae86dd336d8ec57e62d8cba62c828b473c00c",
+      "status": "checked",
+      "locator": "Problem 3.20, PDF pp. 144–145",
+      "note": "Read the faithful-line-action and dual-essential-lamination problem. Its exact contrast with the L-space Conjecture is recorded below."
+    },
+    {
+      "id": "KP-3.21",
+      "fingerprint": "ae03b7b616f12e9a85fdd169b2044e5da6dd21c824efd0824d1db3bcb16f4af6",
+      "status": "checked",
+      "locator": "Problem 3.21, PDF pp. 145–146",
+      "note": "Read the finiteness questions for Anosov and pseudo-Anosov flows. No precise implication to another live statement was established."
+    },
+    {
+      "id": "KP-3.22",
+      "fingerprint": "543414d7ada853872722bf2eab1734ec5149a22d64b08e0b39a40b4e3e8589e7",
+      "status": "checked",
+      "locator": "Problem 3.22, PDF p. 146",
+      "note": "Read the regularity questions for virtual circle and interval actions of finite-volume hyperbolic 3-manifold groups. No distinct endpoint was supported."
+    },
+    {
+      "id": "KP-3.23",
+      "fingerprint": "13f1c8f51683e42710181d02457dc279521c5415bd68bc57eb7fa68f7af1b909",
+      "status": "checked",
+      "locator": "Problem 3.23, PDF p. 147",
+      "note": "Read the dimension-three Margulis-constant and Weeks-manifold uniqueness questions. No distinct endpoint was supported."
+    },
+    {
+      "id": "KP-3.24",
+      "fingerprint": "9910b783843abbf04ddd8ecb0e17489f7c3f80f226709b590895d030bdc672fb",
+      "status": "checked",
+      "locator": "Problem 3.24, PDF pp. 147–148",
+      "note": "Read the Cannon and planar-boundary Kleinian-group conjectures, including the PD3 reformulation. No new edge beyond the source's broader background was justified."
+    },
+    {
+      "id": "KP-3.25",
+      "fingerprint": "0777998e3a73fb9e0045e88f866bfeea69b4df18be0f1f84213c5cfbd164083b",
+      "status": "checked",
+      "locator": "Problem 3.25, PDF pp. 148–149",
+      "note": "Read both Bending Conjecture formulations for quasi-Fuchsian groups. No precise relationship to another catalog statement was established."
+    },
+    {
+      "id": "KP-3.26",
+      "fingerprint": "de7d1bad22302210a2b8ed32df1504eb22627d872de962b2579d46be3dd910b2",
+      "status": "checked",
+      "locator": "Problem 3.26, PDF p. 149",
+      "note": "Read the quantitative virtual-specialness problem for hyperbolic 3-manifolds. No distinct endpoint was supported."
+    },
+    {
+      "id": "KP-3.27",
+      "fingerprint": "efe03dd49398333c365fbdb68593ae41c57bc9664a8fb6a86ac948709e5c6afa",
+      "status": "checked",
+      "locator": "Problem 3.27, PDF pp. 150–151",
+      "note": "Read all homeomorphism and recognition complexity questions. Its reduction from efficient 3-sphere recognition to unknot recognition is already represented by the existing edge to Problem 1.76."
+    },
+    {
+      "id": "KP-3.28",
+      "fingerprint": "aa57004ffb9dc523f9ba22b88deaff32473bdc023587ac8a851df4d3a93473f6",
+      "status": "checked",
+      "locator": "Problem 3.28, PDF p. 151",
+      "note": "Read the quantitative Pachner-move problem and known tower-type bounds. No distinct endpoint was supported."
+    },
+    {
+      "id": "KP-3.29",
+      "fingerprint": "d7ce0bb3be2159414c926f81052ef7231c5230f8c63aea49961c912950852a7d",
+      "status": "checked",
+      "locator": "Problem 3.29, PDF pp. 151–152",
+      "note": "Read the effective virtual-positive-Betti-number questions and degree bounds. No precise implication to another statement was established."
+    },
+    {
+      "id": "KP-3.3",
+      "fingerprint": "bed07eae88a3e6409969b9037b988e1a2cf4016cf6de3a08336d22fad32a90c5",
+      "status": "checked",
+      "locator": "Problem 3.3, PDF pp. 133–134",
+      "note": "Read the geometric ideal-triangulation question and virtual existence result. No distinct endpoint was supported."
+    },
+    {
+      "id": "KP-3.30",
+      "fingerprint": "cc0502f1a686805cce0e0170904ddb7486126c5e2ca2afd1f72882f6316f4f27",
+      "status": "checked",
+      "locator": "Problem 3.30, PDF pp. 152–153",
+      "note": "Read the complexity questions for recognizing and constructing hyperbolic structures. No precise relationship to another live statement was established."
+    },
+    {
+      "id": "KP-3.31",
+      "fingerprint": "908e31f7ca488126720814c7880801ece7cfa24b8fa0eb8a35156b3d83a3d787",
+      "status": "checked",
+      "locator": "Problem 3.31, PDF p. 153",
+      "note": "Read decidability and certificate-complexity for left-orderability. Its L-space-conjecture consequence is already represented by the existing edge to Problem 3.48."
+    },
+    {
+      "id": "KP-3.32",
+      "fingerprint": "06442e4f8dcc605d69b6e67544654c0f884f6d8d397e6e6017a2612200e7c6ad",
+      "status": "checked",
+      "locator": "Problem 3.32, PDF p. 154",
+      "note": "Read the isotopy-decidability question for closed surfaces in R³. No distinct endpoint was supported."
+    },
+    {
+      "id": "KP-3.33",
+      "fingerprint": "f62bb5bbd880f6d0eff776e455af7e77450697a035a3c885887579e8c5006115",
+      "status": "checked",
+      "locator": "Problem 3.33, PDF p. 155",
+      "note": "Read Heegaard-genus monotonicity under degree-one maps. The analogous map setting in Problem 3.62 does not by itself give a mathematical implication, so no edge was added."
+    },
+    {
+      "id": "KP-3.34",
+      "fingerprint": "32279ce7ec462513a0513e57fd2b5c8733b7a499f631a3da4f82698bc9bf29ab",
+      "status": "checked",
+      "locator": "Problem 3.34, PDF p. 156",
+      "note": "Read the bounded-stabilization question for genus-g Heegaard splittings. No distinct endpoint was supported."
+    },
+    {
+      "id": "KP-3.35",
+      "fingerprint": "64fa52abf1a418beb55be63ab1845e264f8949400eb4a294c2e48212e16f8a57",
+      "status": "checked",
+      "locator": "Problem 3.35, PDF pp. 156–157",
+      "note": "Read rank-versus-Heegaard-genus questions for closed hyperbolic 3-manifolds. No precise implication to another statement was established."
+    },
+    {
+      "id": "KP-3.36",
+      "fingerprint": "6904c6d59b6410ca55b29ca3d2f977c7e7c470de3ea37c394d16f276bf05234d",
+      "status": "checked",
+      "locator": "Problem 3.36, PDF p. 157",
+      "note": "Read the Simple Loop Conjecture and its known geometric cases. No distinct endpoint was supported."
+    },
+    {
+      "id": "KP-3.37",
+      "fingerprint": "9fc6e8efd57a97eb5c5e0ed049008bb7e189cb669ee54fd39798e9a3cb382acf",
+      "status": "checked",
+      "locator": "Problem 3.37, PDF pp. 157–158",
+      "note": "Read linearity and representation-dimension questions for 3-manifold groups. The source's SU(2)/instanton background is thematic rather than a precise implication, so no edge was added."
+    },
+    {
+      "id": "KP-3.47",
+      "fingerprint": "9f5828f507f4760188cf7708f6bfd80434a1020efc75afd3eafb2b8849ae3d66",
+      "status": "checked",
+      "locator": "Problem 3.47, PDF p. 164",
+      "note": "Read both elliptic-Reeb-orbit questions. The automatic lead to AMR-041-0007 is only a title collision with unrelated Birkhoff-billiard periodic-orbit questions and was rejected."
+    },
+    {
+      "id": "KP-3.48",
+      "fingerprint": "c83f761191586582cb38f818f948f8737c0de9b5355a88af76963adb9c0bd7e1",
+      "status": "checked",
+      "locator": "Problem 3.48, PDF pp. 166–167",
+      "note": "Read all three clauses of the L-space Conjecture, known directions, and consequences. New exact links to Problems 3.20, 3.49, 3.53, 3.55, and 3.62 are recorded below; existing links to 3.31, 3.50, and 3.51 were not duplicated."
+    },
+    {
+      "id": "KP-3.49",
+      "fingerprint": "9198080b4c55a18f942b5780610867c6dc66a57a5124f28ebb6a193a9aa74ec3",
+      "status": "checked",
+      "locator": "Problem 3.49, PDF p. 167",
+      "note": "Read the proposed symplectic-filling characterization of the L-space conditions. Its direct extension of Problem 3.48 is recorded below."
+    },
+    {
+      "id": "KP-3.5",
+      "fingerprint": "f2976f618269711e8ba35df7f60a1ae58740fd1918744bfae2d2290bb694519b",
+      "status": "checked",
+      "locator": "Problem 3.5, PDF pp. 134–135",
+      "note": "Read the large-injectivity-radius and non-Haken tower questions. No distinct endpoint was supported."
+    },
+    {
+      "id": "KP-3.50",
+      "fingerprint": "d1764fcaf1e6d4b5b93aea8913e0f9b2d6f184356cad38424ba825fcaf5d6e1b",
+      "status": "checked",
+      "locator": "Problem 3.50, PDF pp. 167–168",
+      "note": "Read the Floer Poincaré Conjecture and its stated route with the L-space Conjecture. That joint implication is already represented by the existing edge to Problem 3.48."
+    },
+    {
+      "id": "KP-3.51",
+      "fingerprint": "fac5f421d3231ec2cbca718daa138d54ee04371de78b98609c5a48d6fc51090c",
+      "status": "checked",
+      "locator": "Problem 3.51, PDF pp. 168–169",
+      "note": "Read the SU(2)-abelian-to-instanton-L-space question and its conditional consequences. Existing joint-implication edges to Problems 3.48 and 3.59 were retained; its direct relation to the representation problem 3.52 is recorded below."
+    },
+    {
+      "id": "KP-3.52",
+      "fingerprint": "b6ebecd75d96fc612ed659b61ed5de63256bb848ee9be9ef2aff2bd0a57dc934",
+      "status": "checked",
+      "locator": "Problem 3.52, PDF pp. 168–169",
+      "note": "Read both nontrivial and nonabelian SU(2)-representation questions. Its instanton-L-space counterpart and the Floer-isomorphism input are recorded below."
+    },
+    {
+      "id": "KP-3.53",
+      "fingerprint": "255c262bfc31786149b134033734c6aebc7ac16e78913921538f083b2313ef52",
+      "status": "checked",
+      "locator": "Problem 3.53, PDF pp. 169–170",
+      "note": "Read the strong-L-space classification question, the non-left-orderability theorem, and comparison with instanton and monopole analogues. Its role as evidence inside the L-space program is recorded below."
+    },
+    {
+      "id": "KP-3.54",
+      "fingerprint": "d7572504e41aa4164e3eb4b36bb71739aa0557548c0883f4c26228446100245e",
+      "status": "checked",
+      "locator": "Problem 3.54, PDF p. 170",
+      "note": "Read the torsion questions for Heegaard and knot Floer homology. No precise implication to another live statement was established."
+    },
+    {
+      "id": "KP-3.55",
+      "fingerprint": "a2b35003e95f0fb44bafa498d09208d8cc1111812d202755f1c60ba2bdcbedfd",
+      "status": "checked",
+      "locator": "Problem 3.55, PDF pp. 170–171",
+      "note": "Read the F₂-summand questions. The source's explicit route from the taut-foliation clause of the L-space Conjecture is recorded below."
+    },
+    {
+      "id": "KP-3.56",
+      "fingerprint": "0cf2950837befb8859fb17c7d1dc3633ee6726df8cf4630f0beab702dbd58f98",
+      "status": "checked",
+      "locator": "Problem 3.56, PDF pp. 171–172",
+      "note": "Read the four Seiberg–Witten Floer spectrum questions. The lattice-spectrum construction in Problem 3.57 is an explicit computational route and is recorded below."
+    },
+    {
+      "id": "KP-3.57",
+      "fingerprint": "7a6051726cde630e860a17bd94d654ac2a3d20e9cc88438963d49a02b576adb3",
+      "status": "checked",
+      "locator": "Problem 3.57, PDF pp. 172–173",
+      "note": "Read the equivariant lattice-homotopy construction problem and the known restricted lattice-spectrum calculation. Its direct application to Problem 3.56 is recorded below."
+    },
+    {
+      "id": "KP-3.58",
+      "fingerprint": "12ec734a23d80f804e16a44f10ed6b0c396f59c1e0e6a3658cb1a49e6a7696ce",
+      "status": "checked",
+      "locator": "Problem 3.58, PDF p. 173",
+      "note": "Read the cobordism-natural Heegaard/monopole Floer comparison and mixed-invariant equality. Its stated role in computing Donaldson invariants in Problem 3.60 is recorded below."
+    },
+    {
+      "id": "KP-3.59",
+      "fingerprint": "3b6c0c32b1d10d3e5fb8d06d171b66cd1fa2dbf3294b7c75120a14cae90ab7e7",
+      "status": "checked",
+      "locator": "Problem 3.59, PDF pp. 173–174",
+      "note": "Read the instanton/Heegaard Floer isomorphism problem and sutured formulation. Existing conditional links were retained; its role in the SU(2)-representation route for Problem 3.52 is recorded below."
+    },
+    {
+      "id": "KP-3.6",
+      "fingerprint": "9d91f86efc8b6ede84e13a332a4a086db5147d13c46fb8379b0f89947a6989eb",
+      "status": "checked",
+      "locator": "Problem 3.6, PDF pp. 135–136",
+      "note": "Read the torsion-homology versus hyperbolic-volume growth question for cofinal towers. No precise relationship to another live statement was established."
+    },
+    {
+      "id": "KP-3.60",
+      "fingerprint": "8afa1e3605ecfc59821f81cbfc09f67aefd42987d6bcda8d36468bea3463305d",
+      "status": "checked",
+      "locator": "Problem 3.60, PDF p. 174",
+      "note": "Read the algorithmic computation problem for instanton Floer and Donaldson invariants. Its source-cited dependence on Problem 3.58 is recorded below."
+    },
+    {
+      "id": "KP-3.61",
+      "fingerprint": "3cedc1127b90202423bd58d8166ec6f94660c47a24171ddf93c3bc830003301e",
+      "status": "checked",
+      "locator": "Problem 3.61, PDF pp. 174–175",
+      "note": "Read genus-two mutation invariance for Heegaard Floer dimension and its sutured strengthening. The old-list reference is historical, not a current catalog endpoint."
+    },
+    {
+      "id": "KP-3.62",
+      "fingerprint": "4e934f67de8c420c432f0bdca10fe52693b15048d20cafea0a425ad5d8e1d120",
+      "status": "checked",
+      "locator": "Problem 3.62, PDF pp. 175–176",
+      "note": "Read Floer-rank monotonicity under degree-one and nonzero-degree maps. Its alternative derivation of L-space monotonicity from Problem 3.48 is recorded below."
+    },
+    {
+      "id": "KP-3.63",
+      "fingerprint": "cb5e2b586a934d996ce14663ee52ef7551492846b3bbda250f2bd5fa04629b0f",
+      "status": "checked",
+      "locator": "Problem 3.63, PDF pp. 176–177",
+      "note": "Read the Dirac eta-invariant computation problem, APS correction term, and reduction-mod-integers strategy. Its Chern–Simons bridge to Problem 3.64 is recorded below."
+    },
+    {
+      "id": "KP-3.64",
+      "fingerprint": "6e14a9c257b5c203f77e37244104cfc3db9ae7dc2e797f4273733f88ac08b35f",
+      "status": "checked",
+      "locator": "Problem 3.64, PDF pp. 177–178",
+      "note": "Read the rationality question for flat SU(2) Chern–Simons invariants and the hyperbolic Yoshida formula. Its eta-invariant bridge and precise volume-rationality link are recorded below."
+    },
+    {
+      "id": "KP-4.101",
+      "fingerprint": "8356416e66e09fc669d2be5cdc15e9280a4f2f3fab637d7517ecebb9cbbdf34a",
+      "status": "checked",
+      "locator": "Problem 4.101, PDF pp. 273–274",
+      "note": "Read the smooth symplectic-isotopy problem in CP², known degree range, and obstruction strategies. Its no-lead relationship to Problem 4.109 is already represented by the existing potential-counterexample edge."
+    }
+  ],
+  "connections": [
+    {
+      "a": "KP-3.20",
+      "b": "KP-3.48",
+      "type": "Orderability-to-foliation comparison",
+      "detail": "Problem 3.20 assumes a faithful action of π₁(M) on R, equivalently left-orderability, and asks for a dual transversely orientable essential lamination. Its remarks contrast this with Problem 3.48: the L-space Conjecture would give a stronger coorientable taut foliation, while 3.20 asks for the weaker lamination with the extra requirement that it be dual to the specified action.",
+      "sources": [
+        {
+          "url": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf#page=144",
+          "title": "K3 problem list · Problem 3.20 and Remark (2) (PDF pp. 144–145)"
+        },
+        {
+          "url": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf#page=166",
+          "title": "K3 problem list · L-space Conjecture, Problem 3.48 (PDF p. 166)"
+        }
+      ]
+    },
+    {
+      "a": "KP-3.48",
+      "b": "KP-3.49",
+      "type": "Proposed contact-geometric characterization",
+      "detail": "Problem 3.48 proposes three equivalent conditions for prime rational homology spheres: left-orderable fundamental group, failure to be an L-space, and existence of a coorientable taut foliation. Problem 3.49 asks whether any of those same conditions is also equivalent to admitting a contact structure with a symplectic filling having b₂⁺>0, so it is a direct proposed fourth characterization of the L-space package.",
+      "sources": [
+        {
+          "url": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf#page=166",
+          "title": "K3 problem list · Problem 3.48 (PDF p. 166)"
+        },
+        {
+          "url": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf#page=167",
+          "title": "K3 problem list · Problem 3.49 (PDF p. 167)"
+        }
+      ]
+    },
+    {
+      "a": "KP-3.48",
+      "b": "KP-3.53",
+      "type": "Strong-L-space evidence for orderability clause",
+      "detail": "Problem 3.53 asks whether every strong L-space is a branched double cover of an alternating link. Its remarks explain the link to Problem 3.48: strong L-spaces are L-spaces and Levine–Lewallen proved their fundamental groups are not left-orderable, exactly matching the L-space Conjecture's predicted L-space/orderability direction for this more rigid subclass.",
+      "sources": [
+        {
+          "url": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf#page=166",
+          "title": "K3 problem list · Problem 3.48 (PDF p. 166)"
+        },
+        {
+          "url": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf#page=169",
+          "title": "K3 problem list · Problem 3.53, Remarks (4)–(7) (PDF pp. 169–170)"
+        }
+      ]
+    },
+    {
+      "a": "KP-3.48",
+      "b": "KP-3.55",
+      "type": "Taut-foliation route to an F₂ summand",
+      "detail": "Problem 3.55(b) asks whether nonzero reduced Heegaard Floer homology always contains an F₂ summand. Lin proved this when the manifold admits a taut foliation; consequently, as the source states, the taut-foliation part of the L-space Conjecture in Problem 3.48 would give an affirmative answer to 3.55(b).",
+      "sources": [
+        {
+          "url": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf#page=166",
+          "title": "K3 problem list · Problem 3.48 (PDF p. 166)"
+        },
+        {
+          "url": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf#page=171",
+          "title": "K3 problem list · Problem 3.55, Remark (2) (PDF p. 171)"
+        }
+      ]
+    },
+    {
+      "a": "KP-3.48",
+      "b": "KP-3.62",
+      "type": "L-space monotonicity under degree-one maps",
+      "detail": "Problem 3.62 asks whether Floer ranks are monotone under degree-one maps and notes that such monotonicity would send an L-space source to an L-space target. Problem 3.48 supplies a different conditional proof for prime rational homology spheres: nonzero degree pulls left-orderability back from the target to the source, so the L-space Conjecture forces L-space status to descend from source to target.",
+      "sources": [
+        {
+          "url": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf#page=166",
+          "title": "K3 problem list · Problem 3.48, Remark (5) (PDF p. 166)"
+        },
+        {
+          "url": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf#page=175",
+          "title": "K3 problem list · Problem 3.62, Remark (5) (PDF p. 175)"
+        }
+      ]
+    },
+    {
+      "a": "KP-3.51",
+      "b": "KP-3.52",
+      "type": "Floer consequence of SU(2)-abelianity",
+      "detail": "Problem 3.52 asks which 3-manifold groups admit nontrivial or irreducible SU(2) representations. The failure mode—every SU(2) representation having abelian image—is exactly the hypothesis of Problem 3.51, which asks whether every rational homology sphere in that representation-theoretic class must be an instanton L-space.",
+      "sources": [
+        {
+          "url": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf#page=168",
+          "title": "K3 problem list · Problem 3.51 (PDF p. 168)"
+        },
+        {
+          "url": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf#page=169",
+          "title": "K3 problem list · Problem 3.52 and Remark (6) (PDF pp. 168–169)"
+        }
+      ]
+    },
+    {
+      "a": "KP-3.52",
+      "b": "KP-3.59",
+      "type": "Floer-isomorphism input to SU(2) representations",
+      "detail": "Problem 3.52(a) asks whether every closed 3-manifold other than S³ has a nontrivial SU(2) representation. Its remarks state that, for irreducible integer homology spheres, an affirmative answer would follow by combining the instanton/Heegaard Floer isomorphism sought in Problem 3.59 with the Floer Poincaré classification in Problem 3.50: absence of irreducible SU(2) representations forces minimal instanton homology, hence minimal Heegaard Floer homology, leaving only the classified L-spaces.",
+      "sources": [
+        {
+          "url": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf#page=168",
+          "title": "K3 problem list · Problem 3.52, Remark (3) (PDF p. 168)"
+        },
+        {
+          "url": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf#page=173",
+          "title": "K3 problem list · Problem 3.59 (PDF pp. 173–174)"
+        }
+      ]
+    },
+    {
+      "a": "KP-3.56",
+      "b": "KP-3.57",
+      "type": "Combinatorial route to Floer-spectrum computation",
+      "detail": "Problem 3.56(d) asks for an algorithm computing Seiberg–Witten Floer spectra. Problem 3.57 proposes the needed combinatorial model for plumbed 3-manifolds: an equivariant lattice homotopy type computing the Seiberg–Witten Floer homotopy type. The source says the restricted lattice-spectrum construction already yields such computations in some cases and explicitly points back to 3.56.",
+      "sources": [
+        {
+          "url": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf#page=171",
+          "title": "K3 problem list · Problem 3.56(d) (PDF p. 171)"
+        },
+        {
+          "url": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf#page=172",
+          "title": "K3 problem list · Problem 3.57 and comparison to 3.56 (PDF pp. 172–173)"
+        }
+      ]
+    },
+    {
+      "a": "KP-3.58",
+      "b": "KP-3.60",
+      "type": "Comparison theorem as a computational bridge",
+      "detail": "Problem 3.60 asks for algorithms computing instanton Floer homology and Donaldson invariants. Its remarks point to the Heegaard Floer algorithms already available and to Problem 3.58: a cobordism-natural Heegaard/monopole Floer isomorphism would identify the Heegaard mixed invariant with the Seiberg–Witten invariant, which Witten's conjecture then relates to Donaldson invariants of simple-type 4-manifolds.",
+      "sources": [
+        {
+          "url": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf#page=173",
+          "title": "K3 problem list · Problem 3.58 (PDF p. 173)"
+        },
+        {
+          "url": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf#page=174",
+          "title": "K3 problem list · Problem 3.60 and its Problem 3.58 bridge (PDF p. 174)"
+        }
+      ]
+    },
+    {
+      "a": "KP-3.63",
+      "b": "KP-3.64",
+      "type": "APS bridge from eta to Chern–Simons invariants",
+      "detail": "Problem 3.63 seeks a computation of the Dirac eta-invariant on spin hyperbolic 3-manifolds. Its remarks propose understanding eta modulo integers and state that this reduction is related, through Atiyah–Patodi–Singer theory, to a Chern–Simons invariant; Problem 3.64 is the adjacent rationality problem for Chern–Simons invariants of flat SU(2) connections.",
+      "sources": [
+        {
+          "url": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf#page=177",
+          "title": "K3 problem list · Problem 3.63, Remarks (2) and (4) (PDF p. 177)"
+        },
+        {
+          "url": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf#page=178",
+          "title": "K3 problem list · Problem 3.64 (PDF pp. 177–178)"
+        }
+      ]
+    },
+    {
+      "a": "KP-3.64",
+      "b": "KP-3.2",
+      "type": "Yoshida formula links rationality questions",
+      "detail": "Problem 3.64 asks whether Chern–Simons invariants of flat connections are rational. For a hyperbolic 3-manifold, its remarks give Yoshida's formula relating the complex Chern–Simons invariant to the Levi-Civita Chern–Simons invariant and hyperbolic volume; the source therefore states that this rationality problem is closely tied to Problem 3.2, which asks for hyperbolic 3-manifold volumes that are not all rationally related.",
+      "sources": [
+        {
+          "url": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf#page=177",
+          "title": "K3 problem list · Problem 3.64, Remark (6) (PDF p. 178)"
+        },
+        {
+          "url": "https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf#page=132",
+          "title": "K3 problem list · Problem 3.2 (PDF p. 132)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,345 @@
+{
+  "date": "2026-11-26",
+  "source": "https://arxiv.org/abs/1809.07200",
+  "edition": "https://arxiv.org/pdf/1809.07200v2",
+  "reviews": [
+    {
+      "id": "AMR-022-6026",
+      "fingerprint": "94f9f003a33b14a31cb3ee943aae545415167fa9ede6befb7b967715d33cae06",
+      "status": "checked",
+      "locator": "Problem 6.26, PDF pp. 126–127",
+      "note": "Read the coefficient and integral-means conjectures and the update; the explicit dependence on Problem 6.2 is recorded below."
+    },
+    {
+      "id": "AMR-022-6027",
+      "fingerprint": "89aebbfed44aae91498f55ca81aa5696cce92218f83b77459f234e853574c9ec",
+      "status": "checked",
+      "locator": "Problem 6.27, PDF p. 127",
+      "note": "Read the numbered problem and update. No distinct catalog endpoint is mathematically linked beyond broad coefficient-estimate subject matter."
+    },
+    {
+      "id": "AMR-022-6028",
+      "fingerprint": "9497b9943d70f2e20458f05c2b3f53a7882b73a49743fb4ac1513fc0762ab43f",
+      "status": "checked",
+      "locator": "Problem 6.28, PDF pp. 127–128",
+      "note": "Read the Hadamard-convolution norm conjecture and its stated relation to Robertson's conjecture; supported relationships are recorded below."
+    },
+    {
+      "id": "AMR-022-6029",
+      "fingerprint": "8400eb0ac4046c33cad1e6fc0112547243ceeffdb585f7b43afad2885510bfbd",
+      "status": "checked",
+      "locator": "Problem 6.29, PDF p. 128",
+      "note": "Read the convolution nonvanishing characterization and universal-preserver question; its complementary relationship to 6.28 is recorded below."
+    },
+    {
+      "id": "AMR-022-6030",
+      "fingerprint": "b5217db70a97de3fda06d6b85bb094dfae2813394e8980d023622179c9d99ea4",
+      "status": "checked",
+      "locator": "Problem 6.30, PDF p. 128",
+      "note": "Read the integral-means statement and update. No distinct catalog endpoint is supported by the source."
+    },
+    {
+      "id": "AMR-022-6031",
+      "fingerprint": "4dc297d6b9dd5c331f2a3c567e29d3f3a483a5867fac758d217233af66d2831f",
+      "status": "checked",
+      "locator": "Problem 6.31, PDF pp. 128–129",
+      "note": "Read the coefficient-asymptotics problem and update. No distinct catalog endpoint is supported by the source."
+    },
+    {
+      "id": "AMR-022-6032",
+      "fingerprint": "74d99d248c72bc61a20c747f9a1f084947dd2c4064f2294d4b8719bc636daa2f",
+      "status": "checked",
+      "locator": "Problem 6.32, PDF p. 129",
+      "note": "Read the radial-angle slit-domain problem; the already-cataloged geometric variant with 6.33 was verified."
+    },
+    {
+      "id": "AMR-022-6033",
+      "fingerprint": "46447660c25286f780439e7021d68949e23081795a7a4d16cdcd557c8d33156f",
+      "status": "checked",
+      "locator": "Problem 6.33, PDF p. 129",
+      "note": "Read the sector-contained slit variant and verified the existing connection to Problem 6.32."
+    },
+    {
+      "id": "AMR-022-6034",
+      "fingerprint": "e394b5026f44940320028fdc1aec51fc0240365fc37c36a742835eda96f590b2",
+      "status": "checked",
+      "locator": "Problem 6.34, PDF p. 129",
+      "note": "Read the Ruscheweyh-class problem and update. No distinct catalog endpoint is supported by the source."
+    },
+    {
+      "id": "AMR-022-6035",
+      "fingerprint": "ca654f8bca7b66d2974066379f86756e6b0611fe14e25b213d45feb50fd35669",
+      "status": "checked",
+      "locator": "Problem 6.35, PDF pp. 129–130",
+      "note": "Read the omitted-set characterization problem and update. No distinct catalog endpoint is supported by the source."
+    },
+    {
+      "id": "AMR-022-6037",
+      "fingerprint": "52c3cae0e57f26d79225ca6024a9d6ba079bec4dd06eb1d2112bb89e57a2595c",
+      "status": "checked",
+      "locator": "Problem 6.37, PDF p. 131",
+      "note": "Read the odd-univalent coefficient-difference problem and update. Its numbered follow-up 6.38 is not a live catalog record, so no pair was added."
+    },
+    {
+      "id": "AMR-022-6039",
+      "fingerprint": "98a20da8cb904002531a4dc04fb3b0108f9ccaeb047f6b2e88e62fff995acdfa",
+      "status": "checked",
+      "locator": "Problem 6.39, PDF pp. 131–132",
+      "note": "Read Robertson's squared-coefficient conjecture and verified both the existing 6.42 implication and the stated comparison with 6.28."
+    },
+    {
+      "id": "AMR-022-6040",
+      "fingerprint": "bea0a6b3587e6b68db720c604e9c5eb796f847c683be5cc57a0657416ea8ce19",
+      "status": "checked",
+      "locator": "Problem 6.40, PDF p. 132",
+      "note": "Read the real-coefficient and absolute-value inequalities. No distinct catalog endpoint is directly supported."
+    },
+    {
+      "id": "AMR-022-6042",
+      "fingerprint": "11708efea98d5e320c22f6e65c45f435d6734f9769f9eb840d4143b42803941e",
+      "status": "checked",
+      "locator": "Problem 6.42, PDF p. 133",
+      "note": "Read the logarithmic-coefficient inequality and verified the existing implication to Problem 6.39 and follow-up in 6.43."
+    },
+    {
+      "id": "AMR-022-6043",
+      "fingerprint": "d082c3c1a8aed561221434dbbf5ec30b8623b4c882d4c2b62c5dfb0e1e7bae21",
+      "status": "checked",
+      "locator": "Problem 6.43, PDF pp. 133–134",
+      "note": "Read the radial absolute-sum estimate and update; the existing connection to the notation and coefficients of 6.42 was verified."
+    },
+    {
+      "id": "AMR-022-6047",
+      "fingerprint": "652a1f9784cd210f8cba8c72cf20c79177ae3be8d6cbdd2f9f3555326e394aa7",
+      "status": "checked",
+      "locator": "Problem 6.47, PDF p. 135",
+      "note": "Read the simultaneous univalence coefficient problem and update. No distinct catalog endpoint is supported."
+    },
+    {
+      "id": "AMR-022-6048",
+      "fingerprint": "936a63276707bc10cfc37e03f6db097b15904e875dfabaa9876917b3804cd4c0",
+      "status": "checked",
+      "locator": "Problem 6.48, PDF p. 136",
+      "note": "Read the three one-parameter coefficient problems and verified the existing extreme-point follow-up in 6.49."
+    },
+    {
+      "id": "AMR-022-6049",
+      "fingerprint": "2016c791622de7704d8d0f7667fafa0725172f0c92c9da967472ef3819dec574",
+      "status": "checked",
+      "locator": "Problem 6.49, PDF pp. 136–137",
+      "note": "Read the extreme-point questions and verified the existing reuse of the Basilevic and strongly-starlike classes from 6.48."
+    },
+    {
+      "id": "AMR-022-6050",
+      "fingerprint": "37c7601d484a7477d642bf6c66acca2573efc89ac93e2f8ed776f92b91f64d67",
+      "status": "checked",
+      "locator": "Problem 6.50, PDF p. 137",
+      "note": "Read the exterior-map geometric-mean coefficient problem and update. No distinct catalog endpoint is supported."
+    },
+    {
+      "id": "AMR-022-6051",
+      "fingerprint": "28525828f77d0382fdbb3f3e95f501c14e308b41b818b2ac12cd0addca46e802",
+      "status": "checked",
+      "locator": "Problem 6.51, PDF p. 137",
+      "note": "Read the multiply connected Dirichlet-energy extremal problem and update. No distinct catalog endpoint is supported."
+    },
+    {
+      "id": "AMR-022-6052",
+      "fingerprint": "f18dc05bc358a2115852353e504e5c355d39ae577600c2b8fc40e011e09012e3",
+      "status": "checked",
+      "locator": "Problem 6.52, PDF p. 137",
+      "note": "Read the range-preserving bounded-univalent perturbation problem and update. No distinct catalog endpoint is supported."
+    },
+    {
+      "id": "AMR-022-6054",
+      "fingerprint": "b234612fe93bca7f5f4831d5c6efd6065087454c21ba0fd6ec27ec2a274aeaad",
+      "status": "checked",
+      "locator": "Problem 6.54, PDF p. 138",
+      "note": "Read the Faber-polynomial coefficient-region problem and update. No distinct catalog endpoint is supported."
+    },
+    {
+      "id": "AMR-022-6055",
+      "fingerprint": "0cf6e0592184d241ad1ceaa3ab4a443fdcf69c8cefcad875e28772b555235f4f",
+      "status": "checked",
+      "locator": "Problem 6.55, PDF p. 138",
+      "note": "Read the boundary-set image-measure problem and update. No distinct catalog endpoint is supported."
+    },
+    {
+      "id": "AMR-022-6056",
+      "fingerprint": "5b73bbb2381837290ded8106b0b60036f922a16be82e9f3fd3114908d7ddda9c",
+      "status": "checked",
+      "locator": "Problem 6.56, PDF p. 138",
+      "note": "Read the quasiconformal-extension coefficient problem and update. No distinct catalog endpoint is supported."
+    },
+    {
+      "id": "AMR-022-6058",
+      "fingerprint": "e9dd694177be810cd94d3a2535e0ea8284e287686c411467c357bcbfcb3eb550",
+      "status": "checked",
+      "locator": "Problem 6.58, PDF p. 139",
+      "note": "Read the Golusin-inequality sharpening problem. Its definition-bearing Problem 6.57 is not a live catalog record, so no pair was added."
+    },
+    {
+      "id": "AMR-022-6060",
+      "fingerprint": "8b0a20fcf210a9462baf0ca5749ed6b6bac7a2dca60d21460581d79dd54654f3",
+      "status": "checked",
+      "locator": "Problem 6.60, PDF p. 140",
+      "note": "Read the conformal welding regularity problem and update. No distinct catalog endpoint is directly supported."
+    },
+    {
+      "id": "AMR-022-6061",
+      "fingerprint": "91605d8854f989f3f3e9845f0f7b58f68e5d51409ae28c392c5e2665a74235eb",
+      "status": "checked",
+      "locator": "Problem 6.61, PDF p. 140",
+      "note": "Read the rectifiability question for isometric sewing; its bounded-boundary-rotation specialization is recorded below."
+    },
+    {
+      "id": "AMR-022-6062",
+      "fingerprint": "04f29367ea3439695663f51c88fa5c1f3a3d15eded13134c6fcf969e850f29ea",
+      "status": "checked",
+      "locator": "Problem 6.62, PDF p. 140",
+      "note": "Read the bounded-boundary-rotation sewing problem and its known stronger conclusion; the specialization of 6.61 is recorded below."
+    },
+    {
+      "id": "AMR-022-6063",
+      "fingerprint": "f23f7191b2e1a60340545bc8517f1fc94df6ee9dfb3dec66dcd374aec6986447",
+      "status": "checked",
+      "locator": "Problem 6.63, PDF pp. 140–141",
+      "note": "Read the hyperbolic-end stability problem for half-strip sewing. Shared sewing terminology alone did not support another edge."
+    },
+    {
+      "id": "AMR-022-6064",
+      "fingerprint": "5603859e1a2aa70260301d9a60d3aebf34d7846871440657e1ba58ae68699632",
+      "status": "checked",
+      "locator": "Problem 6.64, PDF p. 141",
+      "note": "Read the alpha-convex coefficient problem and update. No distinct catalog endpoint is supported."
+    },
+    {
+      "id": "AMR-022-6065",
+      "fingerprint": "0512e38ac48c6ef665179d50f0085d4d27d5e2951a5641749b856f51290c5ecd",
+      "status": "checked",
+      "locator": "Problem 6.65, PDF p. 141",
+      "note": "Read the bounded starlike a3 extremal problem and update. No distinct catalog endpoint is supported."
+    },
+    {
+      "id": "AMR-022-6068",
+      "fingerprint": "15f3572d936e29217b83ea0186b6367642025a75096dab5757bd3014fded093f",
+      "status": "checked",
+      "locator": "Problem 6.68, PDF p. 142",
+      "note": "Read the Schwarzian/pre-Schwarzian convergence problem. Its stated consequence, Problem 6.69, is not a live catalog record."
+    },
+    {
+      "id": "AMR-022-6071",
+      "fingerprint": "a7170ca3a78147ce61c3d7fd7daa29849683fa19fa444473c3109578118818e4",
+      "status": "checked",
+      "locator": "Problem 6.71, PDF p. 143",
+      "note": "Read the logarithmic-derivative integral-means problem and update. No distinct catalog endpoint is supported."
+    },
+    {
+      "id": "AMR-022-6072",
+      "fingerprint": "98d4a344a4c9a1527430b246c52cb2aaedb097a83b1aa80aa569d4a0e899558f",
+      "status": "checked",
+      "locator": "Problem 6.72, PDF p. 143",
+      "note": "Read the omitted-arc geometry questions and update. No distinct catalog endpoint is supported."
+    },
+    {
+      "id": "AMR-022-6074",
+      "fingerprint": "16728f01155023c88f159a834743bc3e277429218c2dda0e9d8cc924c827375a",
+      "status": "checked",
+      "locator": "Problem 6.74, PDF p. 144",
+      "note": "Read the boundary maximum problem for partial sums and update. No distinct catalog endpoint is supported."
+    },
+    {
+      "id": "AMR-022-6075",
+      "fingerprint": "578148c164c4775cf10b1eb750039ed4e3e326f0d647f5e629a0f40ebc3d4a74",
+      "status": "checked",
+      "locator": "Problem 6.75, PDF p. 144",
+      "note": "Read the coefficient-profile problem for univalent polynomials and update. Nearby problems use related polynomial classes but do not state an implication."
+    },
+    {
+      "id": "AMR-022-6076",
+      "fingerprint": "3fd110e867b368fe67c320bcc7430f54061e28f551399a69cc733aa0f160ca59",
+      "status": "checked",
+      "locator": "Problem 6.76, PDF p. 144",
+      "note": "Read the bi-univalent polynomial coefficient problem and update. No precise cross-problem implication is stated."
+    },
+    {
+      "id": "AMR-022-6077",
+      "fingerprint": "dd9f08372fe2e174b584462fcb8371626684624f93dd8f609278a2acadbfecee",
+      "status": "checked",
+      "locator": "Problem 6.77, PDF pp. 144–145",
+      "note": "Read the boundary integral extremal problem for univalent polynomials and update. No precise cross-problem implication is stated."
+    },
+    {
+      "id": "AMR-022-6078",
+      "fingerprint": "f02b294da3cbd3e5a895c1751f0b0fcadfee6774459b654d1f0effd175a5a200",
+      "status": "checked",
+      "locator": "Problem 6.78, PDF p. 145",
+      "note": "Read the spherical-area extremal problem and update. No distinct catalog endpoint is supported."
+    },
+    {
+      "id": "AMR-022-6080",
+      "fingerprint": "28b4f63a502785106f8b13a601e1a21e27658c94daa0019969bee95d820c3ba9",
+      "status": "checked",
+      "locator": "Problem 6.80, PDF p. 145",
+      "note": "Read the normality question for the first antiderivative and update. No distinct catalog endpoint is supported."
+    }
+  ],
+  "connections": [
+    {
+      "a": "AMR-022-6026",
+      "b": "AMR-022-6002",
+      "type": "Bieberbach constant settles a special case",
+      "detail": "Problem 6.26 asks for sharp coefficient bounds for zero-free circumferentially mean p-valent functions. In the univalent case its discussion bounds |a_n| by 4K_0|a_0|n, where K_0 is exactly the asymptotic coefficient constant from Problem 6.2; the update then uses K_0=1 from de Branges' theorem to settle the stated Littlewood consequence.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200v2#page=116",
+          "title": "Hayman & Lingham · Problem 6.2 and de Branges update (PDF pp. 115–116)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200v2#page=127",
+          "title": "Hayman & Lingham · Problem 6.26 and use of K₀ (PDF p. 127)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-6028",
+      "b": "AMR-022-6029",
+      "type": "Quantitative and qualitative convolution tests",
+      "detail": "Problem 6.28 asks for a quantitative sup-norm bound on the Hadamard convolution P*f when f is univalent. Problem 6.29 keeps the same convolution notation and asks a qualitative counterpart: characterize the starlike kernels F whose convolution with every f in S never vanishes in the punctured disc.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200v2#page=128",
+          "title": "Hayman & Lingham · Problems 6.28–6.29 (PDF pp. 127–128)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-6028",
+      "b": "AMR-022-6039",
+      "type": "Weaker convolution route to Robertson's conjecture",
+      "detail": "Problem 6.28 proposes a Hadamard-convolution norm inequality and explicitly says it is weaker than Robertson's conjecture. Problem 6.39 states that Robertson conjecture as the squared-coefficient bound for the odd transform h(z)={f(z²)}^{1/2}; thus 6.28 is presented as a weaker route toward the precise inequality asked in 6.39.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200v2#page=128",
+          "title": "Hayman & Lingham · Problem 6.28 and comparison with Robertson (PDF pp. 127–128)"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200v2#page=132",
+          "title": "Hayman & Lingham · Problem 6.39, Robertson's conjecture (PDF p. 131)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-6061",
+      "b": "AMR-022-6062",
+      "type": "Bounded-rotation specialization of conformal sewing",
+      "detail": "Problem 6.61 asks whether an admissible isometric sewing of equal-length rectifiable Jordan curves produces a rectifiable seam on the resulting sphere. Problem 6.62 imposes the stronger hypothesis that both boundary curves have bounded boundary rotation; under that hypothesis rectifiability is automatic and the seam is known to have bounded boundary rotation, leaving the sharper request for a function-theoretic proof.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200v2#page=141",
+          "title": "Hayman & Lingham · Problems 6.61–6.62 (PDF p. 140)"
+        }
+      ]
+    }
+  ]
+}

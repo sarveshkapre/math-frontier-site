@@ -1,0 +1,96 @@
+{
+  "date": "2026-12-03",
+  "source": "https://www.claymath.org/millennium-problems/",
+  "reviews": [
+    {
+      "id": "MPP-002",
+      "fingerprint": "c1c3ea5d5275507ee89542505dfeb2520d6c4bedb8b640692a3e9bae3ec8b973",
+      "status": "checked",
+      "locator": "Clay Riemann Hypothesis description and linked problem statement. Compare the formal statement verification, Rodgers–Tao abstract, Carneiro–Milinovich §1, Riemann–von Mangoldt zero count and Montgomery pp. 181–182.",
+      "note": "The classical theorem places every nontrivial zeta zero on the critical line. It settles three exact atlas questions via existing results. For pair correlation it discharges the hypothesis while the full spacing law remains open."
+    }
+  ],
+  "connections": [
+    {
+      "a": "MPP-002",
+      "b": "AMR-093-0062",
+      "type": "Determines the exact value",
+      "detail": "The Riemann hypothesis says the de Bruijn–Newman constant is at most zero. Rodgers and Tao proved it is at least zero. Together these results determine the constant exactly: it is zero.",
+      "sources": [
+        {
+          "title": "Rodgers and Tao · The two inequalities",
+          "url": "https://arxiv.org/abs/1801.05914v5"
+        },
+        {
+          "title": "Lean FRO and Mathlib · Independent verification",
+          "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+        },
+        {
+          "title": "Clay Mathematics Institute · Riemann hypothesis statement",
+          "url": "https://www.claymath.org/millennium/riemann-hypothesis/"
+        }
+      ]
+    },
+    {
+      "a": "MPP-002",
+      "b": "NT-067",
+      "type": "Implies the growth bound",
+      "detail": "Littlewood’s estimate under the Riemann hypothesis bounds the logarithm of the size of the zeta function on the critical line by a constant times log(t) / log(log(t)). This gives growth slower than every positive power of t, as the Lindelöf hypothesis asks.",
+      "sources": [
+        {
+          "title": "Carneiro and Milinovich · §1, Littlewood’s estimate",
+          "url": "https://arxiv.org/html/2403.17803v1#S1"
+        },
+        {
+          "title": "Lean FRO and Mathlib · Independent verification",
+          "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+        },
+        {
+          "title": "Clay Mathematics Institute · Riemann hypothesis statement",
+          "url": "https://www.claymath.org/millennium/riemann-hypothesis/"
+        }
+      ]
+    },
+    {
+      "a": "MPP-002",
+      "b": "OWR-11695860-016",
+      "type": "Implies the density estimate",
+      "detail": "The density question counts zeros on or to the right of a vertical line. The Riemann hypothesis gives zero strictly to the right of real part one half. At one half the classical total zero count grows on the order of T log T, which also satisfies the requested estimate.",
+      "sources": [
+        {
+          "title": "Brent, Platt and Trudgian · Riemann–von Mangoldt zero count",
+          "url": "https://maths-people.anu.edu.au/brent/pd/rpb276-MC-preprint.pdf#page=4"
+        },
+        {
+          "title": "Lean FRO and Mathlib · Independent verification",
+          "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+        },
+        {
+          "title": "Clay Mathematics Institute · Riemann hypothesis statement",
+          "url": "https://www.claymath.org/millennium/riemann-hypothesis/"
+        }
+      ]
+    },
+    {
+      "a": "MPP-002",
+      "b": "OWR-760-002",
+      "type": "Supplies a proof hypothesis",
+      "detail": "Montgomery assumes the Riemann hypothesis to study distances between pairs of zeta zeros and proves a formula for a restricted range of test functions. Locating the zeros on one line supplies that hypothesis. The full conjecture about their spacings remains open.",
+      "sources": [
+        {
+          "title": "Montgomery · Statement of results and Corollary 1, pp. 181–182",
+          "url": "https://public.websites.umich.edu/~hlm/paircor1.pdf#page=1"
+        },
+        {
+          "title": "Lean FRO and Mathlib · Independent verification",
+          "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+        },
+        {
+          "title": "Clay Mathematics Institute · Riemann hypothesis statement",
+          "url": "https://www.claymath.org/millennium/riemann-hypothesis/"
+        }
+      ]
+    }
+  ],
+  "edition": "https://www.claymath.org/millennium/riemann-hypothesis/"
+}

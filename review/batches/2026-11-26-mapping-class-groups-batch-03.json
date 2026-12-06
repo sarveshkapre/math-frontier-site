@@ -1,0 +1,457 @@
+{
+  "date": "2026-11-26",
+  "source": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf",
+  "edition": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf",
+  "reviews": [
+    {
+      "id": "AMR-109-0081",
+      "fingerprint": "754ca6d930a3cd79fdfb8078f25066ecd9e1f15050b63abf4fe9cf511a5aed61",
+      "status": "checked",
+      "locator": "Problem 7.5 — (Shortest Teichm¨ uller loop in a stratum)., PDF p. 57",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0082",
+      "fingerprint": "ce9e5dae2974e84fb168d477fdd646a91af9d5d145d975da0477001cd79b9064",
+      "status": "checked",
+      "locator": "Question 7.6 — Does spec(Ig(k)) have bounded multiplicity for k≥ 3?, PDF p. 57",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0083",
+      "fingerprint": "1cc0ae3b16526af602b72bac9e8157e84de915061d23ddfcd09320be384028d8",
+      "status": "checked",
+      "locator": "Question 7.7 — (Simple length spectrum)., PDF p. 57",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0084",
+      "fingerprint": "0a1d8ce51d6d6516c424e108a2f2cf2ab7a2fa4c9d3300ff9d0a13878ec7526a",
+      "status": "checked",
+      "locator": "Problem 7.8 — Give an algorithm which tells whether or not any given pseudo-Anosov is represented by a simple closed Teichm¨ uller…, PDF p. 57",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0085",
+      "fingerprint": "35cfbbf957f34dcb79607d783d801c7baa32e2b6732eaf80d337060494f522da",
+      "status": "checked",
+      "locator": "Question 7.11 — Give upper and lower bounds for L(Ig(k)) for all k≥ 2 which are of the same order of magnitude., PDF p. 58",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0086",
+      "fingerprint": "3f9d86c4435cc79051b6370754b3fb07687a5339025aa481ad0e68dd2df44480",
+      "status": "checked",
+      "locator": "Question 7.12 — For various subgroups H <Modg, compute the density of spec(H) in spec(Modg) and the density of H∩Pg inPg., PDF p. 58",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0087",
+      "fingerprint": "d891a7d46db7e5aa406aadc03fc19daf90602c65823ec3e91990985b44f19a44",
+      "status": "checked",
+      "locator": "Problem 4.1 — ( Topological Schottky Problem)., PDF p. 74",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0088",
+      "fingerprint": "ef8379ca4de59091af4cc7cc8892902ee8a39f166cfa9050ebd8aa1710f3e78f",
+      "status": "checked",
+      "locator": "Problem 4.2 — Determine whether or not H•(Tg; Z[1/2])− is always a finitely generated Z[1/2]- module., PDF p. 75",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0089",
+      "fingerprint": "5e5ea27774a6ad61fea0c9746dd013856ee97ff02d195355522f92c9c8fd4694",
+      "status": "checked",
+      "locator": "Problem 4.3 — Determine good bounds for the homological dimension (or the CW-dimension) ofT c g., PDF p. 76",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0090",
+      "fingerprint": "396ce493413e838133021ac70a7df82f2e23e57188634965e76b543eace54bf0",
+      "status": "checked",
+      "locator": "Problem 4.5 — Try to understand the “topology at infinity” of T c g., PDF p. 76",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0091",
+      "fingerprint": "ef0ae388cd25b78778dffa9ab034065bb61d6d0c566d3de0c421bcb43c3c85a4",
+      "status": "checked",
+      "locator": "Problem 4.6 — Compute H • ∞(T c 3 )., PDF p. 76",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0092",
+      "fingerprint": "b14606edb79221f646b20c00b1c1082ba6d37bf040b56d5f5d333aaf07f75fa9",
+      "status": "checked",
+      "locator": "Problem 4.7 — Compute the Spg(Z)-moduleHk c (T c,red g ) in some range k≥ko., PDF p. 76",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0093",
+      "fingerprint": "5ec43268677ded2c26420c9bac41e381e76310a5703fb7cc3a72e655d29efd45",
+      "status": "checked",
+      "locator": "Conjecture 4.8 — Each component of Hc g is simply connected., PDF p. 78",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0094",
+      "fingerprint": "955a1f6c0ebc2fae4ef81764f0c642ed3dd9c07afdb305bdc0853734dbed199f",
+      "status": "checked",
+      "locator": "Problem 4.9 — Investigate the topology of Hg andHc g and their components., PDF p. 78",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0095",
+      "fingerprint": "ca6be1f227c432e15072f6acb21a3ea5473bbbadd81f94cd137872d28d371d07",
+      "status": "checked",
+      "locator": "Conjecture — Every subgroup of finite index in ModS contains a congruence subgroup., PDF p. 81",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0096",
+      "fingerprint": "7745a49161fe53ab4c16bc2067fceaa02ab505b80606b06b070585b5cf7669fc",
+      "status": "checked",
+      "locator": "Question I — s it true that any normal subgroup is commensurable with such a subgroup?, PDF p. 81",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0097",
+      "fingerprint": "54403d8c6e5648b263f05f46927673a67274784df5f2b9d4939760f30c401ed9",
+      "status": "checked",
+      "locator": "Question I — s it possible that all nontrivial (i.e., ̸= 1 ) elements of a normal subgroup of ModS are pseudo-Anosov?, PDF p. 81",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0098",
+      "fingerprint": "4320c199977cf9a6d40ad0e71374bf8f85b2fa567642083c816a04fb76467e7a",
+      "status": "checked",
+      "locator": "Conjecture I — f Γ is an irreducible arithmetic group of rank ≥ 2, then every homomorphism Γ→ ModS has finite image., PDF p. 82",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0099",
+      "fingerprint": "5862646e8ce216da05627381626ba25c5b55d2925fe3e55be747c84b3eff75aa",
+      "status": "checked",
+      "locator": "Question I — s there a constant NS, depending only on S, such that the following holds?, PDF p. 83",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0100",
+      "fingerprint": "da255e3ef38f212af94fbe94fe74e9147986db6510909295cf2e05e3e9002bfe",
+      "status": "checked",
+      "locator": "Question I — s it true that H 1(Γ) = 0 for any subgroup Γ of finite index in ModS?, PDF p. 84",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0101",
+      "fingerprint": "ba3b3faadf02f0fc01c94c499c264ce5a275f301500ffaf4a068e0be5cd0b5b4",
+      "status": "checked",
+      "locator": "Question — Does ModS has the Kazhdan property (T)?, PDF p. 84",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0102",
+      "fingerprint": "f377f6524f19ef316fc8eebbf2456e104628df00e066f072aa5417318d54e259",
+      "status": "checked",
+      "locator": "Question — What is the growth rate of dW (tn, 1)?, PDF p. 84",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0103",
+      "fingerprint": "5302421f8253b5a0586779767fdb447256777771dfc4f033fe82b44e4ff84dd7",
+      "status": "checked",
+      "locator": "Conjecture I — f f is pseudo-Anosov element of a mapping class group ModS with suﬃciently big dilatation coeﬃcient, then the subgrou…, PDF p. 85",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0104",
+      "fingerprint": "58dd953f3d429f1952e1254e06757785ca8425cac93b80c635bb7d248cf0fbac",
+      "status": "checked",
+      "locator": "Question — Are there any other relations between N -th powers Tγ = tN γ of Dehn twists for suﬃciently high N?, PDF p. 86",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0105",
+      "fingerprint": "e2fb77fdc5e297e739004fa1cf5dbfa1a92ac105cc4464c4ce846863783ecb89",
+      "status": "checked",
+      "locator": "Question I — s the subgroup of ModS generated by the N -th powers of all elements of ModS of infinite index in ModS for suﬃciently…, PDF p. 86",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0106",
+      "fingerprint": "77300a2e09b47518985a6aacb11be982333b4a0620edf6d3bcd10fdc859d3672",
+      "status": "checked",
+      "locator": "Conjecture — LetS and R be closed surfaces., PDF p. 87",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0107",
+      "fingerprint": "db7e6b4d75a31c3d8eba44c01f105999580e239982ad743c57a9d13a66e16f3a",
+      "status": "checked",
+      "locator": "Conjecture — For every finitely generated subgroups G of ModS, the group Φf (G) is nilpotent., PDF p. 87",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0108",
+      "fingerprint": "8ec1f8e7740701455a0afabeadb3ae930eef507fe7772e064fbc5ec80f58a3f3",
+      "status": "checked",
+      "locator": "Problem 2.2 — Is there an endomorphism of the mapping class group of a (closed) orientable surface onto an infinite index infinite…, PDF p. 92",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0110",
+      "fingerprint": "88b03d423d2ee400404fae65d6e5e194060457b572e9bb18621cd72030afe347",
+      "status": "checked",
+      "locator": "Problem 2.5 — Let g > hand let Γ be a finite index subgroup of Modg., PDF p. 93",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0111",
+      "fingerprint": "f7087ed4e83a8f990dbc5592175996298668355efbc663ea5fd3f065adba3cb1",
+      "status": "checked",
+      "locator": "Problem 2.6 — Let Γ be a finite index subgroup of Modg., PDF p. 93",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0112",
+      "fingerprint": "31f301b674b07af9b1bce110faea6c38220283d8fcafdbaae34022af31509774",
+      "status": "checked",
+      "locator": "Problem 2.7 — Suppose that ta1ta2··· tan = 1 in Modg, where n≥ 1., PDF p. 94",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0113",
+      "fingerprint": "e42d3e458dc8ef9f267178aed02f4fb7ab89844892079656419fc31f09671bcc",
+      "status": "checked",
+      "locator": "Problem 2.8 — Given a factorization ta1ta2··· tan = 1 of the identity into a product of right Dehn twists in Modg, is it always pos…, PDF p. 94",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0114",
+      "fingerprint": "2776d045631b49530a18fe5db3a207b11888560bb27b4da224df6664a5f03b15",
+      "status": "checked",
+      "locator": "Problem 2.9 — Suppose that a mapping class f ∈ Modb g, b≥ 1, is a product of right Dehn twists., PDF p. 95",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0115",
+      "fingerprint": "7b5a8d26c97d9c2109b52002f0ac831bb274bff64973d8b1f17fee608a086436",
+      "status": "checked",
+      "locator": "Problem 2.10 — Compute ϕ(g,n )., PDF p. 95",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0116",
+      "fingerprint": "e44170fae8485afd3dd196ccaa61b5d06623dfd87b64dbe336a5e5a9f8ef90c0",
+      "status": "checked",
+      "locator": "Problem 2.11 — Let g≥ 3 and b≥ 1., PDF p. 96",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0117",
+      "fingerprint": "e5f1d434a1f42a61a9654ff846d18df1b79f5783b0a65fe4a8c9c86367a06ebd",
+      "status": "checked",
+      "locator": "Problem 2.12 — Let r be a positive integer and let Γr be the (normal) subgroup of Modg generated by the rth powers of all Dehn twists., PDF p. 96",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0118",
+      "fingerprint": "05918127246ab1b4f0103ae2ae20582b0b5e8552111d051c9609431572e176ee",
+      "status": "checked",
+      "locator": "Problem 2.13 — (a) It is known from [33] that H2(Mod3; Z) and H2(Mod1 3; Z) are either Z or Z⊕ Z2., PDF p. 97",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0119",
+      "fingerprint": "8255b048c9b331ff2457949a8109fe6cb6b1ff0563b669d115f50686d3134c80",
+      "status": "checked",
+      "locator": "Problem 3.1 — (a) Is it possible to generate the mapping class group of a closed nonori- entable surface by two elements?, PDF p. 97",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0120",
+      "fingerprint": "674fc9e8bb3489db6ec48993154ebc039e3255ae65847582f9623b30d3a92469",
+      "status": "checked",
+      "locator": "Problem 3.2 — Compute the (outer) automorphism group of Mod(N )., PDF p. 97",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0121",
+      "fingerprint": "5e535a2c3fe46ec3ab46decaeaae9b9afa00403aea2d9403b139060314e275ea",
+      "status": "checked",
+      "locator": "Problem 3.3 — Letg >h, and let N andN ′ denote the closed nonorientable surfaces of genera g andh respectively., PDF p. 97",
+      "note": "Read the numbered entry and its surrounding discussion in the published collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    }
+  ],
+  "connections": [
+    {
+      "a": "AMR-109-0084",
+      "b": "AMR-109-0083",
+      "type": "Recognition problem for the simple spectrum",
+      "detail": "Question 7.7 asks whether the simple Teichmüller length spectrum has bounded multiplicity. The text says this and the preceding multiplicity question inspire Problem 7.8, which asks for an algorithm deciding whether a pseudo-Anosov represents a simple closed Teichmüller geodesic—the membership test needed to identify that spectrum.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=57",
+          "title": "Farb · Question 7.7 and Problem 7.8 (PDF p. 57)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0085",
+      "b": "AMR-109-0081",
+      "type": "Subgroup-and-stratum combination",
+      "detail": "Problem 7.5 asks for the shortest Teichmüller loop inside each singularity stratum. Question 7.11 seeks matching-order bounds for the shortest pseudo-Anosov dilatation in terms of the Johnson filtration, and the source explicitly proposes combining those subgroup bounds with Problem 7.5.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=57",
+          "title": "Farb · Problem 7.5 (PDF p. 57)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=58",
+          "title": "Farb · Question 7.11 and cross-reference to 7.5 (PDF p. 58)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0091",
+      "b": "AMR-109-0090",
+      "type": "Genus-three special case",
+      "detail": "Problem 4.5 asks for the topology at infinity of the compact-type Torelli space T_g^c in general. After identifying genus 3 as the first interesting case, Problem 4.6 specializes the request to computing H_∞^*(T_3^c).",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=76",
+          "title": "Hain · Problems 4.5 and 4.6 (PDF p. 76)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0092",
+      "b": "AMR-109-0091",
+      "type": "Gysin-sequence input",
+      "detail": "Problem 4.6 asks for the cohomology at infinity of T_3^c. The immediately following discussion says the relevant homology is related by a Gysin sequence and requires understanding the divisor T_g^{c,red}; Problem 4.7 asks for precisely the compactly supported cohomology modules of that divisor.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=76",
+          "title": "Hain · Problems 4.6 and 4.7 with Gysin discussion (PDF p. 76)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0094",
+      "b": "AMR-109-0093",
+      "type": "Broader topology program",
+      "detail": "Conjecture 4.8 asserts that every component of the compact-type hyperelliptic locus is simply connected. Problem 4.9 broadens the same investigation to the topology of those loci and components, specifically their homology and cohomology at infinity.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=78",
+          "title": "Hain · Conjecture 4.8 and Problem 4.9 (PDF p. 78)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0101",
+      "b": "AMR-109-0100",
+      "type": "Stronger property",
+      "detail": "The finite-index subgroup question asks whether H¹(Γ) always vanishes. The next question asks whether the mapping class group has Kazhdan property (T), and the source explicitly states that a positive answer would imply the preceding H¹-vanishing result.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=84",
+          "title": "Ivanov · Sections 7–8, finite-index H¹ and property (T) (PDF p. 84)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0111",
+      "b": "AMR-109-0100",
+      "type": "Same finite-index cohomology problem",
+      "detail": "Ivanov asks whether H¹(Γ)=0 for every finite-index subgroup Γ of a mapping class group. Korkmaz restates the same problem as Problem 2.6, explicitly attributing it to Ivanov’s Problem 2.11(A), while recording genus restrictions and partial results.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=84",
+          "title": "Ivanov · finite-index first cohomology question (PDF p. 84)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=93",
+          "title": "Korkmaz · Problem 2.6 and attribution to Ivanov (PDF p. 93)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0110",
+      "b": "AMR-109-0106",
+      "type": "Parallel genus-drop formulation",
+      "detail": "Ivanov conjectures that a finite-index subgroup of Mod(S) cannot map onto a finite-index subgroup of Mod(R) when R has smaller genus, and notes the stronger finite-image form. Korkmaz’s Problem 2.5 separates exactly those two formulations as parts (b) and (a), respectively.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=87",
+          "title": "Ivanov · genus-drop homomorphism conjecture (PDF p. 87)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=93",
+          "title": "Korkmaz · Problem 2.5 (PDF p. 93)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0106",
+      "b": "AMR-109-0100",
+      "type": "Cohomological obstruction to the stronger form",
+      "detail": "In discussing genus-decreasing homomorphisms, Ivanov explains why he states the no-finite-index-image version cautiously: if a finite-index subgroup Γ has infinite H¹, then Γ maps onto ℤ and hence admits many homomorphisms into lower-genus mapping class groups with infinite image. Thus the unresolved H¹ question obstructs the desired finite-image strengthening.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=84",
+          "title": "Ivanov · finite-index first cohomology question (PDF p. 84)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=87",
+          "title": "Ivanov · genus-drop conjecture and H¹ obstruction (PDF p. 87)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0110",
+      "b": "AMR-109-0111",
+      "type": "Finite-image result implies cohomology vanishing",
+      "detail": "Problem 2.5(a) asks whether every homomorphism from a finite-index subgroup of Mod_g to a lower-genus mapping class group has finite image. The discussion of Problem 2.6 explicitly states that a positive answer to that finite-image question implies the vanishing of H¹ for finite-index subgroups.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=93",
+          "title": "Korkmaz · Problems 2.5–2.6 and stated implication (PDF p. 93)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0117",
+      "b": "AMR-109-0105",
+      "type": "Dehn-twist-power subcase",
+      "detail": "Ivanov asks whether the subgroup generated by Nth powers of all mapping classes has infinite index and notes the related subgroup generated only by Nth powers of Dehn twists. Korkmaz’s Problem 2.12 isolates that Dehn-twist subgroup Γ_r and asks directly whether it has infinite index; Γ_r is contained in the all-elements power subgroup.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=86",
+          "title": "Ivanov · Burnside-group power question (PDF p. 86)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=96",
+          "title": "Korkmaz · Problem 2.12 (PDF p. 96)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0116",
+      "b": "AMR-109-0114",
+      "type": "Sufficient linear-growth bound",
+      "detail": "Problem 2.9 asks for a uniform upper bound on the number of positive Dehn twists in any factorization of a fixed mapping class. Problem 2.11 asks for a sequence-independent positive linear lower bound on a conjugation-invariant norm of twist products; the source derives k≤c(f)/K and explicitly concludes that such a bound would solve Problem 2.9.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=95",
+          "title": "Korkmaz · Problem 2.9 (PDF p. 95)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=96",
+          "title": "Korkmaz · Problem 2.11 and implication for 2.9 (PDF p. 96)"
+        }
+      ]
+    }
+  ]
+}

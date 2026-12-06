@@ -1,0 +1,1051 @@
+{
+  "through": "2026-12-03",
+  "events": [
+    {
+      "id": "hilbert-seventeen",
+      "title": "Hilbert’s seventeenth problem",
+      "category": "resolution",
+      "year": 1927,
+      "date": null,
+      "dateLabel": "Proof published",
+      "summary": "Emil Artin showed that every nonnegative real polynomial is a sum of squares of rational functions. Allowing denominators makes the representation possible.",
+      "sources": [
+        {
+          "title": "Artin’s original paper",
+          "url": "https://doi.org/10.1007/BF02952513"
+        },
+        {
+          "title": "University of Hamburg journal archive",
+          "url": "https://abhandlungen.math.uni-hamburg.de/archiv.php?vol=5"
+        }
+      ],
+      "records": [
+        {
+          "id": "HIL-017"
+        }
+      ]
+    },
+    {
+      "id": "hilbert-seven",
+      "title": "Hilbert’s seventh problem",
+      "category": "resolution",
+      "year": 1934,
+      "date": null,
+      "dateLabel": "Proof published",
+      "summary": "Aleksandr Gelfond and Theodor Schneider independently proved that an algebraic number other than 0 or 1 raised to an irrational algebraic power is transcendental. One example is 2 raised to the square root of 2.",
+      "sources": [
+        {
+          "title": "Gelfond’s 1934 paper",
+          "url": "https://www.mathnet.ru/eng/im4924"
+        },
+        {
+          "title": "Schneider’s paper",
+          "url": "https://doi.org/10.1515/crll.1935.172.65"
+        }
+      ],
+      "records": [
+        {
+          "id": "HIL-007"
+        }
+      ]
+    },
+    {
+      "id": "continuum-independence",
+      "title": "Independence of the continuum hypothesis",
+      "category": "resolution",
+      "year": 1963,
+      "date": null,
+      "dateLabel": "Independence established",
+      "summary": "Kurt Gödel proved consistency with the continuum hypothesis. Paul Cohen established consistency with its negation. Together these results show that the usual ZFC axioms, if consistent, leave the hypothesis undecided.",
+      "sources": [
+        {
+          "title": "Cohen’s independence proof",
+          "url": "https://doi.org/10.1073/pnas.50.6.1143"
+        },
+        {
+          "title": "Gödel’s earlier consistency proof",
+          "url": "https://doi.org/10.1073/pnas.24.12.556"
+        }
+      ],
+      "records": [
+        {
+          "id": "HIL-001"
+        }
+      ]
+    },
+    {
+      "id": "four-color",
+      "title": "Four colors suffice for every planar map",
+      "category": "resolution",
+      "year": 1976,
+      "date": null,
+      "dateLabel": "Proof announced",
+      "summary": "Kenneth Appel and Wolfgang Haken reduced planar map coloring to a finite list of configurations and checked them by computer. Four colors always suffice to give adjacent regions different colors.",
+      "sources": [
+        {
+          "title": "Appel and Haken’s announcement",
+          "url": "https://doi.org/10.1090/S0002-9904-1976-14122-5"
+        },
+        {
+          "title": "University of Illinois account",
+          "url": "https://distributedmuseum.illinois.edu/exhibit/four-color-theorem/"
+        }
+      ],
+      "records": [
+        {
+          "id": "landmark-four-color-theorem"
+        }
+      ]
+    },
+    {
+      "id": "keller-counterexample",
+      "title": "A counterexample to Keller’s cube-tiling conjecture",
+      "category": "resolution",
+      "year": 1992,
+      "date": null,
+      "dateLabel": "Counterexample published",
+      "summary": "Jeffrey Lagarias and Peter Shor tiled ten-dimensional space with equal cubes so that no two share an entire face. One counterexample settles Keller’s question of whether a shared face is guaranteed in every dimension.",
+      "sources": [
+        {
+          "title": "Lagarias and Shor’s paper",
+          "url": "https://arxiv.org/abs/math/9210222"
+        }
+      ],
+      "records": [
+        {
+          "id": "landmark-keller-conjecture"
+        }
+      ]
+    },
+    {
+      "id": "fermat-last",
+      "title": "Fermat’s last theorem",
+      "category": "resolution",
+      "year": 1994,
+      "date": "1994-09-19",
+      "dateLabel": "Proof completed",
+      "summary": "Andrew Wiles completed the repaired argument for the modularity result that implies Fermat’s last theorem. For any whole-number exponent greater than two, no three positive integers satisfy aⁿ + bⁿ = cⁿ.",
+      "sources": [
+        {
+          "title": "University of Oxford’s dated account",
+          "url": "https://www.maths.ox.ac.uk/node/12982"
+        },
+        {
+          "title": "Wiles’s published proof",
+          "url": "https://annals.math.princeton.edu/1995/141-3/p01"
+        }
+      ],
+      "records": [
+        {
+          "id": "landmark-fermat-last-theorem"
+        }
+      ]
+    },
+    {
+      "id": "poincare-three",
+      "title": "Poincaré conjecture in three dimensions",
+      "category": "resolution",
+      "year": 2003,
+      "date": "2003-07-17",
+      "dateLabel": "Final preprint posted",
+      "summary": "Grigori Perelman’s Ricci flow work established that every closed, simply connected three-dimensional manifold is topologically a three-sphere. This date marks the final preprint in the 2002–03 series.",
+      "sources": [
+        {
+          "title": "Perelman’s finite-extinction paper",
+          "url": "https://arxiv.org/abs/math/0307245"
+        },
+        {
+          "title": "Clay Mathematics Institute’s account",
+          "url": "https://www.claymath.org/millennium/poincare-conjecture/"
+        }
+      ],
+      "records": [
+        {
+          "id": "landmark-poincare-conjecture"
+        }
+      ]
+    },
+    {
+      "id": "covering-moduli",
+      "title": "The least modulus in a distinct covering system",
+      "category": "resolution",
+      "year": 2013,
+      "date": "2013-07-02",
+      "dateLabel": "Proof preprint posted",
+      "summary": "Bob Hough showed that a set of congruence classes with distinct moduli cannot cover all integers if every modulus is arbitrarily large. Two atlas records ask this same question.",
+      "sources": [
+        {
+          "title": "Hough’s proof",
+          "url": "https://arxiv.org/abs/1307.0874"
+        }
+      ],
+      "records": [
+        {
+          "id": "EP-2"
+        },
+        {
+          "id": "OPG-493"
+        }
+      ]
+    },
+    {
+      "id": "erdos-discrepancy",
+      "title": "The Erdős discrepancy problem",
+      "category": "resolution",
+      "year": 2015,
+      "date": "2015-09-17",
+      "dateLabel": "Proof preprint posted",
+      "summary": "Terence Tao proved that every infinite sequence of plus and minus ones has arbitrarily large imbalance along some progression d, 2d, 3d, and so on.",
+      "sources": [
+        {
+          "title": "Tao’s proof",
+          "url": "https://arxiv.org/abs/1509.05363"
+        }
+      ],
+      "records": [
+        {
+          "id": "EP-67"
+        }
+      ]
+    },
+    {
+      "id": "sphere-packing-magic",
+      "title": "Sphere packing in dimensions 8 and 24",
+      "category": "resolution",
+      "year": 2016,
+      "date": "2016-03-21",
+      "dateLabel": "Second dimension settled",
+      "summary": "Maryna Viazovska proved that the E₈ lattice packs spheres as densely as possible in dimension eight. A week later, Henry Cohn, Abhinav Kumar, Stephen Miller, Danylo Radchenko and Viazovska proved the Leech lattice optimal in dimension 24. That second result completed the two-part atlas question.",
+      "sources": [
+        {
+          "title": "Eight-dimensional proof",
+          "url": "https://arxiv.org/abs/1603.04246"
+        },
+        {
+          "title": "Twenty-four-dimensional proof",
+          "url": "https://arxiv.org/abs/1603.06518"
+        }
+      ],
+      "records": [
+        {
+          "id": "AIM-GEOMETRY-0280"
+        }
+      ]
+    },
+    {
+      "id": "fifth-schur-number",
+      "title": "The fifth Schur number is 160",
+      "category": "resolution",
+      "year": 2017,
+      "date": "2017-11-21",
+      "dateLabel": "Proof preprint posted",
+      "summary": "Marijn Heule proved that 1 through 160 can be colored with five colors while avoiding a single-color equation a + b = c. Adding 161 makes such an equation unavoidable.",
+      "sources": [
+        {
+          "title": "Heule’s result and certificate description",
+          "url": "https://arxiv.org/abs/1711.08076"
+        }
+      ],
+      "records": [
+        {
+          "id": "landmark-schur-number-five"
+        }
+      ]
+    },
+    {
+      "id": "hedetniemi-counterexample",
+      "title": "A counterexample to Hedetniemi’s conjecture",
+      "category": "resolution",
+      "year": 2019,
+      "date": "2019-05-06",
+      "dateLabel": "Counterexample posted",
+      "summary": "Yaroslav Shitov constructed graphs whose categorical product can be colored with fewer colors than either factor.",
+      "sources": [
+        {
+          "title": "Shitov’s construction",
+          "url": "https://arxiv.org/abs/1905.02167"
+        }
+      ],
+      "records": [
+        {
+          "id": "OPG-806"
+        }
+      ]
+    },
+    {
+      "id": "connes-embedding",
+      "title": "The Connes embedding problem",
+      "category": "resolution",
+      "year": 2020,
+      "date": "2020-01-13",
+      "dateLabel": "Negative answer posted",
+      "summary": "Zhengfeng Ji, Anand Natarajan, Thomas Vidick, John Wright and Henry Yuen used entangled-prover games to derive a negative answer. Some finite von Neumann algebras cannot be approximated in the proposed way by finite matrices.",
+      "sources": [
+        {
+          "title": "MIP* = RE, first public version",
+          "url": "https://arxiv.org/abs/2001.04383v1"
+        }
+      ],
+      "records": [
+        {
+          "id": "ALG-005"
+        }
+      ]
+    },
+    {
+      "id": "empty-hexagon-thirty",
+      "title": "Thirty points force an empty hexagon",
+      "category": "resolution",
+      "year": 2024,
+      "date": "2024-03-01",
+      "dateLabel": "Proof preprint posted",
+      "summary": "Marijn Heule and Manfred Scheucher proved that among any 30 planar points in general position, six form a convex hexagon containing none of the others. A 29-point construction makes 30 sharp.",
+      "sources": [
+        {
+          "title": "Heule and Scheucher’s proof",
+          "url": "https://arxiv.org/abs/2403.00737"
+        },
+        {
+          "title": "Lean verification",
+          "url": "https://arxiv.org/abs/2403.17370"
+        }
+      ],
+      "records": [
+        {
+          "id": "landmark-empty-hexagon"
+        }
+      ]
+    },
+    {
+      "id": "mckay-character-degrees",
+      "title": "The McKay conjecture",
+      "category": "resolution",
+      "year": 2024,
+      "date": "2024-10-27",
+      "dateLabel": "Proof preprint posted",
+      "summary": "Marc Cabanes and Britta Späth proved that the number of irreducible characters of degree prime to a chosen prime is the same for a finite group and the normalizer of its Sylow subgroup for that prime.",
+      "sources": [
+        {
+          "title": "Cabanes and Späth’s proof",
+          "url": "https://arxiv.org/abs/2410.20392"
+        }
+      ],
+      "records": [
+        {
+          "id": "ALG-014"
+        }
+      ]
+    },
+    {
+      "id": "permutation-four-ap",
+      "title": "A permutation avoids every four-term progression",
+      "category": "resolution",
+      "date": "2026-09-11",
+      "dateLabel": "Preprint submitted",
+      "summary": "Boon Suan Ho constructs an ordering of all positive integers in which no four terms form an arithmetic progression in subsequence order. This answers Erdős #196 in the negative. Kruer and Kohlmeyer also give a construction.",
+      "sources": [
+        {
+          "title": "Ho’s September proof",
+          "url": "https://arxiv.org/abs/2609.12780v1"
+        },
+        {
+          "title": "Kruer and Kohlmeyer’s construction",
+          "url": "https://hexagonmath.org/2611.00785v1"
+        }
+      ],
+      "records": [
+        {
+          "id": "EP-196",
+          "status": "Disproved"
+        },
+        {
+          "id": "OPG-618",
+          "status": "Disproved"
+        }
+      ]
+    },
+    {
+      "id": "serre-positivity",
+      "title": "Positive intersection multiplicity",
+      "category": "resolution",
+      "date": "2026-10-06",
+      "dateLabel": "Proof released",
+      "summary": "The October release gives a proof of Serre’s positivity conjecture for proper intersections in regular local rings, including the ramified mixed-characteristic case. The manuscript is dated September 23.",
+      "sources": [
+        {
+          "title": "Original proof",
+          "url": "https://github.com/openai/math/blob/main/preprints/Positivity-of-Serres-Intersection-Multiplicity-September-23-2026/paper.pdf"
+        },
+        {
+          "title": "October 6 public release",
+          "url": "https://openai.com/index/sharing-ai-progress-in-mathematics/"
+        },
+        {
+          "title": "Later proof by Linquan Ma",
+          "url": "https://arxiv.org/abs/2611.31796v1"
+        }
+      ],
+      "records": [
+        {
+          "id": "ALG-022",
+          "status": "Proved"
+        }
+      ]
+    },
+    {
+      "id": "aaronson-ambainis",
+      "title": "An influential input in every varying low-degree polynomial",
+      "category": "resolution",
+      "date": "2026-11-06",
+      "dateLabel": "Proof released",
+      "summary": "Physical Superintelligence released a proof and Lean formalization of the Aaronson–Ambainis conjecture. A bounded polynomial of low degree that varies substantially on the Boolean cube has an input coordinate with substantial influence.",
+      "sources": [
+        {
+          "title": "Proof, formalization and checks",
+          "url": "https://psi.inc/research/aaronson-ambainis/"
+        }
+      ],
+      "records": [
+        {
+          "id": "AMR-127-0015",
+          "status": "Proved"
+        }
+      ]
+    },
+    {
+      "id": "clean-tetrahedra",
+      "title": "An upper bound for clean lattice tetrahedra",
+      "category": "bound",
+      "date": "2026-11-17",
+      "dateLabel": "Preprint submitted",
+      "summary": "Liu, Tang, Tao and Zhang obtain a sharp three-dimensional volume bound. Their only equality case has an extra lattice point on an edge, so a clean tetrahedron with k ≥ 3 interior lattice points has normalized volume strictly below 36(k+1). The proposed maximum is 12k+8.",
+      "sources": [
+        {
+          "title": "Volume theorem and equality case",
+          "url": "https://arxiv.org/abs/2611.22337"
+        },
+        {
+          "title": "Clean-tetrahedron question",
+          "url": "https://doi.org/10.4171/owr/2017/44"
+        }
+      ],
+      "records": [
+        {
+          "id": "OWR-15587-013",
+          "status": "Partial",
+          "note": "This bound follows by excluding the equality case in the volume theorem. The stronger clean-tetrahedron conjecture remains open."
+        }
+      ],
+      "next": [
+        {
+          "id": "OWR-15587-013",
+          "reason": "Test whether requiring every triangular face to contain only its three lattice vertices eliminates the large-volume examples of lattice width two."
+        }
+      ]
+    },
+    {
+      "id": "euler-periodic-blowup",
+      "title": "Smooth periodic Euler flow can form a singularity",
+      "category": "resolution",
+      "date": "2026-11-19",
+      "dateLabel": "Preprint submitted",
+      "summary": "Alpöge, Buckmaster and Coiculescu construct smooth periodic initial data for the three-dimensional incompressible Euler equations whose vorticity blows up in finite time. This counterexample answers the universal smoothness question.",
+      "sources": [
+        {
+          "title": "Euler construction",
+          "url": "https://arxiv.org/abs/2611.26772v1"
+        },
+        {
+          "title": "Mathematical commentary",
+          "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/"
+        }
+      ],
+      "records": [
+        {
+          "id": "PDE-002",
+          "status": "Disproved",
+          "note": "The counterexample uses periodic data and no external force."
+        },
+        {
+          "id": "OWR-13858-001",
+          "status": "Partial",
+          "note": "The periodic Euler part has a counterexample. This record also asks about Navier–Stokes."
+        }
+      ]
+    },
+    {
+      "id": "riemann-hypothesis",
+      "title": "The Riemann hypothesis",
+      "category": "resolution",
+      "date": "2026-11-20",
+      "dateLabel": "Proof released",
+      "summary": "Levent Alpöge released a Lean proof that all nontrivial zeta zeros have real part ½. On November 21 the Lean FRO and Mathlib Initiative reported independent builds, comparison with Mathlib’s statement and verification by several kernels.",
+      "sources": [
+        {
+          "title": "Independent verification",
+          "url": "https://leanprover-community.github.io/blog/posts/riemann-hypothesis/"
+        },
+        {
+          "title": "Dirichlet verification and logs",
+          "url": "https://math.mit.edu/~drew/grh/"
+        },
+        {
+          "title": "Conditional bound for zeta",
+          "url": "https://arxiv.org/abs/2403.17803"
+        },
+        {
+          "title": "Lower bound for the de Bruijn–Newman constant",
+          "url": "https://arxiv.org/abs/1801.05914"
+        },
+        {
+          "title": "Pair-correlation bound under Dirichlet GRH",
+          "url": "https://doi.org/10.1112/S0024611500012211"
+        }
+      ],
+      "records": [
+        {
+          "id": "MPP-002",
+          "status": "Proved"
+        },
+        {
+          "id": "NT-067",
+          "status": "Proved",
+          "note": "A published estimate conditional on RH implies the Lindelöf bound on the critical line."
+        },
+        {
+          "id": "AMR-093-0062",
+          "status": "Proved",
+          "note": "RH gives Λ ≤ 0. The Rodgers–Tao lower bound Λ ≥ 0 therefore identifies the constant as zero."
+        },
+        {
+          "id": "OWR-11695860-016",
+          "status": "Proved",
+          "note": "RH leaves no nontrivial zeros strictly right of the critical line. The standard zero count handles the line itself."
+        }
+      ],
+      "next": [
+        {
+          "id": "OWR-760-002",
+          "reason": "The Dirichlet check discharges an assumption in an existing lower bound for pair correlation. The gap between that bound and the predicted spacing of zeros remains."
+        }
+      ]
+    },
+    {
+      "id": "navier-stokes-claim",
+      "title": "A Navier–Stokes blowup claim awaits a numerical certificate",
+      "category": "review",
+      "date": "2026-11-20",
+      "dateLabel": "Manuscript dated",
+      "summary": "Alpöge and Buckmaster describe finite-time blowup. Their verification notes identify a numerical certificate and an interval calculation that are needed to check the result and are absent from the released package.",
+      "sources": [
+        {
+          "title": "Paper and verification status",
+          "url": "https://github.com/tristanbuckmaster/navier-stokes"
+        },
+        {
+          "title": "Mathematical commentary",
+          "url": "https://terrytao.wordpress.com/2026/11/20/unforced-euler-singularity-unforced-navier-stokes-singularity-and-the-generalized-riemann-hypothesis/"
+        }
+      ],
+      "records": [
+        {
+          "id": "MPP-004"
+        },
+        {
+          "id": "PDE-001"
+        },
+        {
+          "id": "OWR-13858-001",
+          "note": "The Navier–Stokes portion remains under review."
+        }
+      ]
+    },
+    {
+      "id": "waring-linear",
+      "title": "Waring’s large-integer bound grows linearly",
+      "category": "bound",
+      "date": "2026-11-22",
+      "dateLabel": "Preprint submitted",
+      "summary": "Chow and Dietmann show that G(k), the number of kth powers sufficient for all large integers, is bounded above and below by constant multiples of k. Exact values of G(k) and the all-integers quantity g(k) remain open in general.",
+      "sources": [
+        {
+          "title": "Chow and Dietmann’s proof",
+          "url": "https://arxiv.org/abs/2611.29821v1"
+        }
+      ],
+      "records": [
+        {
+          "id": "NT-062",
+          "status": "Partial"
+        }
+      ]
+    },
+    {
+      "id": "vp-vnp",
+      "title": "Arithmetic VP and VNP are different",
+      "category": "resolution",
+      "date": "2026-11-23",
+      "dateLabel": "Proof released",
+      "summary": "The release separates the algebraic complexity classes VP and VNP over every field. Its lower bound for the permanent outside characteristic two also applies to arithmetic formulas. Boolean P versus NP is a separate question.",
+      "sources": [
+        {
+          "title": "November 23 proof",
+          "url": "https://github.com/openai/math/blob/main/preprints/VP-and-VNP-are-different-November-23-2026/paper.pdf"
+        },
+        {
+          "title": "Scope of the formal results",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/379.md"
+        },
+        {
+          "title": "Constant-free definitions",
+          "url": "https://arxiv.org/abs/0710.0360"
+        }
+      ],
+      "records": [
+        {
+          "id": "OWR-4135-004",
+          "status": "Partial",
+          "note": "The class separation is established. A proof using the proposed geometric orbit-closure approach remains a separate question."
+        },
+        {
+          "id": "OWR-831-014",
+          "status": "Proved",
+          "note": "The permanent provides the requested explicit polynomial outside characteristic two. The determinant case remains separate."
+        },
+        {
+          "id": "OWR-1587-002",
+          "status": "Proved",
+          "note": "In characteristic zero the permanent belongs to constant-free VNP. A lower bound even with arbitrary constants gives the corresponding constant-free separation."
+        }
+      ]
+    },
+    {
+      "id": "strongly-polynomial-lp",
+      "title": "A strongly polynomial algorithm for linear programming",
+      "category": "resolution",
+      "date": "2026-11-24",
+      "dateLabel": "Proof released",
+      "summary": "The number of arithmetic steps can be bounded using only the numbers of variables and constraints. The formal theorem covers rational linear programs. The manuscript also gives algorithms for turn-based mean-payoff games.",
+      "sources": [
+        {
+          "title": "Algorithm and game reductions",
+          "url": "https://github.com/openai/math/blob/main/preprints/Strongly-polynomial-linear-programming-November-24-2026/paper.pdf"
+        },
+        {
+          "title": "Scope of the formal results",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/380.md"
+        },
+        {
+          "title": "Dated release",
+          "url": "https://github.com/openai/math/blob/main/history.md"
+        }
+      ],
+      "records": [
+        {
+          "id": "SMA-009",
+          "status": "Proved"
+        },
+        {
+          "id": "OWR-14298804-001",
+          "status": "Proved"
+        },
+        {
+          "id": "OWR-14215-001",
+          "status": "Proved",
+          "note": "Both questions in this record are addressed. The deterministic game algorithm appears in the manuscript."
+        }
+      ]
+    },
+    {
+      "id": "polynomial-hirsch",
+      "title": "Polytope edge paths can be superpolynomially long",
+      "category": "resolution",
+      "date": "2026-11-24",
+      "dateLabel": "Counterexamples released",
+      "summary": "Simple rational polytopes can have edge-graph diameter that outgrows every polynomial in their number of facets. The construction gives a negative answer to the polynomial Hirsch conjecture even for bounded polytopes.",
+      "sources": [
+        {
+          "title": "Counterexample",
+          "url": "https://github.com/openai/math/blob/main/preprints/Superpolynomial-graph-diameter-of-simple-polytopes-November-24-2026/paper.pdf"
+        },
+        {
+          "title": "Formal diameter theorems",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/380.md"
+        },
+        {
+          "title": "Workshop’s original question",
+          "url": "https://doi.org/10.4171/owr/2012/24"
+        }
+      ],
+      "records": [
+        {
+          "id": "CS-002",
+          "status": "Disproved"
+        },
+        {
+          "id": "OWR-11451-002",
+          "status": "Disproved"
+        },
+        {
+          "id": "OWR-11786-017",
+          "status": "Disproved",
+          "note": "By polarity, the corresponding simplicial sphere has the same facet-adjacency diameter and meets the workshop’s connectivity hypothesis."
+        },
+        {
+          "id": "OWR-16637-004",
+          "status": "Partial",
+          "note": "The examples rule out uniformly short adjacent-edge paths from arbitrary starts. The explanation for typical simplex performance remains open."
+        }
+      ],
+      "next": [
+        {
+          "id": "OWR-16637-005",
+          "reason": "Test the construction under random perturbations. A long graph path by itself says little about the size of the projected shadow used in smoothed analysis."
+        }
+      ]
+    },
+    {
+      "id": "matrix-exponent",
+      "title": "The square matrix multiplication exponent is 9/4",
+      "category": "resolution",
+      "date": "2026-11-24",
+      "dateLabel": "Proof released",
+      "summary": "The exact square exponent is 9/4 over every field. This answers the atlas question asking whether it equals 2. The release identifies a separate finite-size bound on individual gates that remains outside the formalization.",
+      "sources": [
+        {
+          "title": "Proof of the exact exponent",
+          "url": "https://github.com/openai/math/blob/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026/paper.pdf"
+        },
+        {
+          "title": "Formal exponent statements",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/379.md"
+        }
+      ],
+      "records": [
+        {
+          "id": "AMR-030-0086",
+          "status": "Disproved"
+        }
+      ]
+    },
+    {
+      "id": "sunflower",
+      "title": "An exponential bound for sunflowers",
+      "category": "resolution",
+      "date": "2026-11-24",
+      "dateLabel": "Proof released",
+      "summary": "For any fixed number of petals r, more than Cᵣᵏ distinct k-element sets force an r-petal sunflower. Its sets have the same pairwise intersection. Giving each smaller set its own private padding elements extends the fixed-width result to sets of size at most k.",
+      "sources": [
+        {
+          "title": "Sunflower proof",
+          "url": "https://github.com/openai/math/blob/main/preprints/An-exponential-bound-for-sunflowers-November-24-2026/paper.pdf"
+        },
+        {
+          "title": "Formal fixed-petal theorem",
+          "url": "https://github.com/openai/math/blob/main/lean/docs/379.md"
+        }
+      ],
+      "records": [
+        {
+          "id": "EP-20",
+          "status": "Proved"
+        },
+        {
+          "id": "OWR-14298371-004",
+          "status": "Proved"
+        },
+        {
+          "id": "OWR-8415359-002",
+          "status": "Proved"
+        }
+      ]
+    },
+    {
+      "id": "hadwiger-three",
+      "title": "Eight smaller copies cover every 3D convex body",
+      "category": "case",
+      "date": "2026-11-24",
+      "dateLabel": "Preprint submitted",
+      "summary": "Aiger, Har-Peled and Žužić prove that eight smaller translates suffice in three dimensions, down from fourteen. The cube needs eight. Covering and illumination are equivalent formulations, and the general higher-dimensional question stays open.",
+      "sources": [
+        {
+          "title": "Proof and Lean files",
+          "url": "https://arxiv.org/abs/2611.32334v3"
+        },
+        {
+          "title": "Independent build receipt",
+          "url": "https://isitsolved.com/lean/receipts/bd761a68f53c"
+        }
+      ],
+      "records": [
+        {
+          "id": "GEO-007",
+          "status": "Partial"
+        },
+        {
+          "id": "GEO-023",
+          "status": "Partial"
+        }
+      ],
+      "next": [
+        {
+          "id": "GEO-007",
+          "reason": "Test whether the three-dimensional argument controlling the shadow boundary can illuminate small perturbations of a four-dimensional cube with sixteen directions."
+        }
+      ]
+    },
+    {
+      "id": "serre-short-proof",
+      "title": "A shorter proof of Serre positivity",
+      "category": "proof",
+      "date": "2026-11-24",
+      "dateLabel": "New proof submitted",
+      "summary": "Linquan Ma keeps the earlier descent step in rational K-theory and uses a reduction to the diagonal to finish the argument. This is a new proof of the result released in October.",
+      "sources": [
+        {
+          "title": "Ma’s shorter proof",
+          "url": "https://arxiv.org/abs/2611.31796v1"
+        },
+        {
+          "title": "Earlier proof",
+          "url": "https://github.com/openai/math/blob/main/preprints/Positivity-of-Serres-Intersection-Multiplicity-September-23-2026/paper.pdf"
+        }
+      ],
+      "records": [
+        {
+          "id": "ALG-022"
+        }
+      ]
+    },
+    {
+      "id": "waring-explicit",
+      "title": "An explicit coefficient for Waring’s bound",
+      "category": "bound",
+      "date": "2026-11-27",
+      "dateLabel": "Preprint submitted",
+      "summary": "Davidson gives G(k) < 6.873k, with at most 38 eighth powers or 44 ninth powers sufficient for every large integer. These estimates sharpen the linear growth result while leaving the exact numbers open.",
+      "sources": [
+        {
+          "title": "Explicit bounds",
+          "url": "https://arxiv.org/abs/2611.38306v1"
+        },
+        {
+          "title": "Earlier growth theorem",
+          "url": "https://arxiv.org/abs/2611.29821v1"
+        }
+      ],
+      "records": [
+        {
+          "id": "NT-062",
+          "status": "Partial"
+        }
+      ]
+    },
+    {
+      "id": "dedekind-zeta",
+      "title": "The zeta argument extends to more number fields",
+      "category": "case",
+      "date": "2026-11-29",
+      "dateLabel": "Preprint submitted",
+      "summary": "Axiom Math adapts the determinant comparison to Dedekind zeta functions of totally real fields and obtains further cases including CM fields. The formal package assumes three published theorems. These families cover only part of the broader atlas questions.",
+      "sources": [
+        {
+          "title": "Dedekind zeta manuscript",
+          "url": "https://hexagonmath.org/2611.01389v1"
+        },
+        {
+          "title": "Formal statements and assumptions",
+          "url": "https://github.com/AxiomMath/erh-totally-real"
+        },
+        {
+          "title": "Earlier Dirichlet checks",
+          "url": "https://math.mit.edu/~drew/grh/"
+        }
+      ],
+      "records": [
+        {
+          "id": "NT-069",
+          "status": "Partial"
+        },
+        {
+          "id": "OWR-15583-003",
+          "status": "Partial"
+        },
+        {
+          "id": "AMR-093-0071",
+          "status": "Partial"
+        }
+      ]
+    },
+    {
+      "id": "erdos-197-package",
+      "title": "Two orderings cannot both avoid three-term progressions",
+      "category": "proof",
+      "date": "2026-12-03",
+      "dateLabel": "Formal proof released",
+      "summary": "Erdős #197 asks whether the natural numbers can be partitioned into two sets and each ordered to avoid monotone three-term arithmetic progressions. The answer is no. The project released its Lean proof on December 3. Its written proof already had a November 30 review.",
+      "sources": [
+        {
+          "title": "Formal disproof",
+          "url": "https://github.com/humanfia/math/blob/c67782d7bf9500a35cdec1b4e2a463460bed79f7/erdos/erdos_197/Solution.lean"
+        },
+        {
+          "title": "Dated proof notes",
+          "url": "https://github.com/humanfia/math/blob/c67782d7bf9500a35cdec1b4e2a463460bed79f7/erdos/erdos_197/reference/STATUS.md"
+        },
+        {
+          "title": "Release commit",
+          "url": "https://github.com/humanfia/math/commit/c67782d7bf9500a35cdec1b4e2a463460bed79f7"
+        }
+      ],
+      "records": [
+        {
+          "id": "EP-197",
+          "status": "Disproved"
+        }
+      ]
+    },
+    {
+      "id": "erdos-352-package",
+      "title": "Large planar sets contain a triangle of area one",
+      "category": "proof",
+      "date": "2026-12-03",
+      "dateLabel": "Formal proof released",
+      "summary": "Ziyang Qin’s Lean package gives an absolute area threshold above which every measurable planar set contains three points spanning area exactly one. Finding the smallest threshold is still open. December 3 dates the public proof package.",
+      "sources": [
+        {
+          "title": "Theorem and proof",
+          "url": "https://github.com/humanfia/math/blob/5b62a82fd77d6819c0736aaa437f771603e1b040/erdos/erdos_352/Erdos352/Geometry/Euclidean/Triangle/PrescribedArea.lean"
+        },
+        {
+          "title": "Release commit",
+          "url": "https://github.com/humanfia/math/commit/5b62a82fd77d6819c0736aaa437f771603e1b040"
+        },
+        {
+          "title": "Original question",
+          "url": "https://www.erdosproblems.com/352"
+        }
+      ],
+      "records": [
+        {
+          "id": "EP-352",
+          "status": "Proved"
+        }
+      ]
+    },
+    {
+      "id": "erdos-86-bound",
+      "title": "A tighter bound for 4-cycle-free hypercubes",
+      "category": "bound",
+      "date": "2026-12-03",
+      "dateLabel": "Bound reported",
+      "summary": "Lluís Eriksson reports an exact certificate lowering the upper edge density for a 4-cycle-free hypercube subgraph to approximately 0.595583. The conjectured limit is 0.5.",
+      "sources": [
+        {
+          "title": "Certificate and derivation",
+          "url": "https://github.com/lluiseriksson/erdos86-c4-full-q4"
+        },
+        {
+          "title": "Dated announcement",
+          "url": "https://x.com/lluiseriksson/status/2128481797830844507"
+        }
+      ],
+      "records": [
+        {
+          "id": "EP-86",
+          "status": "Partial"
+        }
+      ]
+    },
+    {
+      "id": "erdos-128-bound",
+      "title": "Sparse halves in triangle-free graphs",
+      "category": "bound",
+      "date": "2026-12-03",
+      "dateLabel": "Bound reported",
+      "summary": "Eriksson reports that every triangle-free graph on n vertices has a set of ⌊n/2⌋ vertices spanning at most 0.02510 n² edges. The target is 0.02000 n².",
+      "sources": [
+        {
+          "title": "Certificate and derivation",
+          "url": "https://github.com/lluiseriksson/erdos-128-sparse-halves"
+        },
+        {
+          "title": "Dated announcement",
+          "url": "https://x.com/lluiseriksson/status/2128481797830844507"
+        }
+      ],
+      "records": [
+        {
+          "id": "EP-128",
+          "status": "Partial"
+        }
+      ]
+    },
+    {
+      "id": "erdos-1033-bound",
+      "title": "A narrower interval for triangle degree sums",
+      "category": "bound",
+      "date": "2026-12-03",
+      "dateLabel": "Bound reported",
+      "summary": "For graphs with more than n²/4 edges, Eriksson reports that the asymptotic guaranteed degree sum on a triangle is at least 1.4625n. A prior construction gives an upper coefficient near 1.46388, already excluding the proposed value 2(√3−1). The optimum remains open.",
+      "sources": [
+        {
+          "title": "Exact certificate and upper construction",
+          "url": "https://github.com/lluiseriksson/erdos-1033-triangle-degree-sum"
+        },
+        {
+          "title": "Problem discussion",
+          "url": "https://www.erdosproblems.com/forum/thread/1033"
+        },
+        {
+          "title": "Dated announcement",
+          "url": "https://x.com/lluiseriksson/status/2128481797830844507"
+        }
+      ],
+      "records": [
+        {
+          "id": "EP-1033",
+          "status": "Partial"
+        }
+      ]
+    },
+    {
+      "id": "cube-six-to-ten",
+      "title": "A 6-cycle estimate also tightens the 10-cycle bound",
+      "category": "bound",
+      "date": "2026-12-03",
+      "dateLabel": "Bound reported",
+      "summary": "Eriksson reports a four-dimensional cube certificate that lowers the 6-cycle edge-density ceiling to below 0.36042. Pejić proved that the 10-cycle density is at most the 6-cycle density, so its ceiling drops from 0.36577 to the same bound. Its known lower bound is 1/8.",
+      "sources": [
+        {
+          "title": "New edge-density certificate",
+          "url": "https://github.com/lluiseriksson/hypercube-edge-c6-q4"
+        },
+        {
+          "title": "Pejić’s comparison and lower bound",
+          "url": "https://arxiv.org/abs/2608.12237v2"
+        },
+        {
+          "title": "Dated announcement",
+          "url": "https://x.com/lluiseriksson/status/2128481797830844507"
+        }
+      ],
+      "records": [
+        {
+          "id": "OPG-60006",
+          "status": "Partial"
+        },
+        {
+          "id": "EP-666",
+          "note": "The positive-density question for 6-cycles was already disproved. This certificate gives a tighter numerical estimate."
+        }
+      ],
+      "next": [
+        {
+          "id": "OPG-60006",
+          "reason": "Try constraints tailored to 10-cycles in the finite-cube calculation. A direct certificate could improve the inherited ceiling."
+        }
+      ]
+    }
+  ]
+}

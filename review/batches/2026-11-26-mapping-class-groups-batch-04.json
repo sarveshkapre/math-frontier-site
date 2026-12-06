@@ -1,0 +1,454 @@
+{
+  "date": "2026-11-26",
+  "source": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf",
+  "edition": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf",
+  "reviews": [
+    {
+      "id": "AMR-109-0122",
+      "fingerprint": "45d99b1944931ad164e5946bd22ace1bed3494363251254d1440f0434445fb13",
+      "status": "checked",
+      "locator": "Problem 3.4, PDF p. 97–98",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0123",
+      "fingerprint": "45a6e091e5646adb2f397a78103906c31b5557a42a64ceafa6a90934b4c69d9d",
+      "status": "checked",
+      "locator": "Problem 3.5, PDF p. 97–98",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0124",
+      "fingerprint": "adbf998f6986583783fda009d9c98e93f4a8af3bede73872523a56da2e5bfb44",
+      "status": "checked",
+      "locator": "Problem 3.1, PDF p. 102",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0125",
+      "fingerprint": "6f093e54a6bf2e98e50c692c54c7a41a251d9f7a6beaf6213092a0d4771d9b73",
+      "status": "checked",
+      "locator": "Question 3.2, PDF p. 103",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0126",
+      "fingerprint": "74e8dd2533b06c9c0b929fa57614133dcd289d5d5103b4ebf97fff14f1231bd0",
+      "status": "checked",
+      "locator": "Problem 3.3, PDF p. 103",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0127",
+      "fingerprint": "66e2a5a0c5c726bc9b2448bef7526137e6f35dbfce611f77c8af7cf1a3aacbc8",
+      "status": "checked",
+      "locator": "Question 3.4, PDF p. 103",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0128",
+      "fingerprint": "1dc4fb362efbac8ae798dd466df833dfdec7a2a14a41ace3d5aa1983a8f9b1c2",
+      "status": "checked",
+      "locator": "Problem 4.2, PDF p. 104",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0129",
+      "fingerprint": "7733590335b5a98eb22db918739cdea998a5c916c92bfcd6c7fd72956c0d13cc",
+      "status": "checked",
+      "locator": "Question 4.3, PDF p. 104",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0130",
+      "fingerprint": "4964b31768074c76fb6a4be28ccf435a2f31b9fd53b6d69c85d427d3aab14946",
+      "status": "checked",
+      "locator": "Question 4.4, PDF p. 105",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0131",
+      "fingerprint": "12571bafc741e2e21180455f81d425009feefdbf2efdc4e1f470d2b79431c98d",
+      "status": "checked",
+      "locator": "Problem 1, PDF p. 109",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0132",
+      "fingerprint": "8eed9a3b7745aae1e324eb2b9ab10a410e8f4246d28488ca87a96c45b43656bf",
+      "status": "checked",
+      "locator": "Problem 2, PDF p. 112",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0133",
+      "fingerprint": "4f41faa86d9efb5337927b56c8b27fc53fee8592c8e6cf72724ed2f990c23327",
+      "status": "checked",
+      "locator": "Problem 3, PDF p. 116",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0134",
+      "fingerprint": "3ee3959881fcd91da6d51a95348b847c342de225463a5e7962951d906ec21cd9",
+      "status": "checked",
+      "locator": "Problem 4, PDF p. 116",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0135",
+      "fingerprint": "ba154832f0b42803ada3a1ca2a1187ff6f3a38a05af68f46d31a2633fadecd29",
+      "status": "checked",
+      "locator": "Problem 5, PDF p. 116–117",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0136",
+      "fingerprint": "258ad4a8e79dffa2a3d2e0ec9f81deceec4c1eb0c83b188b4623a29a536c80b2",
+      "status": "checked",
+      "locator": "Problem 6, PDF p. 117–118",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0137",
+      "fingerprint": "62709e64f094e12260ec6e5b007c22b263d59b5f00959c4003b30854f915cb95",
+      "status": "checked",
+      "locator": "Problem 7, PDF p. 118",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0138",
+      "fingerprint": "6edd031a265e842036848664b30e04052640178ddcc9cd3e92602914945f3518",
+      "status": "checked",
+      "locator": "Problem 8, PDF p. 118",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0139",
+      "fingerprint": "3e3b259e2ee90e3647d9c52de236d4e563a1d3cdab25f88c372714d262d5ad21",
+      "status": "checked",
+      "locator": "Problem 9, PDF p. 119",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0140",
+      "fingerprint": "dd31a074a4855615429123e0f857811d09fc67e4efa1c959d71c4bceb4aa1dd7",
+      "status": "checked",
+      "locator": "Problem 10, PDF p. 120",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0141",
+      "fingerprint": "1a6e484125e8dabeeb08ea568301cd4d698fd9f27ae090c82234754bf86678db",
+      "status": "checked",
+      "locator": "Problem 11, PDF p. 120",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0142",
+      "fingerprint": "2d003a28c2a446dd73d2a219030797a9a3b76da89cf42af56c213199d2961d21",
+      "status": "checked",
+      "locator": "Problem 12, PDF p. 120",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0143",
+      "fingerprint": "7efd7d4e4bbcd8857372b87cc5daa1f0b577859dbe50fe68c4bef4cf930163b1",
+      "status": "checked",
+      "locator": "Problem 13, PDF p. 121",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0144",
+      "fingerprint": "5946d501ce98085ba09a1592ac7a629e4b2cbe4f1d420c4bf000969d4fd80d72",
+      "status": "checked",
+      "locator": "Problem 15, PDF p. 122",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0145",
+      "fingerprint": "b113e03d143f0f561c810a49a38b735f074257b78aced778da74289cde8bb92a",
+      "status": "checked",
+      "locator": "Question, PDF p. 130",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0147",
+      "fingerprint": "0166b3dbd2c4c7d02ec37b62764cd34b59d75df8dced0f62a5ba37273e29c162",
+      "status": "checked",
+      "locator": "Question, PDF p. 130",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0148",
+      "fingerprint": "29643b8a868138a1fce0946bdccfa8c61fd27ba2a856d63bc12f52785ef313e2",
+      "status": "checked",
+      "locator": "Question (Smith), PDF p. 131",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0149",
+      "fingerprint": "74f870f4ee88d5d21231bacd22a1f135118eda3fcf7472f2e3d41c59738a6a03",
+      "status": "checked",
+      "locator": "Question, PDF p. 132",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0150",
+      "fingerprint": "c9a6bb343a5585f958ee0ecd11a3a6c50d6fa0c2b4b3bc3a45d03c88b8431d3d",
+      "status": "checked",
+      "locator": "Question (Smith), PDF p. 132",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0151",
+      "fingerprint": "969d9b9e56b408012da590fa7b9bba5559fe319b10aa3cfe0523b2e72c40fe10",
+      "status": "checked",
+      "locator": "Question, PDF p. 132",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0152",
+      "fingerprint": "82ba462a0ce229eef0bdbe6506a52549e774fcacf617433d160c4038bfa436e9",
+      "status": "checked",
+      "locator": "Question 2.1, PDF p. 140",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0153",
+      "fingerprint": "e936cbaba47224cb3a194f094a428320189c9adfa5f88abd7051558a77241676",
+      "status": "checked",
+      "locator": "Question 2.2, PDF p. 141",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0154",
+      "fingerprint": "97806bf10f360ac0245e3a711cb1bca8982dae1f53274e82945944cbf7c53566",
+      "status": "checked",
+      "locator": "Question 2.3, PDF p. 142",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0155",
+      "fingerprint": "4805dd46f08a7cbb1060f3f05cc2344c09d093dca684cd92d1ceb053cc5a7d43",
+      "status": "checked",
+      "locator": "Question 2.4, PDF p. 143",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0156",
+      "fingerprint": "f126725353ea868674e47046086faf7c5677b174d26154410ef5a36c86763540",
+      "status": "checked",
+      "locator": "Question 2.5, PDF p. 144",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0157",
+      "fingerprint": "e2a8f4b399e8ea3e06ffbcde8c28c7fd74dc8cf888be9300e4fbb26193e03e0f",
+      "status": "checked",
+      "locator": "Problem 1.1, PDF p. 150–151",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0158",
+      "fingerprint": "f17740bdb63c0d9a45b308e1f1764aefc05dee938118f3f00d495d392e933eb0",
+      "status": "checked",
+      "locator": "Problem 2.1, PDF p. 155",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0159",
+      "fingerprint": "ae73e05e1efb576c51df20756671145b7af450b708ea4750f89d039832a89ac4",
+      "status": "checked",
+      "locator": "Problem 2.2, PDF p. 155",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-109-0160",
+      "fingerprint": "a4a3cfd72a82858679d1900ab79404c8e957f9377e776afa415830f0a6fcd668",
+      "status": "checked",
+      "locator": "Problem 2.3, PDF p. 155",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0161",
+      "fingerprint": "ea6cb6bbffde54c634acd081b045119a6e8e2a510de46ea933cbdff9a47a3e79",
+      "status": "checked",
+      "locator": "Problem 2.4, PDF p. 155",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. The supported relationship is recorded in this batch."
+    },
+    {
+      "id": "AMR-109-0162",
+      "fingerprint": "1f8bbd1794deae4fa1d3bdc9b9c293a24de12869d1006782f8ea3afcb69aed1f",
+      "status": "checked",
+      "locator": "Problem 2.5, PDF p. 155",
+      "note": "Read the numbered entry and its surrounding discussion in the original collection. The supported relationship is recorded in this batch."
+    }
+  ],
+  "connections": [
+    {
+      "a": "AMR-109-0122",
+      "b": "AMR-109-0123",
+      "type": "Finite-index self-map case of the homomorphism program",
+      "detail": "Problem 3.4 asks whether a finite-index-image endomorphism of the nonorientable mapping class group, including one defined on a finite-index subgroup, must be an automorphism. Problem 3.5 broadens the same rigidity program to homomorphisms between orientable and nonorientable mapping class groups; the former is the self-map rigidity case on the nonorientable side.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=97",
+          "title": "Korkmaz · Problems 3.4–3.5 (PDF p. 97)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0134",
+      "b": "AMR-109-0144",
+      "type": "Explicitly stated Ehrenpreis connection",
+      "detail": "Problem 4 asks whether a Dehn-twist recipe produces every pseudo-Anosov mapping class after taking an iterate. The author explicitly states that this question is related to the Ehrenpreis Conjecture, recorded later as Problem 15, about finite covers of closed Riemann surfaces becoming arbitrarily close in Teichmüller metric.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=116",
+          "title": "Penner · Problem 4 and its Ehrenpreis cross-reference (PDF p. 116)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=122",
+          "title": "Penner · Problem 15, Ehrenpreis Conjecture (PDF p. 122)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0134",
+      "b": "AMR-109-0135",
+      "type": "Construction supplies spectrum bounds",
+      "detail": "Problem 4 asks how broadly the pseudo-Anosov construction applies, while Problem 5 asks for the dilatation spectrum and especially its least element. The source explicitly says the problems are related and that the construction in Theorem 4 gives estimates for the least dilatation sought in Problem 5.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=116",
+          "title": "Penner · Problems 4–5 and stated relationship (PDF pp. 116–117)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0136",
+      "b": "AMR-109-0137",
+      "type": "Euler characteristic subproblem for arc-complex topology",
+      "detail": "Problem 6 asks for the PL-homeomorphism, homotopy, or homology type of arc complexes. Problem 7 asks for a matrix model computing their Euler characteristics, a specific topological invariant inside that broader classification program.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=117",
+          "title": "Penner · Problems 6–7 on arc complexes (PDF pp. 117–118)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0148",
+      "b": "AMR-109-0150",
+      "type": "Restricted intersection-pattern version",
+      "detail": "The first Smith question asks for the maximal length of a positive Dehn-twist product equal to the boundary twist. The later Smith question repeats that bounded-length problem under the added restriction that every pair of twisting curves intersects in zero or one point.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=131",
+          "title": "Matsumoto · Smith boundary-twist length question (PDF p. 131)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=132",
+          "title": "Matsumoto · restricted Smith length question (PDF p. 132)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0149",
+      "b": "AMR-109-0151",
+      "type": "Genus-two Artin-group specialization",
+      "detail": "The first question asks whether the listed Artin relations exhaust positive expressions of the boundary twist up to positive equivalence. After reducing the genus-two configuration to type A5, the later question asks whether every relevant positive word has one of three specified lengths and Hurwitz classes, making it an explicit genus-two algebraic specialization of the classification problem.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=132",
+          "title": "Matsumoto · positive boundary-twist relations and A5 specialization (PDF p. 132)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0150",
+      "b": "AMR-109-0151",
+      "type": "Algebraic reduction of the genus-two case",
+      "detail": "The restricted Smith question asks for the maximum length when the curves have pairwise intersection zero or one. The source immediately observes that in genus two the curves reduce to an A5 configuration, then formulates the corresponding positive-word and Hurwitz-equivalence question in the A5 Artin-group quotient.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=132",
+          "title": "Matsumoto · restricted length question and A5 reduction (PDF p. 132)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0148",
+      "b": "AMR-109-0154",
+      "type": "Same boundary-twist bounded-length problem",
+      "detail": "Both entries ask whether positive Dehn-twist factorizations of a boundary twist have an a priori upper length bound. The later formulation places the question in Map(g,n), states the admissibility assumption on reducible fibers, and gives the equivalent bound on singular fibers of a Lefschetz fibration.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=131",
+          "title": "Matsumoto · Smith maximal-length question (PDF p. 131)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=142",
+          "title": "Auroux · Question 2.3 and Lefschetz-fibration reformulation (PDF p. 142)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0152",
+      "b": "AMR-109-0156",
+      "type": "Constrained Hurwitz-equivalence test",
+      "detail": "Question 2.1 asks for decidability and usable criteria for Hurwitz equivalence of mapping-class-group factorizations in general. Question 2.5 specializes to two positive boundary-twist factorizations with matching Euler characteristic and signature, asking whether Hurwitz moves together with partial conjugations always relate them.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=140",
+          "title": "Auroux · Question 2.1, Hurwitz decision problem (PDF p. 140)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=144",
+          "title": "Auroux · Question 2.5, constrained boundary-twist equivalence (PDF p. 144)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0155",
+      "b": "AMR-109-0152",
+      "type": "Classification depends on equivalence recognition",
+      "detail": "Question 2.4 asks when positive factorizations of a prescribed mapping class can be classified up to Hurwitz equivalence and global conjugation. Question 2.1 asks whether that equivalence relation is decidable and for criteria recognizing it, providing the recognition problem required by the classification program.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=140",
+          "title": "Auroux · Hurwitz decision problem (PDF p. 140)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=143",
+          "title": "Auroux · positive-factorization classification problem (PDF p. 143)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0160",
+      "b": "AMR-109-0161",
+      "type": "Distance-zero decision subproblem",
+      "detail": "Problem 2.3 asks for an algorithm computing the Heegaard distance d(φ) of an arbitrary mapping class. Problem 2.4 isolates the first threshold decision needed by such a computation: when d(φ)≤1 is known, decide whether d(φ)=0.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=155",
+          "title": "Birman · Problems 2.3–2.4 on computing Heegaard distance (PDF p. 155)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0160",
+      "b": "AMR-109-0162",
+      "type": "Successive distance-threshold subproblems",
+      "detail": "Problem 2.3 asks for a full algorithm for d(φ). Problem 2.5 isolates successive decision steps—whether distance at least one is at least two, and whether distance at least two is at least three—so it is a threshold version of the general computation problem.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=155",
+          "title": "Birman · Problems 2.3 and 2.5 on Heegaard-distance thresholds (PDF p. 155)"
+        }
+      ]
+    }
+  ]
+}
+

@@ -1,0 +1,61 @@
+<!doctype html>
+<meta charset="utf-8">
+<title>Idle flight regression</title>
+<link rel="stylesheet" href="../dist/style.css">
+<body data-view="atlas">
+<main id="stage" class="ambient-view"><div id="map-surface"></div></main>
+<output style="position:fixed;z-index:9" aria-live="polite">Checking idle flight…</output>
+<script type="module">
+// Open in Chrome from the repository's HTTP root with motion enabled.
+const result = document.querySelector('output');
+const surface = document.querySelector('#map-surface');
+const frame = () => new Promise(requestAnimationFrame);
+function check(ok, message) { if (!ok) throw new Error(message); }
+try {
+  const html = await (await fetch('../dist/index.html')).text();
+  const atlas = new DOMParser().parseFromString(html, 'text/html');
+  surface.append(atlas.querySelector('#star-flight'));
+  const track = surface.querySelector('.star-track');
+  document.body.setAttribute('data-idle', '');
+  await frame();
+  const layers = track.getAnimations({subtree:true});
+  check(layers.length === 2 && layers.every(a => a.playState === 'running'), 'Idle layers should run');
+  document.body.removeAttribute('data-idle');
+  await frame();
+  await Promise.all(layers.map(a => a.ready));
+  const times = layers.map(a => a.currentTime);
+  await frame();
+  check(layers.every((a,i) => a.playState === 'paused' && a.currentTime === times[i]), 'Interaction should freeze both phases');
+
+  const slope = new DOMMatrix(getComputedStyle(track).transform).b;
+  check(slope < 0 && slope > -.25, 'Both depths should follow the shallow camera diagonal');
+  for (const animation of layers) {
+    const style = () => getComputedStyle(track, animation.effect.pseudoElement);
+    const period = animation.effect.getTiming().duration;
+    const tile = parseFloat(style().backgroundSize);
+    const image = new Image();
+    image.src = style().backgroundImage.match(/url\("([^"]+)"\)/)[1];
+    await image.decode();
+    check(image.naturalWidth >= tile && style().backgroundRepeat === 'repeat', 'A repeated star tile should be visible');
+    const position = t => {
+      animation.currentTime = t;
+      return new DOMMatrix(style().transform).e;
+    };
+    const hour = 3600000;
+    const x = position(hour);
+    check(position(hour + 1000) < x - 2, 'Stars should still advance after an hour');
+    const before = position(period - 10), after = position(period + 10);
+    check(Math.abs(after - tile - before + tile * 20 / period) < .02, 'Loop must join at the same visible tile position');
+  }
+  document.body.setAttribute('data-idle', '');
+  await frame();
+  check(layers.every(a => a.playState === 'running' && a.currentTime > 100000), 'Resume should keep the previous phase');
+  document.body.setAttribute('data-still', '');
+  await frame();
+  check(layers.every(a => a.playState === 'paused') && getComputedStyle(track).visibility === 'hidden', 'Motion switch should stop both layers');
+  result.textContent = 'Passed · continuous travel, seamless wraps, pause, resume and motion switch';
+} catch (error) {
+  result.textContent = 'Failed · ' + error.message;
+  throw error;
+}
+</script>

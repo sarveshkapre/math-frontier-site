@@ -1,0 +1,405 @@
+{
+  "source": "https://aimath.org/pastworkshops/kirbylistrep.pdf",
+  "edition": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf",
+  "date": "2026-11-26",
+  "reviews": [
+    {
+      "id": "KP-1.73",
+      "fingerprint": "429cbd4e05d0e2b99ae442308ff5ab6807b51a358475cd80e274f94c4ced9d4a",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.73, PDF pp. 68–69",
+      "note": "Read the numbered statement and its remarks on the 15-pearl trefoil conjecture. No distinct live catalog endpoint was supported beyond comparisons with lattice step number and equilateral stick number."
+    },
+    {
+      "id": "KP-1.74",
+      "fingerprint": "caa80b2871f2b04680b85f3231f90637a6f800716bcba9c253c9a5819a165e58",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.74, PDF pp. 69–70",
+      "note": "Read the connected-sum ropelength conjectures and remarks. The source explicitly imports thickness from Problem 1.71; the supported relationship is recorded below."
+    },
+    {
+      "id": "KP-1.75",
+      "fingerprint": "0332b8fb4d0f81c613c7a41693e06bb66634853d6cd3f62f51db23350e43b32b",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.75, PDF pp. 70–71",
+      "note": "Read the knot-energy and gradient-flow statement and its remarks. No distinct live catalog endpoint was supported by the deformation-retract motivation."
+    },
+    {
+      "id": "KP-1.76",
+      "fingerprint": "380515fd4aea4813552f0766db8ae3225def47c8e5293a54f80a8ebb90c93c26",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.76, PDF pp. 71–72",
+      "note": "Read both algorithmic questions and the remarks defining the unknot Reidemeister graph. Its exact metric connection to Problem 1.77 and the implication from Problem 1.79 are recorded below."
+    },
+    {
+      "id": "KP-1.77",
+      "fingerprint": "279a11b4e41b7f7361426222c015323e050240a412f7ee1646c475739abb1370",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.77, PDF p. 72",
+      "note": "Read the Reidemeister-move distance question and its upper- and lower-bound remarks. The supported relationship to the graph in Problem 1.76 is recorded below."
+    },
+    {
+      "id": "KP-1.79",
+      "fingerprint": "c0437293d669c34e32e7f8875ec192b1f4563a763fc4b6018e9bae4539c61384",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.79, PDF p. 73",
+      "note": "Read the monotone simplification question and remarks. Remark 2 explicitly gives the polynomial-time consequence for Problem 1.76."
+    },
+    {
+      "id": "KP-1.8",
+      "fingerprint": "da6eb6b33526a371146da5cedeae5f29e29c1291aa843659b9de0fb8fbf59343",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.8, PDF p. 16",
+      "note": "Read the numbered statement and remarks on algebraic links. No precise relationship to another live catalog statement was established."
+    },
+    {
+      "id": "KP-1.80",
+      "fingerprint": "f43452ff11241e574481bd04c609d2cdf227a97a8ec90dfe04e359be34f9531b",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.80, PDF pp. 73–74",
+      "note": "Read the computability questions for unknotting number and the related unlinking- and splitting-number remarks. The shared algorithmic setting with unknot recognition did not by itself support a distinct implication."
+    },
+    {
+      "id": "KP-1.81",
+      "fingerprint": "4f7dbe7dbe77581f30a2f6c7d5fada4d231324e1db08aecf17d5e2e686e97e31",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 1.81, PDF p. 74",
+      "note": "Read the wild-knot and Bing-sling statement and remarks. No distinct live catalog endpoint was supported."
+    },
+    {
+      "id": "KP-2.10",
+      "fingerprint": "5650089bad2bf2949c74b44dc2bb4500f850268f4009c066977a83d46f9e3168",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.10, PDF pp. 91–92",
+      "note": "Read both curve-complex distance algorithm questions and remarks. No precise relationship to another live catalog statement was established."
+    },
+    {
+      "id": "KP-2.11",
+      "fingerprint": "3d14373be4007f263e49c2ecfa1b2c3ffe0f1b87ec411ec7964a41fa9722ecaa",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.11, PDF pp. 92–93",
+      "note": "Read the simple lifting degree problem and its extremal and average formulations. No distinct live catalog endpoint was supported."
+    },
+    {
+      "id": "KP-2.12",
+      "fingerprint": "55f37fa3573207ca855f42894e2fdecb319a7e5650cdc9950d53ffca64a05c4c",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.12, PDF pp. 93–94",
+      "note": "Read the systolic curve configuration statement and remarks. No precise relationship to another live catalog statement was established."
+    },
+    {
+      "id": "KP-2.13",
+      "fingerprint": "dd990c145264ba6e76d23ed9b2ce5e89b93fb6bb8f293faafd808625061adaf2",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.13, PDF pp. 94–95",
+      "note": "Read the curve-system surgery statement and stabilizer discussion. No distinct live catalog endpoint was supported."
+    },
+    {
+      "id": "KP-2.14",
+      "fingerprint": "afbf4f7389f5491c741ecf8fb06ab50b25916c90623ae87ad38309ebd5cd0023",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.14, PDF pp. 95–96",
+      "note": "Read all four inscription questions and remarks. The source relates its table problem to the classical Knaster problem, but GEO-010's live statement is a cube-covering extraction rather than that problem, so no edge was published."
+    },
+    {
+      "id": "KP-2.15",
+      "fingerprint": "2c72f3aac13573597f74222f861a1e8a4b2ede3577b9890f277088a331e58eb5",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.15, PDF p. 97",
+      "note": "Read the Goeritz-group finite-generation question and remarks. No distinct live catalog endpoint was supported."
+    },
+    {
+      "id": "KP-2.16",
+      "fingerprint": "3f3b66b9cdf8d92bfa1e8e97622b62d7583155c5c71afc1cd1277ca414e1c341",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.16, PDF pp. 97–98",
+      "note": "Read the unmarked simple length-spectrum question and its marked, unmarked, and higher-dimensional comparisons. Two precise relationships are recorded below."
+    },
+    {
+      "id": "KP-2.17",
+      "fingerprint": "57384702d8ee157bcccf79320ca1208b96ab092fcdc5e73951a79d905c5e5008",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.17, PDF pp. 98–99",
+      "note": "Read the geodesic-current length-function question and length-twin example. No distinct live catalog endpoint was supported."
+    },
+    {
+      "id": "KP-2.18",
+      "fingerprint": "2a5753330b06b317bb4d3bf0afab0fe02173b85a8dd1927b5629843135d4b534",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.18, PDF pp. 99–100",
+      "note": "Read the mapping-class translation-length question and remarks. No precise relationship to another live catalog statement was established."
+    },
+    {
+      "id": "KP-2.19",
+      "fingerprint": "5a4536a0611d2f7718d126e31a2ca64e8a672516862c3f681a33597fa060199c",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.19, PDF pp. 100–101",
+      "note": "Read the arithmetic mapping-torus question and remarks. Its general pointer to arithmetic homology-sphere Problem 3.10 did not state a specialization, implication, or comparison precise enough for an edge."
+    },
+    {
+      "id": "KP-2.2",
+      "fingerprint": "6ebd6ac50aad58a432d29282bbc263734d4cb635ec551168f84c02300d43ad3c",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.2, PDF pp. 85–86",
+      "note": "Read the congruence subgroup problem and remarks. No distinct live catalog endpoint was supported."
+    },
+    {
+      "id": "KP-2.20",
+      "fingerprint": "706e0dedc0ea05f6bfedf3ba6b1fc00064d215c417013d074f0311615bac70f1",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.20, PDF p. 102",
+      "note": "Read the holomorphic monodromy-factorization question and remarks. No precise relationship to another live catalog statement was established."
+    },
+    {
+      "id": "KP-2.21",
+      "fingerprint": "fca136627a574f5e5247e19704953c6bdde63c21cb9c76bdf9ad187263029d72",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.21, PDF pp. 102–103",
+      "note": "Read the minimum positive factorization problem and its Lefschetz-pencil interpretation. No distinct live catalog endpoint was supported."
+    },
+    {
+      "id": "KP-2.22",
+      "fingerprint": "d7296fd0d5eb6776e7302fa0fcec11bd13013805d3a6981203f319828e6f0e25",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.22, PDF pp. 103–104",
+      "note": "Read the Lefschetz-fibration section question and remarks. Its precise comparison with the surface-bundle multisection problem 2.25 is recorded below."
+    },
+    {
+      "id": "KP-2.23",
+      "fingerprint": "1bf641807678f445c87ae9062a02b78ca6aafb6643d89ec14dd897fae8a59565",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.23, PDF pp. 104–105",
+      "note": "Read the negatively curved surface-bundle question and remarks. Its connection to 4.95 was already live; the separate obstruction to the route proposed by 2.28 is recorded below."
+    },
+    {
+      "id": "KP-2.24",
+      "fingerprint": "79be6cb36e31d25df6bdbc8510b74d8f57828bf9da877ea7eabc1487008d7d18",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.24, PDF p. 105",
+      "note": "Read the multiple surface-bundle structure question and remarks. No distinct live catalog endpoint was supported."
+    },
+    {
+      "id": "KP-2.25",
+      "fingerprint": "420aeafcc655c518593a6d6d61adce3ffc0a3ec72a22662508b29aeb41554571",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.25, PDF pp. 105–106",
+      "note": "Read the surface-bundle multisection question and remarks. The source explicitly compares it with 2.22 while explaining why the methods differ."
+    },
+    {
+      "id": "KP-2.26",
+      "fingerprint": "061f914eecd46e94c83e7ebab242871a14f8bfea17638a253b3a4deff1b9211d",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.26, PDF pp. 106–107",
+      "note": "Read the Kontsevich–Zorich stratum homotopy-type questions and remarks. No distinct live catalog endpoint was supported."
+    },
+    {
+      "id": "KP-2.27",
+      "fingerprint": "ec202c591ad538182007209fd4cea279ca9ff926b74fc29712aa71cf38eca54c",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.27, PDF p. 108",
+      "note": "Read the virtual right-angled Artin embedding question for braid groups and remarks. No precise relationship to another live catalog statement was established."
+    },
+    {
+      "id": "KP-2.28",
+      "fingerprint": "cbd5c1943de683dde42dc3edef73723f62f48027a720ba66667633c231f039fd",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.28, PDF pp. 108–109",
+      "note": "Read the loxodromic-preserving right-angled Artin embedding question and remarks. The source explicitly explains why the known construction does not supply the surface subgroup sought in 2.23."
+    },
+    {
+      "id": "KP-2.38",
+      "fingerprint": "fb3e2af4c9fa46976c8d38146dd12547f4a1a90ee93668c4de29a2434d6bf236",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.38, PDF pp. 116–117",
+      "note": "Read the infinite-type curve-graph analogue question and motivation. No precise relationship to another live catalog statement was established."
+    },
+    {
+      "id": "KP-2.39",
+      "fingerprint": "0b182bd0ad45cff1f767c99510fa2e05185fdb26ef072995ae366ea6e644175f",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.39, PDF pp. 117–118",
+      "note": "Read all three infinite-type mapping-class-group questions and remarks. No distinct live catalog endpoint was supported."
+    },
+    {
+      "id": "KP-2.4",
+      "fingerprint": "8d30f1debd9676fefe157a62a135dc35af4934d68d3a62582695f108bae0948d",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.4, PDF p. 87",
+      "note": "Read the mapping-class-group injection classification question and remarks. The source identifies Problem 2.7 as its braid-group specialization."
+    },
+    {
+      "id": "KP-2.40",
+      "fingerprint": "73e79c2b9d5a75e00436adb6612ef6a46144e6233a542307c771d627d6e8c2c7",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.40, PDF pp. 118–120",
+      "note": "Read the three infinite-type quasiconformal realization questions and remarks. No precise relationship to another live catalog statement was established."
+    },
+    {
+      "id": "KP-2.41",
+      "fingerprint": "1dad4918e7dace98a6ee0be3ffddbf64fe0279ed445d5cef8af4570ec5f6d462",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.41, PDF p. 120",
+      "note": "Read the computable-invariants question for infinite-type mapping class groups and remarks. No distinct live catalog endpoint was supported."
+    },
+    {
+      "id": "KP-2.42",
+      "fingerprint": "6ab3a59be0795cb08553f43f6d9b20edd5bc0c7eace7438f0727661edf55fdca",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.42, PDF pp. 120–121",
+      "note": "Read the geodesic-flow ergodicity questions and remarks. No precise relationship to another live catalog statement was established."
+    },
+    {
+      "id": "KP-2.43",
+      "fingerprint": "31c6b182803d31badaebf93c58a3ed97c44232998f3210cefc7272884c8e13c8",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.43, PDF pp. 121–123",
+      "note": "Read the functorial invariant, continuity, entropy, and forcing questions. No distinct live catalog endpoint was supported."
+    },
+    {
+      "id": "KP-2.44",
+      "fingerprint": "9fa9e5b6a5a71de4fd9abf7affe84db5e18b9329c7658d2255ff82a8be32979f",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.44, PDF p. 123",
+      "note": "Read the hyperbolic infinite-type mapping-torus question and remarks. No precise relationship to another live catalog statement was established."
+    },
+    {
+      "id": "KP-2.45",
+      "fingerprint": "9d76e042e773fa423b44b11df94b6cb13e621b5cbb78a8b86990a256af205511",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.45, PDF p. 124",
+      "note": "Read the end-periodic cobordism-group problem and remarks. No distinct live catalog endpoint was supported."
+    },
+    {
+      "id": "KP-2.46",
+      "fingerprint": "d8e4f65a5f31fdfd587042283f513d5e6f450acdc23ea078b48ee1f427ba5cd0",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 2.46, PDF pp. 124–125",
+      "note": "Read both coarse-geometry questions for big mapping class groups and remarks. No precise relationship to another live catalog statement was established."
+    },
+    {
+      "id": "KP-3.2",
+      "fingerprint": "476a12b5f6b9b88e6f914818460203d679c85f6f50d999287bbd0e6ccf89c957",
+      "status": "checked",
+      "locator": "K³: A New Problem List in Low-Dimensional Topology — Problem 3.2, PDF pp. 133–134",
+      "note": "Read the rational relations among hyperbolic 3-manifold volumes and remarks. The analogy with Chern–Simons rationality in Problems 3.62–3.64 is thematic and does not state a mathematical implication or specialization, so no edge was added."
+    }
+  ],
+  "connections": [
+    {
+      "a": "KP-1.74",
+      "b": "KP-1.71",
+      "type": "Ropelength extension under connected sum",
+      "detail": "Problem 1.71 supplies the thickness constraint used to define ropelength. Problem 1.74 then asks how the resulting minimum length-to-thickness ratio changes under connected sum, proposing two quantitative subadditivity bounds.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=69",
+          "title": "K³ · Problem 1.74, Remark 1 on the thickness definition from Problem 1.71 (PDF p. 69)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.76",
+      "b": "KP-1.77",
+      "type": "Graph structure versus graph distance",
+      "detail": "Problem 1.76(b) forms the unknot Reidemeister graph with diagrams as vertices and single Reidemeister moves as edges. Problem 1.77 asks for bounds on exactly the corresponding graph distance: the minimum number of moves between two diagrams, as a function of their crossing counts.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=71",
+          "title": "K³ · Problem 1.76 and definition of the unknot Reidemeister graph (PDF pp. 71–72)"
+        },
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=72",
+          "title": "K³ · Problem 1.77 and Reidemeister-move bounds (PDF p. 72)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.79",
+      "b": "KP-1.76",
+      "type": "Conditional polynomial-time algorithm",
+      "detail": "A strictly crossing-decreasing simplification scheme whose moves can be found in polynomial time would give a polynomial-length certificate of reduction to the unknot. Problem 1.79, Remark 2 explicitly says this would yield the polynomial-time unknot detector requested in Problem 1.76(a).",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=73",
+          "title": "K³ · Problem 1.79, Remarks 2–3 on polynomial-time unknot detection (PDF p. 73)"
+        }
+      ]
+    },
+    {
+      "a": "KP-2.4",
+      "b": "KP-2.7",
+      "type": "Braid-group specialization",
+      "detail": "Problem 2.4 asks when injections between mapping class groups, including finite-index subgroups, arise geometrically. Since braid groups are mapping class groups of punctured disks, Problem 2.7 is the corresponding braid-group homomorphism classification; the remarks to 2.4 explicitly point to it after discussing known injective braid maps.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=87",
+          "title": "K³ · Problem 2.4, Remark 1 pointing to the braid-group classification in 2.7 (PDF p. 87)"
+        }
+      ]
+    },
+    {
+      "a": "KP-2.16",
+      "b": "OWR-16942-001",
+      "type": "Unmarked-simple weakening of marked rigidity data",
+      "detail": "Marked length-spectrum rigidity retains the function assigning a length to each group or free-homotopy class. Problem 2.16 discards both the marking and all nonsimple classes, retaining only the multiset of lengths of simple closed geodesics on a hyperbolic surface, and asks whether that weaker data still determines the surface.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=97",
+          "title": "K³ · Problem 2.16, Remark 1 contrasting marked and unmarked simple spectra (PDF pp. 97–98)"
+        },
+        {
+          "url": "https://ems.press/content/serial-article-files/46809#page=6",
+          "title": "Oberwolfach Report 30/2019 · Marked length spectrum rigidity, definition and theorem (p. 1796)"
+        }
+      ]
+    },
+    {
+      "a": "KP-2.16",
+      "b": "KP-3.17",
+      "type": "Surface rigidity versus higher-dimensional commensurability",
+      "detail": "Problem 2.16 asks whether equality of the unmarked simple length spectra forces two hyperbolic surfaces to be isometric. Its Remark 4 points to Problem 3.17 as the higher-dimensional comparison, where equality of full length spectra is asked to force the weaker conclusion of commensurability for finite-volume hyperbolic manifolds.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=98",
+          "title": "K³ · Problem 2.16, Remark 4 pointing to higher-dimensional Problem 3.17 (PDF p. 98)"
+        },
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=143",
+          "title": "K³ · Problem 3.17 on length spectra and commensurability (PDF p. 143)"
+        }
+      ]
+    },
+    {
+      "a": "KP-2.25",
+      "b": "KP-2.22",
+      "type": "Parallel section problems with different lifting constraints",
+      "detail": "Problem 2.22 asks whether every Lefschetz fibration over the sphere has a section. Problem 2.25 asks for a finite multisection of a surface bundle with injective monodromy. The source stresses that the analogy is real but the lifting constraints differ: the bundle problem lifts monodromy to a pointed mapping class group, whereas the Lefschetz problem must lift Dehn twists to Dehn twists.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=103",
+          "title": "K³ · Problem 2.22 on sections of Lefschetz fibrations (PDF pp. 103–104)"
+        },
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=106",
+          "title": "K³ · Problem 2.25, Remark 2 comparing the two section problems (PDF p. 106)"
+        }
+      ]
+    },
+    {
+      "a": "KP-2.28",
+      "b": "KP-2.23",
+      "type": "Known construction does not reach the target subgroup",
+      "detail": "Problem 2.28 seeks right-angled Artin embeddings that send every loxodromic element to a pseudo-Anosov. Its Remark 3 explains that restricting such an embedding to an all-loxodromic subgroup produces a convex-cocompact subgroup, but every subgroup obtained this way is free. It therefore cannot construct the convex-cocompact surface subgroup sought as a route to the negatively curved surface bundles of Problem 2.23.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=108",
+          "title": "K³ · Problem 2.28 and Remark 3 on the failed route to Problem 2.23 (PDF pp. 108–109)"
+        },
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=104",
+          "title": "K³ · Problem 2.23 on negatively curved surface bundles (PDF pp. 104–105)"
+        }
+      ]
+    }
+  ]
+}

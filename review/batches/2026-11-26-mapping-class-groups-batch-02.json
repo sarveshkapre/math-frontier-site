@@ -1,0 +1,433 @@
+{
+  "date": "2026-11-26",
+  "source": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf",
+  "edition": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf",
+  "reviews": [
+    {
+      "id": "AMR-109-0041",
+      "fingerprint": "c40c954aaa697d665801d4fdc018d0b75930a9f0519b25c2b891f8ab5ad01789",
+      "status": "checked",
+      "locator": "Conjecture 4.2, final online edition",
+      "note": "Read Conjecture 4.2 and its stronger finite-cover formulation. Verified that Question 4.3 is explicitly introduced as a related topology question about finite covers of moduli space."
+    },
+    {
+      "id": "AMR-109-0042",
+      "fingerprint": "88625ddac7b1c2d13f36a29288f74ea852e36ae919315951ee80a656df69843a",
+      "status": "checked",
+      "locator": "Question 4.3, final online edition",
+      "note": "Read Question 4.3 and its introduction. Verified its relationship to the maximality and finite-cover rigidity program surrounding Conjecture 4.2."
+    },
+    {
+      "id": "AMR-109-0043",
+      "fingerprint": "62dbb34327faf0e41256bdb32cbc6babc8824a61dda7e606e08b342239ae5333",
+      "status": "checked",
+      "locator": "Conjecture 4.4, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0044",
+      "fingerprint": "1958e51ba8251f86953f6b223d6d1764095880f3d109fa4e2c7743e9c7bfcd1e",
+      "status": "checked",
+      "locator": "Conjecture 4.6, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0045",
+      "fingerprint": "39cde11e4a0d4061b70180f71aed2a10ec3441c5f3de53e84870055dc15465b3",
+      "status": "checked",
+      "locator": "Conjecture 4.7, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0046",
+      "fingerprint": "c6715a990caf244f2248107c85c03ee5ad4898a07ef2d947c7c149ca5a6425c6",
+      "status": "checked",
+      "locator": "Conjecture 4.8, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0047",
+      "fingerprint": "60ac7daf93e3debb29b54a88e26cc1a1c4ac0db6288ad504849b706690a8e4b8",
+      "status": "checked",
+      "locator": "Problem 4.10, final online edition",
+      "note": "Read Problem 4.10 and the introduction to the Schottky variants. Verified that it is the exact membership-test formulation contrasted with the coarse, large-scale description in Problem 4.11."
+    },
+    {
+      "id": "AMR-109-0048",
+      "fingerprint": "3e3877e6fab2d9c3cfdb2df1859f0638275a7721cb9d829d11e8dd4d1f207b82",
+      "status": "checked",
+      "locator": "Problem 4.11, final online edition",
+      "note": "Read Problem 4.11 and its setup. Verified its role as the far-away/coarse formulation of the Schottky problem, complementary to the exact algorithmic membership problem."
+    },
+    {
+      "id": "AMR-109-0049",
+      "fingerprint": "96f30187b877b3200f4109f84c0979d6750351727074ac23da5fa80e9ed0dd4e",
+      "status": "checked",
+      "locator": "Problem 4.12, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0050",
+      "fingerprint": "a777701485a9c09e8f9c1c4b6a0de7a3dd4e82edc9154d7478176d666d3d3dc0",
+      "status": "checked",
+      "locator": "Question 5.2, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0051",
+      "fingerprint": "1b021b91dad750c7460a5021dede8a8c05d80d8e84f7b2c91c23e7952951f128",
+      "status": "checked",
+      "locator": "Problem 5.3, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0052",
+      "fingerprint": "679a9459bb8f3413aa19c263a0b3b3f2c4af0f92cabd025f34e4917fc099a0df",
+      "status": "checked",
+      "locator": "Conjecture 5.5, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0053",
+      "fingerprint": "2e98a9a9f56861713cc90fb163baa20a41e49de472f27559e8e547f6cffb527f",
+      "status": "checked",
+      "locator": "Problem 5.6, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0054",
+      "fingerprint": "1f89459b29e0d0fa4d1cbb3edaa2da6aa7dbc831bdf5a9bf1c893ade43dfedea",
+      "status": "checked",
+      "locator": "Problem 5.7, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0055",
+      "fingerprint": "e8c675a17d1399b933dd1b10e5f1be20e8ab4d05549e0f5f423960d3fc74c677",
+      "status": "checked",
+      "locator": "Problem 5.8, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0056",
+      "fingerprint": "cc38dca498b800704b05f26445524d904810759c51daa4f52a7cd68abd608496",
+      "status": "checked",
+      "locator": "Problem 5.9, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0057",
+      "fingerprint": "990f58ffb2bfa573a1b8b7bad1258fefd4bc5646720e36ae8568da8b6e1c77ce",
+      "status": "checked",
+      "locator": "Problem 5.11, final online edition",
+      "note": "Read Problem 5.11 and its known bounds. Verified that Conjecture 5.12 is explicitly singled out as its finite-presentation special case."
+    },
+    {
+      "id": "AMR-109-0058",
+      "fingerprint": "219f0584c2ba4049e0d5a73a7ddf9da4ad772d630886a1f48c4da29703dee1e7",
+      "status": "checked",
+      "locator": "Conjecture 5.12, final online edition",
+      "note": "Read Conjecture 5.12 and the preceding higher-finiteness problem. Verified it as the f(g)≥2 special case of Problem 5.11."
+    },
+    {
+      "id": "AMR-109-0059",
+      "fingerprint": "e25d5e34cd4d6aa056084021005adbc4304894e30e8bb1ec3fa036a722175590",
+      "status": "checked",
+      "locator": "Problem 5.14, final online edition",
+      "note": "Read Problem 5.14 and the transition after Akita's theorem. Verified that Problem 5.15 addresses the theorem's stated nonconstructive limitation by asking for explicit independent cycles."
+    },
+    {
+      "id": "AMR-109-0060",
+      "fingerprint": "a2785bfc683bbe07db7cc339691ee7720d96fb9a0daeac4ff2e3c51a19477a32",
+      "status": "checked",
+      "locator": "Problem 5.15, final online edition",
+      "note": "Read Problem 5.15 and the preceding discussion. Verified it as the constructive counterpart to extending Akita's infinite-dimensional-homology result."
+    },
+    {
+      "id": "AMR-109-0061",
+      "fingerprint": "5a0c1d781d6b8da8198ff70667e52702706bf7860defc5a8894afba17be5d686",
+      "status": "checked",
+      "locator": "Problem 5.16, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0062",
+      "fingerprint": "e695026764f75d3b197d72894d52157067111798ad0111c1a99c04190f457441",
+      "status": "checked",
+      "locator": "Question 5.18, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0063",
+      "fingerprint": "4487cc59da529db78ecb9748694ef3f1c4a5aca657b8a5166600cc5c23588e2a",
+      "status": "checked",
+      "locator": "Problem 5.19, final online edition",
+      "note": "Read Problem 5.19 and its motivation. Verified that an elementary proof of Hain's theorem is explicitly proposed as a possible hint for the Aut(F_n) analogue in Problem 5.20."
+    },
+    {
+      "id": "AMR-109-0064",
+      "fingerprint": "2b98bc8d6be33334f05950522503ac2e228c66f776c9fb68c29ebd7bdb38c343",
+      "status": "checked",
+      "locator": "Problem 5.20, final online edition",
+      "note": "Read Problem 5.20 and the preceding bridge. Verified it as the analogue where mixed Hodge theory does not apply, motivated by Problem 5.19."
+    },
+    {
+      "id": "AMR-109-0065",
+      "fingerprint": "7e889c2f9a7e74a3810d5fbecd38034abbff4f42a9d3aaa25a78f88d45dec4a1",
+      "status": "checked",
+      "locator": "Problem 5.21, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0066",
+      "fingerprint": "b39eec5b0781166b2a84240556911c4714c8d44894eda5151ddd892cb216b571",
+      "status": "checked",
+      "locator": "Question 5.22, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0067",
+      "fingerprint": "2cb598158cf44809971e06c0768736f47acd9c8894acba9991420edc45fc4c33",
+      "status": "checked",
+      "locator": "Problem 5.23, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0068",
+      "fingerprint": "60055f92949348591c781fda3275f22c73d8c7cea65bcc11796c2544720633a8",
+      "status": "checked",
+      "locator": "Conjecture 5.24, final online edition",
+      "note": "Read Conjecture 5.24 and the proposed approach. Verified that Problem 5.25 asks for the explicit presentation needed to apply Hopf's formula to the required H_2 computation."
+    },
+    {
+      "id": "AMR-109-0069",
+      "fingerprint": "5c1f7c189367c9f1a6b44c58e90756ed996eece3f0f522c166bbcddc8c76b075",
+      "status": "checked",
+      "locator": "Problem 5.25, final online edition",
+      "note": "Read Problem 5.25 and the following Hopf-formula discussion. Verified it as a proposed route to Conjecture 5.24."
+    },
+    {
+      "id": "AMR-109-0070",
+      "fingerprint": "a4b420402be2434b1515e629e39891dc9861c619751726b4bdf5615fd618757c",
+      "status": "checked",
+      "locator": "Problem 6.1, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0071",
+      "fingerprint": "49d756c7f0bc6fa9657f2513a8c3955a2b220aa989a34525283daf2c4e0c47c1",
+      "status": "checked",
+      "locator": "Question 6.2, final online edition",
+      "note": "Read Question 6.2 and the standard circle-action construction. Verified its connection to the finite-index existence question in Question 6.3, while preserving the difference between classification of faithful actions and existence."
+    },
+    {
+      "id": "AMR-109-0072",
+      "fingerprint": "0bc417570f62764d3899f21aa987693a40cb1a360b663d426c2bfe7a63554f11",
+      "status": "checked",
+      "locator": "Question 6.3, final online edition",
+      "note": "Read Question 6.3 and the preceding rigidity question. Verified the qualified relationship: Question 6.2 classifies faithful circle actions if present, while Question 6.3 asks whether suitable finite-index subgroups have such actions at all."
+    },
+    {
+      "id": "AMR-109-0073",
+      "fingerprint": "0fa87f648538c1cb935a61aa79cf3d0e309b6ad6c42cc5058efe339605c3e4a7",
+      "status": "checked",
+      "locator": "Question 6.4, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0074",
+      "fingerprint": "d6ca72dbd347ad340a4aeb364adf6a2705d210bb003cb14b0f209f16bc4c8630",
+      "status": "checked",
+      "locator": "Problem 6.5, final online edition",
+      "note": "Read Problem 6.5 and the known cases. Verified both the finite-index special case in Question 6.6 and the broader faithful-action relaxation in Question 6.7."
+    },
+    {
+      "id": "AMR-109-0075",
+      "fingerprint": "bc5dc380c271fbf2eca841f5504fe49dc02f6c9572af07470764e98e54069c5d",
+      "status": "checked",
+      "locator": "Question 6.6, final online edition",
+      "note": "Read Question 6.6 and its introduction. Verified it as a finite-index specialization of the general sections problem."
+    },
+    {
+      "id": "AMR-109-0076",
+      "fingerprint": "9f7dda6e57911c7a966c413f4ee7d691ec5a2dfe6e57b9740d61e38789ac333e",
+      "status": "checked",
+      "locator": "Question 6.7, final online edition",
+      "note": "Read Question 6.7 and its transition. Verified it as the explicitly broader question obtained by dropping the requirement that an action be a section of the natural projection."
+    },
+    {
+      "id": "AMR-109-0077",
+      "fingerprint": "4a8097d4eff46b53cdc1bf737cbb667b137b0c3c50b26d303360f0f339ac5b5b",
+      "status": "checked",
+      "locator": "Question 7.1, final online edition",
+      "note": "Read Question 7.1 and the adjacent small-dilatation questions. Verified that Question 7.2 asks complementary monotonic behavior of the same sequence L(Mod_g)."
+    },
+    {
+      "id": "AMR-109-0078",
+      "fingerprint": "ac1cb9c244774120f6d57d331ab1c4419bd035706da700b9cf0dd9694fe4788d",
+      "status": "checked",
+      "locator": "Question 7.2, final online edition",
+      "note": "Read Question 7.2 and the following discussion. Verified that Problem 7.3 supplies the small-genus values needed to test the proposed monotonic pattern."
+    },
+    {
+      "id": "AMR-109-0079",
+      "fingerprint": "e6df22e6245484e9d9930c654efae1ad5363e3b1631fcba9604564fff2370e81",
+      "status": "checked",
+      "locator": "Problem 7.3, final online edition",
+      "note": "Read Problem 7.3 and the construction discussion. Verified its connection to Question 7.4: computing the minimum value and identifying whether its realizing conjugacy class is unique are complementary parts of the same minimization problem."
+    },
+    {
+      "id": "AMR-109-0080",
+      "fingerprint": "e56d1461666d278808a3e875d66384687f1520366cc6eb3628f5b5ccfd8acd5e",
+      "status": "checked",
+      "locator": "Question 7.4, final online edition",
+      "note": "Read Question 7.4 and the preceding small-genus computation problem. Verified that it asks uniqueness of the minimizer whose value Problem 7.3 asks to compute."
+    }
+  ],
+  "connections": [
+    {
+      "a": "AMR-109-0042",
+      "b": "AMR-109-0041",
+      "type": "Finite-cover rigidity test",
+      "detail": "Conjecture 4.2 says M_g does not finitely orbifold-cover a larger orbifold and proposes an even stronger rigidity statement for every finite cover. Question 4.3 is introduced as a related topological test, asking whether a finite-order self-homeomorphism of such a cover that is homotopic to the identity must actually be the identity.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=41",
+          "title": "Farb · Conjecture 4.2 and Question 4.3 · PDF pp. 41–42"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0048",
+      "b": "AMR-109-0047",
+      "type": "Coarse Schottky formulation",
+      "detail": "Problem 4.10 asks for an exact algorithm deciding membership in the period locus. The source then deliberately changes scale: Problem 4.11 asks what that same Schottky locus looks like in the asymptotic cone of A_g, replacing pointwise membership by a far-away, coarse description.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=45",
+          "title": "Farb · Problems 4.10 and 4.11 · PDF pp. 45–46"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0058",
+      "b": "AMR-109-0057",
+      "type": "Finite-presentation special case",
+      "detail": "Problem 5.11 asks for the largest f(g) such that a K(I_g,1) has finite cells through dimension f(g). The source explicitly singles out Conjecture 5.12—that I_g is finitely presented for g≥4—as the special case asserting finiteness through dimension two.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=50",
+          "title": "Farb · Problem 5.11 and Conjecture 5.12 · PDF pp. 50–51"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0060",
+      "b": "AMR-109-0059",
+      "type": "Constructive homology refinement",
+      "detail": "Problem 5.14 asks to extend Akita's infinite-dimensional homology result to genera 3 through 6. Because Akita's argument produces no explicit classes, Problem 5.15 asks for infinitely many concrete linearly independent cycles, supplying constructive evidence rather than only a nonconstructive dimension conclusion.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=51",
+          "title": "Farb · Problems 5.14 and 5.15 · PDF p. 51"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0064",
+      "b": "AMR-109-0063",
+      "type": "Free-group analogue",
+      "detail": "Problem 5.19 asks for an elementary proof of Hain's finite presentation of the Torelli Malcev Lie algebra. The source says such a proof may suggest how to attack Problem 5.20, the corresponding finite-presentation problem for the IA_n Malcev Lie algebra where mixed Hodge theory is unavailable.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=53",
+          "title": "Farb · Problems 5.19 and 5.20 · PDF pp. 53–54"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0069",
+      "b": "AMR-109-0068",
+      "type": "Presentation-based route",
+      "detail": "Conjecture 5.24 asks to compute H_2 of the level-L mapping class group. Problem 5.25 is introduced as a possible approach: an explicit presentation would permit Hopf's formula to turn the H_2 calculation into relations and an integer-matrix rank computation.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=55",
+          "title": "Farb · Conjecture 5.24 and Problem 5.25 · PDF p. 55"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0072",
+      "b": "AMR-109-0071",
+      "type": "Existence versus rigidity",
+      "detail": "Question 6.2 asks whether every faithful circle action of Mod_{g,1}, including finite-index versions, is conjugate to the standard action. Question 6.3 asks the logically prior existence question for faithful circle or line actions of finite-index subgroups; the former concerns uniqueness when an action exists, the latter whether one exists.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=57",
+          "title": "Farb · Questions 6.2 and 6.3 · PDF pp. 57–58"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0075",
+      "b": "AMR-109-0074",
+      "type": "Finite-index special case",
+      "detail": "Problem 6.5 asks which subgroups H≤Mod_g admit a section of Homeo^+(Σ_g)→Mod_g. Question 6.6 selects the central unresolved case: whether any finite-index subgroup admits such a section.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=59",
+          "title": "Farb · Problem 6.5 and Question 6.6 · PDF p. 59"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0076",
+      "b": "AMR-109-0074",
+      "type": "Faithful-action relaxation",
+      "detail": "Problem 6.5 requires an action realizing each mapping class, so the action is a section of the natural projection. The source explicitly broadens this in Question 6.7 by asking only for any faithful action of Mod_g or a finite-index subgroup on Σ_g, without requiring it to realize the standard mapping classes.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=59",
+          "title": "Farb · Problem 6.5 and Question 6.7 · PDF p. 59"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0078",
+      "b": "AMR-109-0077",
+      "type": "Complementary sequence behavior",
+      "detail": "Question 7.1 asks whether the rescaled minimum-dilatation sequence gL(Mod_g) has a limit. Question 7.2 asks whether the underlying sequence L(Mod_g) is monotone; together they separate asymptotic scale from step-by-step behavior.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=60",
+          "title": "Farb · Questions 7.1 and 7.2 · PDF p. 60"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0079",
+      "b": "AMR-109-0078",
+      "type": "Small-genus test data",
+      "detail": "Question 7.2 asks whether L(Mod_g) decreases with genus. Problem 7.3 asks for exact small-genus values of that same sequence, providing the concrete data needed to test the proposed monotonicity.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=60",
+          "title": "Farb · Question 7.2 and Problem 7.3 · PDF p. 60"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0080",
+      "b": "AMR-109-0079",
+      "type": "Value and minimizer",
+      "detail": "Problem 7.3 asks to compute the minimum dilatation value L(Mod_g) for small genera. Question 7.4 asks whether the pseudo-Anosov conjugacy class attaining that minimum is unique, distinguishing the extremal value from the uniqueness of its minimizer.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=60",
+          "title": "Farb · Problem 7.3 and Question 7.4 · PDF p. 60"
+        }
+      ]
+    }
+  ]
+}

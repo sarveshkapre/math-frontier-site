@@ -1,0 +1,441 @@
+{
+  "date": "2026-11-26",
+  "source": "https://arxiv.org/abs/1809.07200",
+  "edition": "https://arxiv.org/pdf/1809.07200",
+  "reviews": [
+    {
+      "id": "AMR-022-2043",
+      "fingerprint": "0f60912343e3cd66450080370fa04663c0532a9d0fe06ce1707e88fb189bc573",
+      "status": "checked",
+      "locator": "Problem 2.43 and Update 2.43, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-2045",
+      "fingerprint": "0a2dc85fb05ee256f575b3ffde5fbce25c31c12ab3c54cb19c8af6e01e1a2b50",
+      "status": "checked",
+      "locator": "Problem 2.45 and Update 2.45, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-2046",
+      "fingerprint": "1f6b334a7e61d5815370122ad16bb9b4856d8d24c289c7c68d7415ea2db214b1",
+      "status": "checked",
+      "locator": "Problem 2.46 and Update 2.46, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-2047",
+      "fingerprint": "db28e06dac5db7649f76da72bb0cc7d8bd6a9de90cca56dc8d5d816a0ad4e91f",
+      "status": "checked",
+      "locator": "Problem 2.47 and Update 2.47, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-2048",
+      "fingerprint": "5807f2d4e3f9d9705a2131f74d85c6c3fe3cf03bf65f842dcdf3607d32f971bd",
+      "status": "checked",
+      "locator": "Problem 2.48 and Update 2.48, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-2049",
+      "fingerprint": "ac69c2f0b59709f8e7133600d352add9c01cc483ad1e0957e842cb1fa4caa5a5",
+      "status": "checked",
+      "locator": "Problem 2.49 and Update 2.49, arXiv edition",
+      "note": "Read the numbered entry and update. Verified its connection to the continuous maximum-modulus path question in Problem 2.50."
+    },
+    {
+      "id": "AMR-022-2050",
+      "fingerprint": "a73cc68c275dfd735c2a8b70cf809aa404d002068de327cb79421c010483e683",
+      "status": "checked",
+      "locator": "Problem 2.50 and Update 2.50, arXiv edition",
+      "note": "Read the numbered entry and update. Verified its connection to the topology of the maximum-modulus set in Problem 2.49 and the unique-path case in Problem 2.51."
+    },
+    {
+      "id": "AMR-022-2051",
+      "fingerprint": "f02385ce5228da3b9c70d9e1541bb921bb910aa03250f7054277d45e15f4f42e",
+      "status": "checked",
+      "locator": "Problem 2.51 and Update 2.51, arXiv edition",
+      "note": "Read the numbered entry and update. Verified that it assumes the unique maximum-modulus-curve case within Problem 2.50."
+    },
+    {
+      "id": "AMR-022-2053",
+      "fingerprint": "e8e553832d2e1291ec750d879bc6e44d3ce7a3022f61ef3cb86008a08d8a4842",
+      "status": "checked",
+      "locator": "Problem 2.53 and Update 2.53, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-2054",
+      "fingerprint": "5ec13667724154e898209e6e58f770363aa24a8a248e9e5ac070c1f0e2276692",
+      "status": "checked",
+      "locator": "Problem 2.54 and Update 2.54, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-2055",
+      "fingerprint": "0a937c4af5f9ba393bad8f9aad1bead2d3b240275a006d28be8a14578f4ea5d7",
+      "status": "checked",
+      "locator": "Problem 2.55 and Update 2.55, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-2056",
+      "fingerprint": "baced07435a706966673de1ea3bebe7056eb3b30817789638df321c6b7ff77eb",
+      "status": "checked",
+      "locator": "Problem 2.56 and Update 2.56, arXiv edition",
+      "note": "Read the numbered entry and update. Corroborated the published several-variable analogue of Problem 5.55."
+    },
+    {
+      "id": "AMR-022-2059",
+      "fingerprint": "394e41ccd438903f45955c078d4c5c1e8733f2450fd36bf32db9b0bc07c5afcb",
+      "status": "checked",
+      "locator": "Problem 2.59 and Update 2.59, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-2060",
+      "fingerprint": "ee785f44862b3a701083dc7cd3b8d79669c294f722ed258401271e08ce81c143",
+      "status": "checked",
+      "locator": "Problem 2.60 and Update 2.60, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-2061",
+      "fingerprint": "1a36db9810105bc4c8761f2acb7130ebe636991f228dd0130dd9d7b545ecc7e5",
+      "status": "checked",
+      "locator": "Problem 2.61 and Update 2.61, arXiv edition",
+      "note": "Read the numbered entry and update. The catalog-title lead to a separate Pompeiu problem was only a subject/name match; the source supports no precise endpoint relationship."
+    },
+    {
+      "id": "AMR-022-2062",
+      "fingerprint": "0d30fdde51ec2d78f5a78d68148d73508a491612dbaa107de629c36a4549a02d",
+      "status": "checked",
+      "locator": "Problem 2.62 and Update 2.62, arXiv edition",
+      "note": "Read the numbered entry and update. Corroborated the published shared-dynamical-domain link to Problem 2.63."
+    },
+    {
+      "id": "AMR-022-2063",
+      "fingerprint": "f745b56eb9c1da37ebb394cce67150744f0ebcf2400c3e41af83a4c44327065c",
+      "status": "checked",
+      "locator": "Problem 2.63 and Update 2.63, arXiv edition",
+      "note": "Read the numbered entry and update. Verified that its limit functions are defined on the normal-family components introduced in Problem 2.62."
+    },
+    {
+      "id": "AMR-022-2067",
+      "fingerprint": "9c69dfd199974883b59a694a19729d222368d9197fc5eae808c5cbe9c99846a1",
+      "status": "checked",
+      "locator": "Problem 2.67 and Update 2.67, arXiv edition",
+      "note": "Read the numbered entry and Update 2.87. Verified the weaker bounded-limit-function condition relative to Problems 2.77 and 2.87."
+    },
+    {
+      "id": "AMR-022-2068",
+      "fingerprint": "31018dd472918745dbbdfbcca65c7e2d2f87962e58c592a8ee891390d0684d28",
+      "status": "checked",
+      "locator": "Problem 2.68 and Update 2.68, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-2069",
+      "fingerprint": "00c5e903ca84ad3fa33b83557e68a7f98b4f5ed96f41cd08a1817eba4f086adb",
+      "status": "checked",
+      "locator": "Problem 2.69 and Update 2.69, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-2071",
+      "fingerprint": "d7dbccc7aa2604ebdb841705f151d63fea1b2f2f79583ccf7734866a37381b66",
+      "status": "checked",
+      "locator": "Problem 2.71 and Update 2.71, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-2073",
+      "fingerprint": "a56a14197bef4883535b1c21be23bd25769d414afded99e2293392355ae74db8",
+      "status": "checked",
+      "locator": "Problem 2.73 and Update 2.73, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-2074",
+      "fingerprint": "46ee13f6ed98962a5ca184e36e0be012fe8e4d3de747ad83616be42b6b3bd66f",
+      "status": "checked",
+      "locator": "Problem 2.74 and Update 2.74, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-2075",
+      "fingerprint": "cabe2fd437570908ac58c77320bbc647ca1b8323cf377a2171d20970a3272e63",
+      "status": "checked",
+      "locator": "Problem 2.75 and Update 2.75, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-2077",
+      "fingerprint": "ed17807d9a8c7c8cbbc88516d76d141bf6539c947bc60438667a95e44e1d36a1",
+      "status": "checked",
+      "locator": "Problem 2.77 and Update 2.77, arXiv edition",
+      "note": "Read the numbered entry and Update 2.87. Verified equivalence with Problem 2.87 and the weaker bounded-limit-function condition in Problem 2.67."
+    },
+    {
+      "id": "AMR-022-2078",
+      "fingerprint": "2794937f1a68c42c510697f8182fb87356d9f693f2a1013e9b291db72723d305",
+      "status": "checked",
+      "locator": "Problem 2.78 and Update 2.78, arXiv edition",
+      "note": "Read the numbered entry and surrounding introduction. Verified that Problems 2.79–2.81 were proposed as routes toward Fatou's conjecture."
+    },
+    {
+      "id": "AMR-022-2079",
+      "fingerprint": "a9dafec1ec344f474c5f1264b39321c9a0a1e633e3b1a6af3b6ba37f7047f0ab",
+      "status": "checked",
+      "locator": "Problem 2.79 and Update 2.79, arXiv edition",
+      "note": "Read the numbered entry, update, and surrounding introduction. Verified that it was proposed as a route toward Problem 2.78."
+    },
+    {
+      "id": "AMR-022-2080",
+      "fingerprint": "a0a0bbbefc89cbeb43dd98c9869894693b9693e19f05d65bffb5ba1635b3047c",
+      "status": "checked",
+      "locator": "Problem 2.80 and Update 2.80, arXiv edition",
+      "note": "Read the numbered entry, update, and surrounding introduction. Verified that it was proposed as a route toward Problem 2.78."
+    },
+    {
+      "id": "AMR-022-2081",
+      "fingerprint": "e32569abeff399aca4eec5eca6492636e14d0b2f26be915c975aebbe172dbeef",
+      "status": "checked",
+      "locator": "Problem 2.81 and Update 2.81, arXiv edition",
+      "note": "Read the numbered entry, update, and surrounding introduction. Verified that it was proposed as a route toward Problem 2.78."
+    },
+    {
+      "id": "AMR-022-2082",
+      "fingerprint": "5aeaab81f12278bd4157412870bf25cf77b73df12d005afdecbf0d8dc52a257a",
+      "status": "checked",
+      "locator": "Problem 2.82 and Update 2.82, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-2083",
+      "fingerprint": "66a573e10ec6b525526b6bb4d5ba1b27e62efa7db36e16085c6890ba8d794b87",
+      "status": "checked",
+      "locator": "Problem 2.83 and Update 2.83, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-2084",
+      "fingerprint": "a2113a75cd4698a26c6b18c86edde136c4c6389c0bc9083a24eb0354fd2180ae",
+      "status": "checked",
+      "locator": "Problem 2.84 and Update 2.84, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-2085",
+      "fingerprint": "980e20fc825bb86c3329726ef30c7ac96541aed04228befec0b65eb1256cbbb1",
+      "status": "checked",
+      "locator": "Problem 2.85 and Update 2.85, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-2087",
+      "fingerprint": "57c95cef97b961d52e0450b14b60b9a54a71976c2f4d910e595d72e040533770",
+      "status": "checked",
+      "locator": "Problem 2.87 and Update 2.87, arXiv edition",
+      "note": "Read the numbered entry and update. Verified equivalence with Problem 2.77 and the weaker condition in Problem 2.67."
+    },
+    {
+      "id": "AMR-022-2088",
+      "fingerprint": "661bf997ada6b4c9779efaf0084562076eac3e59cdd8be43930b445583f759a2",
+      "status": "checked",
+      "locator": "Problem 2.88 and Update 2.88, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-2089",
+      "fingerprint": "5f9887078caa93a5ee34b5a66b7b29f86f3414b3b2513a00d44b3bafd438a588",
+      "status": "checked",
+      "locator": "Problem 2.89 and Update 2.89, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-2090",
+      "fingerprint": "205b35a1822d43111db7fbb4f73ead72e6cd555a468bf5b71377fe505ac9e6f5",
+      "status": "checked",
+      "locator": "Problem 2.90 and Update 2.90, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-2512",
+      "fingerprint": "acfa73b86b4918060668d3a74fe60a51acb502a28932fdac4d34ea1e831ccf3d",
+      "status": "checked",
+      "locator": "Problem 2.12a and Update 2.12a, arXiv edition",
+      "note": "Read the numbered entry and update. Corroborated the published asymptotic-value variant of Problem 2.12."
+    },
+    {
+      "id": "AMR-022-3004",
+      "fingerprint": "4b7c185c78eafec37246a1dba375841d880167e37f358c77392ecb325adfa363",
+      "status": "checked",
+      "locator": "Problem 3.4 and Update 3.4, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    },
+    {
+      "id": "AMR-022-3005",
+      "fingerprint": "876ccba0752048c2659f5478f2a0632906435c1a2e656efa6dda93174e18e757",
+      "status": "checked",
+      "locator": "Problem 3.5 and Update 3.5, arXiv edition",
+      "note": "Read the numbered entry and its update or surrounding remarks. No distinct live catalog endpoint was supported beyond shared subject matter."
+    }
+  ],
+  "connections": [
+    {
+      "a": "AMR-022-2512",
+      "b": "AMR-022-2012",
+      "type": "Variant for asymptotic values",
+      "detail": "Both start from an entire function with sparse nonzero Taylor coefficients. Problem 2.12 concerns a value of deficiency one. Problem 2.12a changes the threshold on sparsity and asks about finite asymptotic values.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=28",
+          "title": "Hayman & Lingham · Problems 2.12a and 2.12 (PDF p. 28)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-2056",
+      "b": "AMR-022-5055",
+      "type": "Several-variable analogue",
+      "detail": "Problem 5.55 defines an L-atom for analytic functions on the disc. Problem 2.56 transfers the definition to entire functions of several variables and asks whether the atoms are exactly the possible first coordinates of automorphisms.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=44",
+          "title": "Hayman & Lingham · Problems 2.56 and 5.55 (PDF p. 44)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-2063",
+      "b": "AMR-022-2062",
+      "type": "Shared dynamical domain",
+      "detail": "Problem 2.62 considers the components on which the iterates of a function form a normal family. Problem 2.63 specializes to rational maps and studies the limits of subsequences of iterates on those components.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=47",
+          "title": "Hayman & Lingham · Problems 2.63 and 2.62 (PDF p. 47)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-2050",
+      "b": "AMR-022-2049",
+      "type": "Maximum-modulus path question",
+      "detail": "Problem 2.49 studies the structure of the set on which an entire function reaches its maximum modulus, including its intersections with circles. Problem 2.50 asks when that same set contains a continuous path from the origin to infinity.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=42",
+          "title": "Hayman & Lingham · Problems 2.49 and 2.50 · PDF p. 42"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-2051",
+      "b": "AMR-022-2050",
+      "type": "Unique-path special case",
+      "detail": "Problem 2.50 asks which entire functions have at least one continuous maximum-modulus path from zero to infinity. Problem 2.51 imposes the stronger hypothesis that the maximum-modulus set is exactly one such curve and asks how its geometry constrains growth.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=42",
+          "title": "Hayman & Lingham · Problems 2.50 and 2.51 · PDF p. 42"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-2087",
+      "b": "AMR-022-2077",
+      "type": "Equivalent formulations",
+      "detail": "Problem 2.77 asks for a normal-family component whose distinct iterated images are uniformly bounded; Problem 2.87 asks for an entire function with a wandering domain whose full forward orbit is bounded. The source explicitly identifies these as the same question.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=53",
+          "title": "Hayman & Lingham · Problem 2.77 · PDF p. 53"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=58",
+          "title": "Hayman & Lingham · Problem 2.87 and Update 2.87 · PDF p. 58"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-2067",
+      "b": "AMR-022-2077",
+      "type": "Weaker boundedness condition",
+      "detail": "Problem 2.77 requires the wandering domains themselves to remain uniformly bounded. Problem 2.67 asks only for an infinite bounded set of constant limit functions; the update notes that this may hold even when the domains are not bounded.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=49",
+          "title": "Hayman & Lingham · Problem 2.67 · PDF p. 49"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=58",
+          "title": "Hayman & Lingham · Update 2.87 · PDF p. 58"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-2067",
+      "b": "AMR-022-2087",
+      "type": "Weaker boundedness condition",
+      "detail": "Problem 2.87 asks for a wandering domain with bounded forward orbit. Problem 2.67 requires only that its constant limit functions form an infinite bounded set, and the source cautions that bounded limit functions need not make the domains bounded.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=49",
+          "title": "Hayman & Lingham · Problem 2.67 · PDF p. 49"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=58",
+          "title": "Hayman & Lingham · Problem 2.87 and Update 2.87 · PDF p. 58"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-2079",
+      "b": "AMR-022-2078",
+      "type": "Proposed route",
+      "detail": "Problem 2.78 is Fatou's density conjecture for Axiom A rational maps. The source introduces Problem 2.79 as one of three questions proposed to obtain a positive answer, via invariant Beltrami forms and the measure of Julia sets.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=54",
+          "title": "Hayman & Lingham · Problems 2.78 and 2.79 · PDF p. 54"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-2080",
+      "b": "AMR-022-2078",
+      "type": "Proposed route",
+      "detail": "Problem 2.78 asks for density of rational maps whose critical points lie in attracting basins. The source presents Problem 2.80, concerning invariant Beltrami forms when the Julia set is the whole sphere, as one of three routes proposed toward that conjecture.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=54",
+          "title": "Hayman & Lingham · Problem 2.78 · PDF p. 54"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=55",
+          "title": "Hayman & Lingham · Problem 2.80 · PDF p. 55"
+        }
+      ]
+    },
+    {
+      "a": "AMR-022-2081",
+      "b": "AMR-022-2078",
+      "type": "Proposed route",
+      "detail": "The source presents the ergodicity question in Problem 2.81 as one of three problems intended to yield Fatou's Axiom A density conjecture in Problem 2.78.",
+      "sources": [
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=54",
+          "title": "Hayman & Lingham · Problem 2.78 · PDF p. 54"
+        },
+        {
+          "url": "https://arxiv.org/pdf/1809.07200#page=55",
+          "title": "Hayman & Lingham · Problem 2.81 · PDF p. 55"
+        }
+      ]
+    }
+  ]
+}

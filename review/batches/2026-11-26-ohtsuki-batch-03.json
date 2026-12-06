@@ -1,0 +1,605 @@
+{
+  "date": "2026-11-26",
+  "source": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf",
+  "edition": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf",
+  "reviews": [
+    {
+      "id": "AMR-103-0062",
+      "fingerprint": "6bd7ef8a289b9c4e668b09295dadf12ae21531fc7ef3218f7ee638711b6136c1",
+      "status": "checked",
+      "locator": "Question 3.12, PDF p. 57",
+      "note": "Read the equality question and its discussion of the normalized configuration-space series. No distinct live endpoint in this group was supported beyond the shared Kontsevich-invariant theme."
+    },
+    {
+      "id": "AMR-103-0065",
+      "fingerprint": "59ae391a6b70219e9d38e790012e66e29d412d02cce4e88c676fee77386daa34",
+      "status": "checked",
+      "locator": "Problem 3.15, PDF pp. 63–65",
+      "note": "Read the request for a geometric interpretation of graph cohomology and its three proposed models. The Lie-algebra homology-class subproblem is recorded below."
+    },
+    {
+      "id": "AMR-103-0066",
+      "fingerprint": "525999d9c5bce25b8a2d48ad3a826edae25743fb755fc5d1a51efd304a09f673",
+      "status": "checked",
+      "locator": "Problem 3.16, PDF p. 65",
+      "note": "Read Bott's request to construct geometrically the configuration-space homology classes supplied by Lie algebras. Its role inside Problem 3.15 is recorded below."
+    },
+    {
+      "id": "AMR-103-0067",
+      "fingerprint": "c80002c1f8f00fce4e41db9a7ec01756ee69b7a51d4c02040b3532a452578550",
+      "status": "checked",
+      "locator": "Problem 3.17, PDF p. 67",
+      "note": "Read the topological-construction problem for the 2-loop polynomial and its infinite-cyclic-cover motivation. The source's stated tangle subproblem is recorded below."
+    },
+    {
+      "id": "AMR-103-0068",
+      "fingerprint": "0b62295634b3c3afbffadc9d18f30543c3c1e8a83df1d994014b93a9eb13491a",
+      "status": "checked",
+      "locator": "Problem 3.18, PDF pp. 67–68",
+      "note": "Read the proposed presentation of the 2-loop polynomial from the Kontsevich invariant of a tangle. The source explicitly calls it a step toward Problem 3.17."
+    },
+    {
+      "id": "AMR-103-0069",
+      "fingerprint": "18825b03400f5be0911b67f3e4ceef60edec173e5cf686daa7f42d8d6035d993",
+      "status": "checked",
+      "locator": "Problem 3.19, PDF p. 69",
+      "note": "Read the topological-construction problem for the loop-degree-two numerator P′_K. Its specialization of the all-loop rational-Z problem is recorded below."
+    },
+    {
+      "id": "AMR-103-0070",
+      "fingerprint": "9c7c26f26184ea5d3a5760d92b3f62d91b97ca83af7dc5686af55cc12cb9eb35",
+      "status": "checked",
+      "locator": "Problem 3.20, PDF p. 70",
+      "note": "Read the topological-construction problem for every loop-degree of Z^rat(K). Its loop-two specialization and the injectivity issue governing recovery from Z(K) are recorded below."
+    },
+    {
+      "id": "AMR-103-0071",
+      "fingerprint": "4179615e3ebde34177249e00d76ca9eb42fb2b5a18c0d30ee73cb1a6814e7e57",
+      "status": "checked",
+      "locator": "Problem 3.21, PDF p. 70",
+      "note": "Read the basis problem for the labeled-diagram space in each loop degree. It supports computation in the same target as Problem 3.20, but the source states no implication precise enough for an additional edge."
+    },
+    {
+      "id": "AMR-103-0072",
+      "fingerprint": "e67b8db9662d828fdd05dc0d4d3d0d92007e15e3af8ab18653fc4219ff4405d9",
+      "status": "checked",
+      "locator": "Conjecture 3.22, PDF pp. 70–71",
+      "note": "Read the injectivity conjecture for the map from labeled diagrams to B and the stated consequence that Z^rat(K) is determined by the Kontsevich invariant. The supported relationship is recorded below."
+    },
+    {
+      "id": "AMR-103-0073",
+      "fingerprint": "9154d911e3c1e6f64f3495cec6680949b62d70b9aa370ad55b85518afb5f8b1f",
+      "status": "checked",
+      "locator": "Problem 3.23, PDF p. 71",
+      "note": "Read the universal finite-type invariant problem for links in a thickened surface. Its explicitly related deformation-quantization problem is recorded below."
+    },
+    {
+      "id": "AMR-103-0074",
+      "fingerprint": "7ae2abd0584fc1f85b3ceea5477fad3d6b0000d9d40133ec82a6839590264293",
+      "status": "checked",
+      "locator": "Problem 3.24, PDF p. 71",
+      "note": "Read the deformation quantization problem for A_Σ descending along τ to the flat-connection moduli space. Its links to Problems 3.23 and 3.25 are recorded below."
+    },
+    {
+      "id": "AMR-103-0075",
+      "fingerprint": "fde989aa108488b0477bb9bdb66c060e6746d4edca3cf2f0ce7b81ce6485b142",
+      "status": "checked",
+      "locator": "Problem 3.25, PDF p. 71",
+      "note": "Read the proposed identification between special-parameter deformation quantization and WZW conformal blocks. The twisted-block holonomy specialization is recorded below."
+    },
+    {
+      "id": "AMR-103-0076",
+      "fingerprint": "0544a4670040861e10ca90614b548ae5d0c266a46fb01139e83589c13e67fdda",
+      "status": "checked",
+      "locator": "Problem 3.26, PDF p. 72",
+      "note": "Read the image-and-kernel problem for τ:A_Σ→C(M_G(Σ)). Although relevant to descent, the source gives no precise implication to a second statement sufficient for another edge."
+    },
+    {
+      "id": "AMR-103-0077",
+      "fingerprint": "f54deb4bb3caa596c6b6362b002b2f5fb75c47eddfbc6411c28e6353b84893c0",
+      "status": "checked",
+      "locator": "Problem 3.27, PDF p. 72",
+      "note": "Read the holonomy and surface-braid action problem for twisted WZW conformal blocks. Its refinement of the conformal-block side of Problem 3.25 is recorded below."
+    },
+    {
+      "id": "AMR-103-0078",
+      "fingerprint": "1f4c698eddbb7fe76b40daffbcb5e25df6d0977f886f998d6f55e466bdd8156d",
+      "status": "checked",
+      "locator": "Problem 3.28, PDF p. 72",
+      "note": "Read the injective multiplicative homomorphism problem from the pure surface braid group to horizontal chord diagrams. No precise implication to another live statement was established."
+    },
+    {
+      "id": "AMR-103-0079",
+      "fingerprint": "6c6c14ab38516112ebb368011fa58dba820d8e08561f1861bc838892ffd2eb10",
+      "status": "checked",
+      "locator": "Problem 4.1, PDF p. 74",
+      "note": "Read the general Kauffman-bracket skein-module calculation problem and known families. Its product-manifold specialization and explicit test case are recorded below."
+    },
+    {
+      "id": "AMR-103-0080",
+      "fingerprint": "c0942ab5f6d407647817a4914752c96cd3bb0b0243e94c234186594886a34b0e",
+      "status": "checked",
+      "locator": "Problem 4.2, PDF p. 74",
+      "note": "Read the question whether surfaces other than incompressible tori and 2-spheres yield torsion. The source's torsion-freeness conjecture is recorded below."
+    },
+    {
+      "id": "AMR-103-0081",
+      "fingerprint": "d18b619b7ffb44b0fbd6a18bf42eb0400fbf135c205a3407578297fd24810e5b",
+      "status": "checked",
+      "locator": "Conjecture 4.3, PDF pp. 74–75",
+      "note": "Read the conjecture that absence of non-boundary-parallel closed incompressible surfaces forces torsion-freeness. Its motivation and named test case are recorded below."
+    },
+    {
+      "id": "AMR-103-0082",
+      "fingerprint": "4450378ab9b309febcc6e171d6cc3f6644f95c4de4979e4ccfff0c9b913713bf",
+      "status": "checked",
+      "locator": "Problem 4.4, PDF p. 75",
+      "note": "Read the calculation problem for S_{2,∞}(F_{0,3}×S¹). The source explicitly identifies it as a test case for Conjecture 4.3 and it is also a case of Problem 4.1."
+    },
+    {
+      "id": "AMR-103-0083",
+      "fingerprint": "abd87d902509360f7be7c57c2a85081d691dcd005cbc17a135f8d79527fd4f5e",
+      "status": "checked",
+      "locator": "Problem 4.5, PDF p. 75",
+      "note": "Read the algebra problem for S_{2,∞}(F×I), including finite generation, lack of zero divisors, and its center. Its specialization of Problem 4.1 is recorded below."
+    },
+    {
+      "id": "AMR-103-0084",
+      "fingerprint": "3ec5cb00541f5b19527ef88578d17702b7da3161abb5b6c36cd63c77a1699d08",
+      "status": "checked",
+      "locator": "Problem 4.6, PDF p. 75",
+      "note": "Read the Kauffman-bracket skein-homology calculation problem. No distinct live endpoint was supported beyond use of the same skein relation."
+    },
+    {
+      "id": "AMR-103-0085",
+      "fingerprint": "e9d512fcc3d1fa37c946be25231df029cbda15102dec08e2fdc9dbd091a64985",
+      "status": "checked",
+      "locator": "Problem 4.7, PDF p. 75",
+      "note": "Read the sl₃ skein-module calculation problem and its relation to the quantum sl₃ link invariant. No precise relationship to another numbered statement in this group was established."
+    },
+    {
+      "id": "AMR-103-0086",
+      "fingerprint": "b3f18efa3a304c1c4029ae1464efdfe7a58f4f1d431ad05999704361f7171dd6",
+      "status": "checked",
+      "locator": "Problem 4.8, PDF p. 76",
+      "note": "Read the general Homflypt skein-module calculation problem and known examples. Its surface-product algebra specialization is recorded below."
+    },
+    {
+      "id": "AMR-103-0087",
+      "fingerprint": "b100d9e983f546d8ef8e897bb0a05cd88f1f52030e8bddb457373a749346ba27",
+      "status": "checked",
+      "locator": "Problem 4.9, PDF p. 76",
+      "note": "Read the algebra problem for S₃(F×I), including its Hopf-algebra and quantization interpretations. Its specialization of Problem 4.8 is recorded below."
+    },
+    {
+      "id": "AMR-103-0088",
+      "fingerprint": "c748f4a1c1fdb20fb07077e6943ffb4bfe02993f8f1b9053db6ed3a11c2b6640",
+      "status": "checked",
+      "locator": "Problem 4.10, PDF p. 76",
+      "note": "Read the general Kauffman skein-module calculation problem. The filtration-based higher-module refinement is recorded below."
+    },
+    {
+      "id": "AMR-103-0089",
+      "fingerprint": "da285820724e21851bf13d820bc2551ba44c545f37fad0e65c666068746081ac",
+      "status": "checked",
+      "locator": "Problem 4.11, PDF p. 77",
+      "note": "Read the higher and completed Kauffman skein-module calculation problem and its singular-link filtration. Its refinement of Problem 4.10 is recorded below."
+    },
+    {
+      "id": "AMR-103-0091",
+      "fingerprint": "88b90a1bd492144e72f5f8b8448cb54fe68cb1bb2a16191d29b15f8e494243f0",
+      "status": "checked",
+      "locator": "Problem 4.13, PDF p. 78",
+      "note": "Read the q-homotopy skein-module calculation problem and its known freeness criterion. No distinct live endpoint in this group was supported."
+    },
+    {
+      "id": "AMR-103-0092",
+      "fingerprint": "b3ed300e9ddce9d35805b2447452b99b3e12ebef9fa575de14f522269fdcfc91",
+      "status": "checked",
+      "locator": "Problem 4.14, PDF pp. 78–79",
+      "note": "Read the generator, linear-independence, and torsion questions for the (4,∞) skein module of S³. The invariant-existence conjecture that the source says these questions lead to is recorded below."
+    },
+    {
+      "id": "AMR-103-0093",
+      "fingerprint": "6dd32833772ab5563a55a811b6bd66b5fa338af4e29bc25a8cb39b465c24cbe4",
+      "status": "checked",
+      "locator": "Conjecture 4.15, PDF pp. 79–80",
+      "note": "Read the three proposed link invariants, their initial values on trivial links, skein relations, specializations, and nonuniqueness claim. The motivating Problem 4.14 is recorded below."
+    },
+    {
+      "id": "AMR-103-0094",
+      "fingerprint": "40e8aac68587ff5834e88213d45e1927abc3af885f1e2c62bf075a37e10c13e8",
+      "status": "checked",
+      "locator": "Problem 4.16, PDF pp. 80–81",
+      "note": "Read the parameter problem for measuring Fox 7-colorings by a (4,∞) skein module and the p-coloring motivation. No second numbered statement gives a precise enough implication for an edge."
+    },
+    {
+      "id": "AMR-103-0095",
+      "fingerprint": "d0dfe429fa7fd0dfb447aa81a34a21b036ff6d7d0caaeb98c6b6b9c4d10f73a0",
+      "status": "checked",
+      "locator": "Problem 4.17, PDF p. 82",
+      "note": "Read the Vassiliev–Goussarov skein-module calculation problem and its chord-diagram graded model for S³. No distinct live endpoint was supported."
+    },
+    {
+      "id": "AMR-103-0096",
+      "fingerprint": "3b25fd8da22cfdcfedf4e21e113578baab589a4ec440e9a750a26c3bafffdbbf",
+      "status": "checked",
+      "locator": "Problem 4.18, PDF p. 82",
+      "note": "Read the proposal to define and calculate a skein module of 3-manifolds using linear relations along boundary surfaces. No distinct live endpoint was supported."
+    },
+    {
+      "id": "AMR-103-0097",
+      "fingerprint": "88e5ec87ac59563d18977dd865f3bdf2efcbae8c4bfe5c321e39d9fdbad9f090",
+      "status": "checked",
+      "locator": "Problem 5.1, PDF pp. 84–85",
+      "note": "Read the classification problem for finite connected quandles, the table of known cases, and the proposed permutation-based enumeration algorithm. Its role in enumerating the targets of Problem 5.2 is recorded below."
+    },
+    {
+      "id": "AMR-103-0098",
+      "fingerprint": "ea5d6aa8ba7e05ad859ba06c75e8479ba14e166524878acd00e382f29293b680",
+      "status": "checked",
+      "locator": "Problem 5.2, PDF pp. 86–87",
+      "note": "Read the representation-count problem for knot quandles into fixed finite connected quandles and the reductions from arbitrary targets and finite groups. Its log-count conjecture and cocycle-invariant specialization are recorded below."
+    },
+    {
+      "id": "AMR-103-0099",
+      "fingerprint": "e9c0be35cd4c708be70a791f70d7d648fbd1ed342651518a3e027746734853b6",
+      "status": "checked",
+      "locator": "Conjecture 5.3, PDF p. 87",
+      "note": "Read the conjecture that log h_X is not a nonconstant Vassiliev invariant, following the multiplicativity of the representation count h_X. The direct dependency on Problem 5.2 is recorded below."
+    },
+    {
+      "id": "AMR-103-0100",
+      "fingerprint": "1cf7a0ed0b6938dca66fd96269b90ee0fd3e5b1bcea977b6cff51dbf3f30e648",
+      "status": "checked",
+      "locator": "Problem 5.4, PDF pp. 87–88",
+      "note": "Read the computation problem for quandle (co)homology, the universal-coefficient reduction, known table, and connected-target restriction. Its special family, invariant input, and module-coefficient generalization are recorded below."
+    },
+    {
+      "id": "AMR-103-0101",
+      "fingerprint": "f7dfee694248523eb26332602e97d3894e831e461c44369ed304b28cf3ced76e",
+      "status": "checked",
+      "locator": "Problem 5.5, PDF p. 88",
+      "note": "Read the homology problem for the symmetric-group quandles S_n^m. Its status as a named family inside the general quandle-homology program is recorded below."
+    },
+    {
+      "id": "AMR-103-0102",
+      "fingerprint": "fee3bb3bd430fa585cfd315e381c7daf4046ca0aba30eb56885115776485c1a5",
+      "status": "checked",
+      "locator": "Problem 5.6, PDF pp. 89–91",
+      "note": "Read the quandle cocycle invariant definition, orbit and dual reductions, computed examples, α=0 specialization, and extension interpretation. Its precise links to representation counts, cohomology, and known knot invariants are recorded below."
+    },
+    {
+      "id": "AMR-103-0103",
+      "fingerprint": "4ffd0a61723193faeb8b06cd7bc2548deb9a0c7c082ba3eaaf4d747d0942bece",
+      "status": "checked",
+      "locator": "Problem 5.7, PDF p. 91",
+      "note": "Read the request to relate quandle cocycle invariants to known knot invariants, including the Alexander-polynomial and ribbon-category remarks. Its follow-up role to Problem 5.6 is recorded below."
+    },
+    {
+      "id": "AMR-103-0104",
+      "fingerprint": "821ebeffa5744c199ce2a031622839353844fcdcdc443ec4ded6c573c473df42",
+      "status": "checked",
+      "locator": "Problem 5.8, PDF p. 92",
+      "note": "Read the computation problem for second quandle cohomology with coefficients in an X-module, its local-system interpretation, and extension construction. Its generalization of Problem 5.4 is recorded below."
+    }
+  ],
+  "connections": [
+    {
+      "a": "AMR-103-0065",
+      "b": "AMR-103-0066",
+      "type": "Geometric subproblem for graph cohomology",
+      "detail": "Problem 3.15 asks what graph cohomology is geometrically. In its configuration-space model, Lie-algebra weight systems act as functionals on cohomology and hence as candidate homology classes; Problem 3.16 isolates the concrete task of constructing those classes geometrically.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=64",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · graph-cohomology discussion (PDF p. 64)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=65",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Problem 3.16 (PDF p. 65)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0067",
+      "b": "AMR-103-0068",
+      "type": "Tangle step toward a topological 2-loop construction",
+      "detail": "Problem 3.17 seeks a topological construction of the 2-loop polynomial P^θ_K for arbitrary knots. The source explicitly calls Problem 3.18 a step toward it: for knots K_T built from a two-strand tangle T, express P^θ_{K_T} using the Kontsevich invariant Z(T).",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=67",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Problems 3.17–3.18 (PDF p. 67)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0069",
+      "b": "AMR-103-0070",
+      "type": "Loop-two specialization of the rational-Z program",
+      "detail": "Problem 3.20 asks for a topological construction of every loop-degree part of Z^rat(K), whose image is log⊔Z(K). At loop degree two, formula (28) writes that component with numerator P′_K, so Problem 3.19 is the corresponding loop-two topological-construction case.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=69",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · formula (28) and Problem 3.19 (PDF p. 69)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=70",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · rational Z and Problem 3.20 (PDF p. 70)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0070",
+      "b": "AMR-103-0072",
+      "type": "Injectivity needed to recover rational Z",
+      "detail": "Problem 3.20 studies the loop pieces of the rational invariant Z^rat(K). Conjecture 3.22 says the comparison map (29) is injective; the following remark states the exact payoff: then the ordinary Kontsevich invariant determines Z^rat(K), so no rational-loop information is lost under comparison.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=70",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Problem 3.20 and Conjecture 3.22 (PDF p. 70)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=71",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · injectivity consequence (PDF p. 71)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0073",
+      "b": "AMR-103-0074",
+      "type": "Quantization route to the surface-link invariant",
+      "detail": "Problem 3.23 asks for a universal finite-type invariant of links in Σ×[0,1] valued in the surface chord-diagram algebra A_Σ. The source immediately says it is related to Problem 3.24, which asks to deform-quantize that same Poisson algebra compatibly with its map to functions on the flat-connection moduli space.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=71",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Problems 3.23–3.24 (PDF p. 71)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0074",
+      "b": "AMR-103-0075",
+      "type": "Conformal-block interpretation of quantization",
+      "detail": "Problem 3.24 seeks a deformation quantization of C(M_G(Σ)) descending from A_Σ. Problem 3.25 asks how that quantization at a special parameter relates to WZW conformal blocks, supplying the representation-theoretic interpretation of the quantized moduli space.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=71",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Problems 3.24–3.25 (PDF p. 71)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0075",
+      "b": "AMR-103-0077",
+      "type": "Twisted holonomy refinement of the conformal-block problem",
+      "detail": "Problem 3.25 asks for the relation between quantization and WZW conformal blocks. After defining ordinary and twisted conformal blocks, Problem 3.27 narrows to a concrete structure on the twisted theory: compute its holonomy and the induced surface-braid-group action for each flat G-connection.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=71",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Problem 3.25 (PDF p. 71)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=72",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · twisted conformal blocks and Problem 3.27 (PDF p. 72)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0079",
+      "b": "AMR-103-0082",
+      "type": "Named test case for the general skein calculation",
+      "detail": "Problem 4.1 asks to calculate the Kauffman bracket skein module for every oriented 3-manifold. Problem 4.4 selects M=F_{0,3}×S¹; the source calls this manifold the test case for the intervening torsion conjecture, making it a focused instance of the general calculation program.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=74",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Problem 4.1 (PDF p. 74)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=75",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · test case and Problem 4.4 (PDF p. 75)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0079",
+      "b": "AMR-103-0083",
+      "type": "Surface-product specialization",
+      "detail": "Problem 4.1 asks for S_{2,∞}(M) for arbitrary oriented 3-manifolds. Problem 4.5 restricts to the product M=F×I and asks for the additional algebra structure, with known finite generation, domain, and center results providing extra leverage.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=74",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Problem 4.1 (PDF p. 74)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=75",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Problem 4.5 (PDF p. 75)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0080",
+      "b": "AMR-103-0081",
+      "type": "Torsion question sharpened to a torsion-free conjecture",
+      "detail": "Problem 4.2 asks whether surfaces other than incompressible tori and 2-spheres can create torsion in the Kauffman bracket skein module. Conjecture 4.3 gives a sharp proposed boundary: if every closed incompressible surface is boundary-parallel, then the module should be torsion-free.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=74",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Problem 4.2 and Conjecture 4.3 (PDF p. 74)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0081",
+      "b": "AMR-103-0082",
+      "type": "Explicit test case for torsion-freeness",
+      "detail": "Conjecture 4.3 predicts torsion-freeness when closed incompressible surfaces are boundary-parallel. The source explicitly identifies F_{0,3}×S¹ as the test case and Problem 4.4 asks to compute its skein module, so that calculation directly tests the conjectural boundary.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=74",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Conjecture 4.3 (PDF p. 74)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=75",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · stated test case and Problem 4.4 (PDF p. 75)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0086",
+      "b": "AMR-103-0087",
+      "type": "Surface-product Homflypt specialization",
+      "detail": "Problem 4.8 asks to calculate the Homflypt skein module S₃(M) for every oriented 3-manifold. Problem 4.9 specializes to M=F×I and asks for its algebra structure; the source notes this case is a free Hopf algebra with a quantization interpretation.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=76",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Problems 4.8–4.9 (PDF p. 76)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0088",
+      "b": "AMR-103-0089",
+      "type": "Filtration refinement of the Kauffman skein module",
+      "detail": "Problem 4.10 asks to calculate the ordinary Kauffman skein module S_{3,∞}(M). Problem 4.11 replaces its skein relation by the singular-link filtration quotients W_i^{3,∞}(M) and the completion Ŵ^{3,∞}(M), retaining more finite-order information and asking for the resulting higher modules.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=76",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Problem 4.10 (PDF p. 76)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=77",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Problem 4.11 and filtration definition (PDF p. 77)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0092",
+      "b": "AMR-103-0093",
+      "type": "Invariant conjecture from trivial-link independence",
+      "detail": "Problem 4.14 asks when trivial links are independent and nontorsion in the (4,∞) skein module of S³. The source says this analysis leads to Conjecture 4.15, whose proposed invariants prescribe independent-looking values t^n on trivial n-component links and compatible four-term skein relations.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=79",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Problem 4.14 and transition to Conjecture 4.15 (PDF p. 79)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=80",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · specializations in Conjecture 4.15 (PDF p. 80)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0097",
+      "b": "AMR-103-0098",
+      "type": "Finite-target catalog for the representation problem",
+      "detail": "Problem 5.1 asks to classify every finite connected quandle up to isomorphism. Problem 5.2 then asks for representation counts into a fixed finite connected quandle; a classification from 5.1 supplies the nonredundant target list over which that representation problem must be solved.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=84",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Problem 5.1 and finite-quandle table (PDF p. 84)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=86",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Problem 5.2 (PDF p. 86)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0098",
+      "b": "AMR-103-0099",
+      "type": "Vassiliev test for the representation count",
+      "detail": "Problem 5.2 asks to describe the count h_X(K) of knot-quandle representations into a fixed finite connected quandle X. After noting that h_X is multiplicative under connected sum, Conjecture 5.3 asks whether log h_X can ever be a nonconstant Vassiliev invariant.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=86",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Problem 5.2 (PDF p. 86)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=87",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · h_X and Conjecture 5.3 (PDF p. 87)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0098",
+      "b": "AMR-103-0102",
+      "type": "Zero-class specialization of the cocycle invariant",
+      "detail": "Problem 5.2 studies the number of representations Q(K)→X. In the discussion of Problem 5.6 the source states that, for the zero cohomology class α=0, the cocycle invariant Φ_α(K) is exactly that representation count; thus the representation problem is the zero-class case of the cocycle-invariant computation.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=86",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Problem 5.2 (PDF p. 86)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=90",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · α=0 specialization of Φ_α (PDF p. 90)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0100",
+      "b": "AMR-103-0101",
+      "type": "Symmetric-group-quandle specialization",
+      "detail": "Problem 5.4 asks for a method to compute quandle homology for every connected quandle. Problem 5.5 selects the structured family S_n^m, built from the symmetric group with x∗y=y^{-m}xy^m, and asks for all of its homology groups.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=88",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Problems 5.4–5.5 (PDF p. 88)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0100",
+      "b": "AMR-103-0102",
+      "type": "Cohomology input to the cocycle invariant",
+      "detail": "Problem 5.4 asks to compute quandle (co)homology, including the second group that supplies cocycle classes. Problem 5.6 takes exactly a class α∈H²_Q(X;A) as input and asks to compute the knot invariant Φ_α(K), so solving the cohomology problem determines the available invariants.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=87",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · second quandle cohomology definition (PDF p. 87)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=88",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Problem 5.4 (PDF p. 88)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=89",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Φ_α definition and Problem 5.6 (PDF p. 89)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0100",
+      "b": "AMR-103-0104",
+      "type": "Local-coefficient generalization of quandle cohomology",
+      "detail": "Problem 5.4 asks to compute ordinary quandle (co)homology, where the coefficient group is constant. Problem 5.8 generalizes the second-cohomology calculation to every X-module A, with the quandle action entering the coboundary and a possible interpretation as cohomology with a local system.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=88",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Problem 5.4 (PDF p. 88)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=92",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · X-module coboundary and Problem 5.8 (PDF p. 92)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0102",
+      "b": "AMR-103-0103",
+      "type": "Interpretation step after computing cocycle invariants",
+      "detail": "Problem 5.6 asks to compute Φ_α(K). Problem 5.7 asks the next structural question—how those computed invariants relate to established knot invariants—and the source records two concrete bridges: the α=0 Alexander-polynomial case and a ribbon-category presentation.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=89",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Problem 5.6 (PDF p. 89)"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=91",
+          "title": "Problems on Invariants of Knots and 3-Manifolds · Problem 5.7 and known bridges (PDF p. 91)"
+        }
+      ]
+    }
+  ]
+}

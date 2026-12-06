@@ -1,0 +1,805 @@
+[
+  {
+    "key": "p-vs-np",
+    "title": "P versus NP",
+    "aliases": [
+      "P vs NP",
+      "P versus NP problem",
+      "P = NP",
+      "P=NP problem"
+    ],
+    "field": "Computer Science",
+    "status": "Open",
+    "summary": "A proposed solution can be quick to check even when it took ages to find. Must there always be a fast way to answer the original yes-or-no question?",
+    "statement": "Does P equal NP? P contains decision problems solvable in polynomial time. NP contains those whose yes-instances have polynomial-size certificates verifiable in polynomial time.",
+    "year": 1971,
+    "source": "https://www.claymath.org/millennium/p-vs-np/",
+    "topics": [
+      "Computational complexity",
+      "Algorithms",
+      "SAT",
+      "Millennium Prize"
+    ],
+    "events": [
+      {
+        "year": 1971,
+        "date": "1971-05-03",
+        "title": "Cook connects efficient verification to Boolean logic",
+        "detail": "Stephen Cook’s theorem identifies Boolean satisfiability as a universal problem for NP. A polynomial-time SAT algorithm would settle P = NP.",
+        "url": "https://doi.org/10.1145/800157.805047"
+      },
+      {
+        "year": 2000,
+        "date": "2000",
+        "title": "Named a Millennium Prize Problem",
+        "detail": "The Clay Mathematics Institute includes P versus NP among its seven prize problems.",
+        "url": "https://www.claymath.org/millennium-problems/"
+      }
+    ],
+    "links": [
+      {
+        "key": "schur-number-five",
+        "type": "Application of SAT",
+        "detail": "The Schur-number proof uses SAT solvers on a particular coloring instance. P versus NP concerns their possible worst-case performance across all instances.",
+        "url": "https://arxiv.org/abs/1711.08076",
+        "sourceTitle": "Schur Number Five",
+        "references": [
+          {
+            "title": "The complexity of theorem-proving procedures",
+            "url": "https://doi.org/10.1145/800157.805047"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "riemann-hypothesis",
+    "title": "Riemann hypothesis",
+    "aliases": [
+      "The Riemann Hypothesis",
+      "RH"
+    ],
+    "field": "Number Theory",
+    "status": "Open",
+    "summary": "The primes appear irregular up close. Zeros of a complex function control how far their cumulative count can stray from its predicted trend.",
+    "statement": "Every nontrivial zero of the Riemann zeta function has real part ½. A proof must cover zeros at arbitrarily large imaginary heights.",
+    "year": 1859,
+    "source": "https://www.claymath.org/millennium/riemann-hypothesis/",
+    "topics": [
+      "Prime numbers",
+      "Zeta function",
+      "Complex analysis",
+      "Millennium Prize"
+    ],
+    "events": [
+      {
+        "year": 1859,
+        "date": "1859",
+        "title": "Riemann proposes the critical line",
+        "detail": "In his paper on counting primes, Bernhard Riemann identifies the line with real part ½ as the expected location of the nontrivial zeros.",
+        "url": "https://www.claymath.org/millennium/riemann-hypothesis/"
+      },
+      {
+        "year": 2020,
+        "date": "2020-04-21",
+        "title": "Rigorous computation reaches height 3 trillion",
+        "detail": "Dave Platt and Tim Trudgian use interval arithmetic to verify every zero up to imaginary height 3 × 10¹². The bound measures height, rather than the number of zeros.",
+        "url": "https://arxiv.org/abs/2004.09765"
+      }
+    ],
+    "links": []
+  },
+  {
+    "key": "poincare-conjecture",
+    "title": "Poincaré conjecture",
+    "aliases": [
+      "The Poincaré Conjecture",
+      "Poincare conjecture"
+    ],
+    "field": "Topology",
+    "status": "Solved",
+    "summary": "Imagine a closed three-dimensional universe in which every loop can slide and shrink to a point. That single test determines its shape.",
+    "statement": "Every closed, simply connected three-dimensional manifold is homeomorphic to the three-sphere. Grigori Perelman completed the proof using Ricci flow with surgery.",
+    "year": 1904,
+    "source": "https://www.claymath.org/millennium/poincare-conjecture/",
+    "topics": [
+      "Three-manifolds",
+      "Ricci flow",
+      "Geometrization",
+      "Millennium Prize"
+    ],
+    "events": [
+      {
+        "year": 1904,
+        "date": "1904",
+        "title": "Poincaré poses a recognition problem",
+        "detail": "Henri Poincaré asks whether simple connectivity characterizes the three-sphere among closed three-manifolds.",
+        "url": "https://www.claymath.org/millennium/poincare-conjecture/"
+      },
+      {
+        "year": 2002,
+        "date": "2002-11-11",
+        "title": "An entropy formula for Ricci flow",
+        "detail": "Perelman introduces a monotone quantity that helps control the geometry when curvature concentrates.",
+        "url": "https://arxiv.org/abs/math/0211159"
+      },
+      {
+        "year": 2003,
+        "date": "2003-07-17",
+        "title": "The finite-extinction argument appears",
+        "detail": "Perelman posts the last of his three preprints. Together they establish the conjecture by evolving the geometry and controlling its singularities.",
+        "url": "https://arxiv.org/abs/math/0307245"
+      }
+    ],
+    "links": []
+  },
+  {
+    "key": "four-color-theorem",
+    "title": "Four color theorem",
+    "aliases": [
+      "Four colour theorem",
+      "Four-color theorem",
+      "The Four Color Theorem",
+      "Four-colour theorem",
+      "Four color conjecture"
+    ],
+    "field": "Graph Theory",
+    "status": "Solved",
+    "summary": "Give neighboring countries different colors on a flat map. Four colors always suffice, even when the borders are extraordinarily complicated.",
+    "statement": "Every finite loopless planar graph admits a proper vertex coloring with at most four colors. Countries meeting only at a point need not receive different colors.",
+    "year": 1852,
+    "source": "https://distributedmuseum.illinois.edu/exhibit/four-color-theorem/",
+    "topics": [
+      "Graph coloring",
+      "Planar graphs",
+      "Computer-assisted proof",
+      "Formal verification"
+    ],
+    "events": [
+      {
+        "year": 1852,
+        "date": "1852",
+        "title": "A map of England raises the question",
+        "detail": "Francis Guthrie’s question about coloring counties passes to his brother Frederick and then to Augustus De Morgan.",
+        "url": "https://distributedmuseum.illinois.edu/exhibit/four-color-theorem/"
+      },
+      {
+        "year": 1976,
+        "date": "1976",
+        "title": "Appel and Haken announce a proof",
+        "detail": "A structural argument reduces the problem to configurations that can be checked by computer.",
+        "url": "https://distributedmuseum.illinois.edu/exhibit/four-color-theorem/"
+      },
+      {
+        "year": 2005,
+        "date": "2005",
+        "title": "A proof is checked in Coq",
+        "detail": "Georges Gonthier documents the formal verification, including the finite calculations, in the Coq proof assistant.",
+        "url": "https://www.microsoft.com/en-us/research/wp-content/uploads/2012/10/4colproof.pdf"
+      }
+    ],
+    "links": [
+      {
+        "key": "hadwiger-conjecture",
+        "type": "Equivalent special case",
+        "detail": "Wagner’s theorem makes the K₅-minor-free case of Hadwiger’s conjecture equivalent to the four color theorem.",
+        "url": "https://doi.org/10.1007/BF01202354",
+        "sourceTitle": "Hadwiger’s conjecture for K₆-free graphs"
+      }
+    ]
+  },
+  {
+    "key": "hadwiger-conjecture",
+    "title": "Hadwiger’s conjecture",
+    "aliases": [
+      "Hadwiger conjecture",
+      "Hadwiger's conjecture",
+      "Hadwiger's conjecture on graph minors"
+    ],
+    "field": "Graph Theory",
+    "status": "Partial",
+    "summary": "When a graph needs many colors, must a highly connected pattern be hidden inside it? You can reveal the pattern by deleting and contracting edges.",
+    "statement": "For each positive integer t, every finite graph of chromatic number at least t has the complete graph Kₜ as a minor. The conjecture holds through t = 6.",
+    "year": 1943,
+    "source": "https://doi.org/10.1007/BF01202354",
+    "topics": [
+      "Graph minors",
+      "Graph coloring",
+      "Structural graph theory"
+    ],
+    "events": [
+      {
+        "year": 1943,
+        "date": "1943",
+        "title": "Hadwiger proposes the minor criterion",
+        "detail": "Hugo Hadwiger relates the number of colors a graph requires to the size of a complete graph obtainable as a minor.",
+        "url": "https://doi.org/10.1007/BF01202354"
+      },
+      {
+        "year": 1993,
+        "date": "1993",
+        "title": "The K₆-minor-free case is settled",
+        "detail": "Robertson, Seymour and Thomas reduce the five-color statement to the four color theorem.",
+        "url": "https://doi.org/10.1007/BF01202354"
+      },
+      {
+        "year": 2026,
+        "date": "2026-09-06",
+        "title": "Preprint sharpens the asymptotic coloring bound",
+        "detail": "Chun-Hung Liu and Jason Luo report an upper bound of order t√(log log t) for graphs with no Kₜ minor. The conjectured bound is t − 1.",
+        "url": "https://arxiv.org/abs/2609.06867"
+      }
+    ],
+    "links": [
+      {
+        "key": "four-color-theorem",
+        "type": "Equivalent special case",
+        "detail": "For t = 5 the conjecture is equivalent to the four color theorem. For t = 6, a further reduction uses that theorem.",
+        "url": "https://doi.org/10.1007/BF01202354",
+        "sourceTitle": "Hadwiger’s conjecture for K₆-free graphs"
+      }
+    ]
+  },
+  {
+    "key": "fermat-last-theorem",
+    "title": "Fermat’s last theorem",
+    "aliases": [
+      "Fermat's Last Theorem",
+      "Fermat Last Theorem",
+      "FLT"
+    ],
+    "field": "Number Theory",
+    "status": "Solved",
+    "summary": "Three squared whole numbers can fit together, as 3² + 4² = 5² does. Raise them all to the same higher power and the pattern disappears.",
+    "statement": "For each integer n greater than 2, the equation aⁿ + bⁿ = cⁿ has no solution in positive integers a, b and c.",
+    "year": 1637,
+    "source": "https://annals.math.princeton.edu/1995/141-3/p01",
+    "topics": [
+      "Diophantine equations",
+      "Elliptic curves",
+      "Modular forms"
+    ],
+    "events": [
+      {
+        "year": 1994,
+        "date": "1994-09-19",
+        "title": "Wiles completes the argument",
+        "detail": "Andrew Wiles resolves a gap in his earlier work on modularity.",
+        "url": "https://www.maths.ox.ac.uk/node/12982"
+      },
+      {
+        "year": 1995,
+        "date": "1995",
+        "title": "The published proof connects curves and modular forms",
+        "detail": "Wiles, with a companion paper by Taylor and Wiles, establishes semistable modularity. Earlier results of Frey, Serre and Ribet make Fermat’s theorem a consequence.",
+        "url": "https://annals.math.princeton.edu/1995/141-3/p01"
+      }
+    ],
+    "links": [
+      {
+        "key": "birch-swinnerton-dyer",
+        "type": "Shared mathematical object",
+        "detail": "Elliptic curves carry the contradiction in Wiles’s argument. Their rational points and L-functions are the subject of Birch and Swinnerton-Dyer.",
+        "url": "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/",
+        "sourceTitle": "Birch and Swinnerton-Dyer conjecture · Clay Mathematics Institute",
+        "references": [
+          {
+            "title": "Modular elliptic curves and Fermat’s Last Theorem",
+            "url": "https://annals.math.princeton.edu/1995/141-3/p01"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "hadwiger-nelson",
+    "title": "Hadwiger–Nelson problem",
+    "aliases": [
+      "Chromatic number of the plane",
+      "Hadwiger-Nelson problem",
+      "The chromatic number of the plane"
+    ],
+    "field": "Geometry",
+    "status": "Partial",
+    "summary": "Color every point on a sheet of paper. Two points exactly one unit apart must have different colors. How few colors can do the job?",
+    "statement": "Determine the chromatic number of the graph on the Euclidean plane in which points are adjacent when their distance is exactly one. A finite graph forcing k colors gives the whole plane the same lower bound.",
+    "year": 1950,
+    "source": "https://arxiv.org/abs/1804.02385",
+    "topics": [
+      "Unit-distance graphs",
+      "Graph coloring",
+      "Discrete geometry",
+      "Finite search"
+    ],
+    "events": [
+      {
+        "year": 1950,
+        "date": "1950",
+        "title": "Edward Nelson asks about unit distances",
+        "detail": "A coloring with seven colors can be obtained with a repeating pattern of hexagonal tiles.",
+        "url": "https://mathworld.wolfram.com/Hadwiger-NelsonProblem.html"
+      },
+      {
+        "year": 2018,
+        "date": "2018-04-08",
+        "title": "A finite graph forces five colors",
+        "detail": "Aubrey de Grey publishes a 1,581-vertex unit-distance graph that has no valid four-coloring.",
+        "url": "https://arxiv.org/abs/1804.02385"
+      },
+      {
+        "year": 2020,
+        "date": "2020-10-23",
+        "title": "A hand-checkable lower-bound proof",
+        "detail": "Jaan Parts presents a proof that five colors are necessary whose checks can be carried out by hand.",
+        "url": "https://arxiv.org/abs/2010.12661"
+      }
+    ],
+    "links": [
+      {
+        "key": "four-color-theorem",
+        "type": "Different graph classes",
+        "detail": "A unit-distance graph is drawn using point coordinates, but its edges may cross. The planar four color theorem therefore does not bound its chromatic number.",
+        "url": "https://arxiv.org/abs/1804.02385",
+        "sourceTitle": "The chromatic number of the plane is at least 5"
+      }
+    ],
+    "opportunity": {
+      "task": "Look for smaller witnesses inside a known unit-distance graph.",
+      "evidence": "Delete vertices while testing four-colorability. A checkable unsatisfiability certificate preserves the five-color lower bound for each reduced graph.",
+      "url": "https://arxiv.org/abs/1804.02385"
+    }
+  },
+  {
+    "key": "erdos-discrepancy",
+    "title": "Erdős discrepancy problem",
+    "aliases": [
+      "Erdos discrepancy problem",
+      "Erdős discrepancy conjecture"
+    ],
+    "field": "Combinatorics",
+    "status": "Solved",
+    "summary": "Write an endless sequence of +1s and −1s. However carefully you balance it, some regular sampling interval eventually produces an arbitrarily large imbalance.",
+    "statement": "For any f from the positive integers to {−1,+1}, the absolute sums |f(d) + f(2d) + … + f(nd)| are unbounded as d and n vary.",
+    "year": 1932,
+    "source": "https://arxiv.org/abs/1509.05363",
+    "topics": [
+      "Discrepancy",
+      "Arithmetic progressions",
+      "Multiplicative functions",
+      "SAT"
+    ],
+    "events": [
+      {
+        "year": 2014,
+        "date": "2014",
+        "title": "SAT finds the exact cutoff for imbalance two",
+        "detail": "Konev and Lisitsa find a sequence of length 1,160 with discrepancy at most two and rule out every sequence of length 1,161.",
+        "url": "https://arxiv.org/abs/1405.3097"
+      },
+      {
+        "year": 2015,
+        "date": "2015-09-17",
+        "title": "Tao settles the infinite problem",
+        "detail": "Terence Tao builds on the Polymath5 reduction to multiplicative functions and uses logarithmically averaged correlations to prove unbounded discrepancy.",
+        "url": "https://arxiv.org/abs/1509.05363"
+      }
+    ],
+    "links": [
+      {
+        "key": "schur-number-five",
+        "type": "Shared proof technique",
+        "detail": "The finite discrepancy-two case and the fifth Schur number both translate integer-sequence restrictions into Boolean satisfiability.",
+        "url": "https://arxiv.org/abs/1405.3097",
+        "sourceTitle": "Computer-Aided Proof of Erdős Discrepancy Properties"
+      }
+    ]
+  },
+  {
+    "key": "schur-number-five",
+    "title": "Fifth Schur number",
+    "aliases": [
+      "Schur Number Five",
+      "Schur number 5",
+      "S(5)"
+    ],
+    "field": "Combinatorics",
+    "status": "Solved",
+    "summary": "Color 1, 2, 3 and so on with five colors. How far can you get before two numbers and their sum inevitably share a color?",
+    "statement": "The largest N for which {1,…,N} can be partitioned into five sum-free sets is 160. In each set the condition excludes a + b = c even when a = b.",
+    "year": 1916,
+    "source": "https://www.cs.utexas.edu/~marijn/Schur/",
+    "topics": [
+      "Ramsey theory",
+      "SAT",
+      "Additive combinatorics",
+      "Proof certificates"
+    ],
+    "events": [
+      {
+        "year": 2017,
+        "date": "2017-11-21",
+        "title": "The exact threshold is found",
+        "detail": "Marijn Heule gives a valid coloring through 160 and uses a verified SAT certificate to exclude one through 161.",
+        "url": "https://arxiv.org/abs/1711.08076"
+      }
+    ],
+    "links": [
+      {
+        "key": "p-vs-np",
+        "type": "Application of SAT",
+        "detail": "The exact threshold was certified by encoding a finite coloring problem as Boolean satisfiability.",
+        "url": "https://arxiv.org/abs/1711.08076",
+        "sourceTitle": "Schur Number Five"
+      },
+      {
+        "key": "erdos-discrepancy",
+        "type": "Shared proof technique",
+        "detail": "Finite discrepancy bounds and sum-free partitions can both be tested with a Boolean formula.",
+        "url": "https://arxiv.org/abs/1405.3097",
+        "sourceTitle": "Computer-Aided Proof of Erdős Discrepancy Properties",
+        "references": [
+          {
+            "title": "Schur Number Five",
+            "url": "https://arxiv.org/abs/1711.08076"
+          }
+        ]
+      },
+      {
+        "key": "keller-conjecture",
+        "type": "Shared proof technique",
+        "detail": "Can five colors avoid a same-color sum x + y = z on 1 through 161? Can a candidate seven-dimensional tiling yield a clique of size 128? In both proofs, a SAT solver produces a certificate that rules out the required assignment.",
+        "url": "https://www.cs.cmu.edu/~mheule/publications/Keller.pdf",
+        "sourceTitle": "The Resolution of Keller’s Conjecture",
+        "references": [
+          {
+            "title": "Schur Number Five",
+            "url": "https://arxiv.org/abs/1711.08076"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "key": "keller-conjecture",
+    "title": "Keller’s cube-tiling conjecture",
+    "aliases": [
+      "Keller's conjecture",
+      "Keller conjecture",
+      "Keller's cube-tiling conjecture"
+    ],
+    "field": "Geometry",
+    "status": "Disproved",
+    "summary": "Cover a space with identical aligned cubes. Must some pair meet along an entire face? The answer changes between dimensions seven and eight.",
+    "statement": "For tilings of Euclidean d-space by translations of the unit cube, a full face-sharing pair is forced through dimension seven. From dimension eight onward there are tilings with no such pair.",
+    "year": 1930,
+    "source": "https://arxiv.org/abs/1910.03740",
+    "topics": [
+      "Tiling",
+      "Discrete geometry",
+      "Cliques",
+      "SAT"
+    ],
+    "events": [
+      {
+        "year": 1992,
+        "date": "1992",
+        "title": "A high-dimensional counterexample appears",
+        "detail": "Jeffrey Lagarias and Peter Shor construct cube tilings with no face-sharing pair in dimension ten and above.",
+        "url": "https://math.mit.edu/~shor/papers/Keller.pdf"
+      },
+      {
+        "year": 2019,
+        "date": "2019-10-09",
+        "title": "Dimension seven completes the classification",
+        "detail": "Brakensiek, Heule, Mackey and Narváez use SAT to exclude a 128-vertex clique in three finite graphs tied to dimension seven.",
+        "url": "https://arxiv.org/abs/1910.03740"
+      }
+    ],
+    "links": [
+      {
+        "key": "empty-hexagon",
+        "type": "Shared proof technique",
+        "detail": "Both geometry questions admit finite encodings with independently checkable SAT certificates.",
+        "url": "https://arxiv.org/abs/2403.00737",
+        "sourceTitle": "An Empty Hexagon in Every Set of 30 Points"
+      },
+      {
+        "key": "schur-number-five",
+        "type": "Shared proof technique",
+        "detail": "The seven-dimensional tiling proof rules out a 128-vertex clique with SAT. The same method rules out a five-color sum-free partition of 1 through 161 in the Schur-number proof. Both computations produce checkable certificates.",
+        "url": "https://www.cs.cmu.edu/~mheule/publications/Keller.pdf",
+        "sourceTitle": "The Resolution of Keller’s Conjecture"
+      }
+    ]
+  },
+  {
+    "key": "hedetniemi-conjecture",
+    "title": "Hedetniemi’s conjecture",
+    "aliases": [
+      "Hedetniemi's conjecture",
+      "Hedetniemi conjecture"
+    ],
+    "field": "Graph Theory",
+    "status": "Disproved",
+    "summary": "Combine two graphs by requiring a simultaneous step in each. Can the combined graph be easier to color than either ingredient?",
+    "statement": "The conjecture proposed χ(G × H) = min(χ(G), χ(H)) for finite simple graphs under the tensor product. Projection always gives the upper bound, but equality can fail.",
+    "year": 1966,
+    "source": "https://arxiv.org/abs/1905.02167",
+    "topics": [
+      "Graph products",
+      "Graph coloring",
+      "Counterexamples"
+    ],
+    "events": [
+      {
+        "year": 2019,
+        "date": "2019-05-06",
+        "title": "Shitov constructs a counterexample",
+        "detail": "Yaroslav Shitov finds graphs whose product needs fewer colors than either factor.",
+        "url": "https://arxiv.org/abs/1905.02167"
+      },
+      {
+        "year": 2019,
+        "date": "2019-06-16",
+        "title": "The gap can persist at large scales",
+        "detail": "Xiaoyu He and Yuval Wigderson prove that the gap between the factor and product chromatic numbers can be a fixed proportion.",
+        "url": "https://arxiv.org/abs/1906.06783"
+      }
+    ],
+    "links": []
+  },
+  {
+    "key": "erdos-szekeres",
+    "title": "Erdős–Szekeres convex polygon problem",
+    "aliases": [
+      "Happy ending problem",
+      "Erdős–Szekeres conjecture",
+      "Convex polygon problem",
+      "Erdos Szekeres convex polygon problem"
+    ],
+    "field": "Geometry",
+    "status": "Partial",
+    "summary": "Scatter points on paper so no three line up. How many dots force some k of them to be the corners of a convex polygon?",
+    "statement": "For k ≥ 3, let ES(k) be the least number of planar points in general position that guarantees k in convex position. The conjectured exact value is 2^(k−2) + 1.",
+    "year": 1935,
+    "source": "https://doi.org/10.1090/jams/869",
+    "topics": [
+      "Convexity",
+      "Discrete geometry",
+      "Ramsey theory",
+      "Finite search"
+    ],
+    "events": [
+      {
+        "year": 1935,
+        "date": "1935",
+        "title": "Existence of a finite threshold",
+        "detail": "Erdős and Szekeres prove a large enough set always contains k points in convex position.",
+        "url": "https://arxiv.org/abs/1604.08657"
+      },
+      {
+        "year": 2006,
+        "date": "2006",
+        "title": "A computer proof establishes the hexagon case",
+        "detail": "George Szekeres and Lindsay Peters show 17 points force six in convex position.",
+        "url": "https://doi.org/10.1017/S144618110000300X"
+      },
+      {
+        "year": 2016,
+        "date": "2016-04-29",
+        "title": "The exponential growth rate is determined",
+        "detail": "Andrew Suk proves ES(k) = 2^(k + o(k)), bringing the exponent within a sublinear term of the lower bound.",
+        "url": "https://arxiv.org/abs/1604.08657"
+      }
+    ],
+    "links": [
+      {
+        "key": "empty-hexagon",
+        "type": "Stronger geometric condition",
+        "detail": "The empty-hexagon problem also requires the interior of the six chosen vertices to contain none of the remaining points.",
+        "url": "https://mathweb.ucsd.edu/~erdosproblems/erdos/newproblems/EmptyConvex.html",
+        "sourceTitle": "Forcing empty convex polygons"
+      }
+    ],
+    "opportunity": {
+      "task": "Search configurations for large sets avoiding seven points in convex position.",
+      "evidence": "Each candidate can be checked by testing seven-point subsets. A configuration is a lower-bound witness; a collection of unsuccessful searches provides no general upper bound.",
+      "url": "https://arxiv.org/abs/1604.08657"
+    }
+  },
+  {
+    "key": "empty-hexagon",
+    "title": "Empty hexagon problem",
+    "aliases": [
+      "Empty convex hexagon problem",
+      "Empty hexagon number",
+      "6-hole problem",
+      "Empty hexagon conjecture"
+    ],
+    "field": "Geometry",
+    "status": "Solved",
+    "summary": "Thirty dots in the plane, no three in a line. Pick six forming a convex hexagon with no other dot inside. It always works, and 29 can fail.",
+    "statement": "The smallest N for which every N-point set in planar general position contains an empty convex hexagon is 30.",
+    "year": null,
+    "source": "https://arxiv.org/abs/2403.00737",
+    "topics": [
+      "Discrete geometry",
+      "SAT",
+      "Lean",
+      "Formal verification"
+    ],
+    "events": [
+      {
+        "year": 2024,
+        "date": "2024-03-01",
+        "title": "Thirty points are sufficient",
+        "detail": "Marijn Heule and Manfred Scheucher use a SAT encoding to show that a 30-point counterexample cannot exist.",
+        "url": "https://arxiv.org/abs/2403.00737"
+      },
+      {
+        "year": 2024,
+        "date": "2024-03-26",
+        "title": "The result is verified in Lean",
+        "detail": "Subercaseaux and coauthors formalize the geometric reduction and certify the computation in Lean.",
+        "url": "https://arxiv.org/abs/2403.17370"
+      }
+    ],
+    "links": [
+      {
+        "key": "erdos-szekeres",
+        "type": "Additional constraint",
+        "detail": "Dropping the empty-interior requirement gives the six-point case of the Erdős–Szekeres problem.",
+        "url": "https://mathweb.ucsd.edu/~erdosproblems/erdos/newproblems/EmptyConvex.html",
+        "sourceTitle": "Forcing empty convex polygons"
+      },
+      {
+        "key": "keller-conjecture",
+        "type": "Shared proof technique",
+        "detail": "Each problem becomes a finite satisfiability question after a geometric reduction.",
+        "url": "https://arxiv.org/abs/1910.03740",
+        "sourceTitle": "The Resolution of Keller’s Conjecture"
+      }
+    ]
+  },
+  {
+    "key": "graceful-tree",
+    "title": "Graceful tree conjecture",
+    "aliases": [
+      "Graceful Tree Conjecture",
+      "Ringel–Kotzig conjecture",
+      "Every tree is graceful"
+    ],
+    "field": "Graph Theory",
+    "status": "Open",
+    "summary": "Label the vertices of a tree with consecutive integers. Can every edge have its own distinct difference between the labels at its ends?",
+    "statement": "Every tree with m edges is conjectured to admit a bijection from its vertices to {0,…,m} for which the absolute edge differences are exactly 1,…,m.",
+    "year": 1965,
+    "source": "https://mathworld.wolfram.com/GracefulTreeConjecture.html",
+    "topics": [
+      "Graph labeling",
+      "Trees",
+      "Finite search",
+      "Enumeration"
+    ],
+    "events": [
+      {
+        "year": 2010,
+        "date": "2010-03-15",
+        "title": "A computational check reaches 35 vertices",
+        "detail": "Wenjie Fang describes a labeling search and reports a graceful labeling for each tree with at most 35 vertices.",
+        "url": "https://arxiv.org/abs/1003.3045"
+      },
+      {
+        "year": 2026,
+        "date": "2026-10-31",
+        "title": "Preprint bounds the extra edges for an embedding",
+        "detail": "Obinna Okechukwu reports that each m-edge tree T embeds into a graceful tree with at most 2m − diam(T) edges. The original question asks for zero extra edges.",
+        "url": "https://arxiv.org/abs/2611.01340"
+      }
+    ],
+    "links": [],
+    "opportunity": {
+      "task": "Test where a prescribed root can receive label zero.",
+      "evidence": "Enumerate small trees and check each possible root under the added zero-label constraint. The results can identify obstacles to extending a labeling when new leaves are attached.",
+      "url": "https://arxiv.org/abs/2605.02303"
+    }
+  },
+  {
+    "key": "birch-swinnerton-dyer",
+    "title": "Birch and Swinnerton-Dyer conjecture",
+    "aliases": [
+      "BSD conjecture",
+      "Birch–Swinnerton-Dyer conjecture",
+      "BSD",
+      "The Birch and Swinnerton-Dyer Conjecture"
+    ],
+    "field": "Number Theory",
+    "status": "Open",
+    "summary": "How many independent rational points lie on an elliptic curve? The conjecture predicts that counts taken modulo primes encode the answer.",
+    "statement": "For an elliptic curve E over the rationals, the rank of E(ℚ) should equal the order of vanishing of L(E,s) at s = 1. A refined statement predicts the leading coefficient.",
+    "year": null,
+    "source": "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/",
+    "topics": [
+      "Elliptic curves",
+      "L-functions",
+      "Rational points",
+      "Millennium Prize"
+    ],
+    "events": [
+      {
+        "year": 1965,
+        "date": "1965",
+        "title": "The conjecture appears in print",
+        "detail": "Birch and Swinnerton-Dyer develop the connection in the second part of their Notes on elliptic curves.",
+        "url": "https://doi.org/10.1515/crll.1965.218.79"
+      },
+      {
+        "year": 2000,
+        "date": "2000",
+        "title": "The rank problem becomes a Millennium Prize Problem",
+        "detail": "The Clay problem description asks for the relationship between analytic and arithmetic rank.",
+        "url": "https://www.claymath.org/wp-content/uploads/2022/05/birchswin.pdf"
+      }
+    ],
+    "links": [
+      {
+        "key": "fermat-last-theorem",
+        "type": "Shared mathematical object",
+        "detail": "The same class of curves plays a different role in Wiles’s proof of Fermat’s last theorem.",
+        "url": "https://www.claymath.org/millennium/birch-and-swinnerton-dyer-conjecture/",
+        "sourceTitle": "Birch and Swinnerton-Dyer conjecture · Clay Mathematics Institute"
+      }
+    ],
+    "opportunity": {
+      "task": "Compare rational points and the L-function for curve 37.a1.",
+      "evidence": "The LMFDB entry gives an explicit equation, a generator, and analytic data for a rank-one curve. It is a reproducible starting example for exploring the conjecture.",
+      "url": "https://www.lmfdb.org/EllipticCurve/Q/37/a/1"
+    }
+  },
+  {
+    "key": "navier-stokes",
+    "title": "Navier–Stokes existence and smoothness",
+    "aliases": [
+      "Navier-Stokes equation",
+      "The Navier–Stokes equations",
+      "Navier-Stokes existence and smoothness problem",
+      "Navier-Stokes regularity"
+    ],
+    "field": "Analysis",
+    "status": "Open",
+    "summary": "Start a viscous fluid moving smoothly in three dimensions. Can a whirlpool sharpen into a singularity in finite time?",
+    "statement": "In one Clay formulation, prove global smooth, finite-energy solutions for all smooth, rapidly decaying, divergence-free initial velocities on ℝ³ with zero forcing. Clay also specifies periodic and breakdown formulations.",
+    "year": null,
+    "source": "https://www.claymath.org/millennium/navier-stokes-equation/",
+    "topics": [
+      "Partial differential equations",
+      "Fluid dynamics",
+      "Regularity",
+      "Millennium Prize"
+    ],
+    "events": [
+      {
+        "year": 1934,
+        "date": "1934",
+        "title": "Leray constructs global weak solutions",
+        "detail": "Jean Leray obtains global solutions in a weaker integral sense. Their existence leaves smoothness unresolved.",
+        "url": "https://www.claymath.org/wp-content/uploads/2022/02/MPPc.pdf"
+      },
+      {
+        "year": 1982,
+        "date": "1982",
+        "title": "A measure bound constrains possible singularities",
+        "detail": "Caffarelli, Kohn and Nirenberg show that the singular set of suitable weak solutions has vanishing one-dimensional parabolic Hausdorff measure.",
+        "url": "https://www.claymath.org/wp-content/uploads/2022/02/MPPc.pdf"
+      },
+      {
+        "year": 2000,
+        "date": "2000",
+        "title": "Clay sets out the prize problem",
+        "detail": "The Millennium problem asks for a global smoothness theorem or an allowed breakdown example in three dimensions.",
+        "url": "https://www.claymath.org/millennium-problems/"
+      }
+    ],
+    "links": []
+  }
+]

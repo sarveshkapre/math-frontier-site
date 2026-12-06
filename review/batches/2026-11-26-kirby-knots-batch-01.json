@@ -1,0 +1,417 @@
+{
+  "date": "2026-11-26",
+  "source": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf",
+  "edition": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf",
+  "reviews": [
+    {
+      "id": "KP-1.19",
+      "fingerprint": "15d4a5b71ebb7e65b13033888b1f6a9be0f79c19469832e3bccb00d72b3dd063",
+      "status": "checked",
+      "locator": "Problem 1.19, PDF p. 28",
+      "note": "Read the knot-detection question for a connected-sum sphere twist and the prime-manifold comparison. The citation 'Problem 1.19' in Problem 1.58 refers to the 1997 list, not this entry, so the automatic lead was rejected."
+    },
+    {
+      "id": "KP-1.2",
+      "fingerprint": "14bac27431edf88ca81004726b998687b23381a74d343586c6d422ededb81c73",
+      "status": "checked",
+      "locator": "Problem 1.2, PDF pp. 12–13",
+      "note": "Read both satellite crossing-number conjectures and the connected-sum special case. Its existing edge to Problem 1.1 already records the precise relationship."
+    },
+    {
+      "id": "KP-1.20",
+      "fingerprint": "bb5ca98bb47fa32b5550a0c276421200d220f5c45470e903b92a0995a39941f8",
+      "status": "checked",
+      "locator": "Problem 1.20, PDF p. 29",
+      "note": "Read the Floer-minimal-knot classification questions and the stated implication from the lens-space clause to the Berge conjecture. The existing edge to Problem 1.9 covers that implication."
+    },
+    {
+      "id": "KP-1.21",
+      "fingerprint": "ae36c540688536d307fab7827fc8b164bd3cd35e514d7a8aab426dce03180621",
+      "status": "checked",
+      "locator": "Problem 1.21, PDF pp. 29–30",
+      "note": "Read the finiteness and knot-Floer-detection questions for L-space knots. Its stated implication to Problem 1.22 is already represented."
+    },
+    {
+      "id": "KP-1.22",
+      "fingerprint": "c41feffe9102517f9ac4d3fba0d8e9826922163a35034b7177887ca46907760e",
+      "status": "checked",
+      "locator": "Problem 1.22, PDF p. 30",
+      "note": "Read the branched-double-cover conjecture for hyperbolic L-space knots and the higher-cover results. The conditional input from 1.21 is already represented."
+    },
+    {
+      "id": "KP-1.23",
+      "fingerprint": "2b9108ce5ee619b19600333902c8e6f68403f2462b94a8e63cebdf2624c7fd50",
+      "status": "checked",
+      "locator": "Problem 1.23, PDF p. 31",
+      "note": "Read both planar-web homology questions, the Tait-coloring inequalities, and the Four Color Theorem consequence. No distinct live endpoint was supported."
+    },
+    {
+      "id": "KP-1.24",
+      "fingerprint": "ee9c0f3fdb6f655532d62f9512a96fb059ce198eebe1d1ec766a3b49b5b34d94",
+      "status": "checked",
+      "locator": "Problem 1.24, PDF pp. 31–32",
+      "note": "Read the three polynomial unknot-detection questions and the colored-Jones consequence of the Volume Conjecture. Its existing edge to Problem 1.27 already records the relationship; the title-only TOP-002 lead adds no new endpoint."
+    },
+    {
+      "id": "KP-1.25",
+      "fingerprint": "ba67f484c381af710d890af4bd9a1dee77ee55aedce02b8af74095e1afb3b0fe",
+      "status": "checked",
+      "locator": "Problem 1.25, PDF pp. 32–33",
+      "note": "Read the noncommutative A-ideal and AJ conjectures relating colored Jones recursions to the A-polynomial. No precise implication to another numbered statement in this group was established."
+    },
+    {
+      "id": "KP-1.26",
+      "fingerprint": "6f91f32cc08eaf3bb9e94dfd91b594e100376d1c7eed35eafca409d4aa38e2a6",
+      "status": "checked",
+      "locator": "Problem 1.26, PDF pp. 33–34",
+      "note": "Read the Jones Slope Conjecture and its strong form connecting degree growth to essential surfaces. Shared colored-Jones data alone did not justify another edge."
+    },
+    {
+      "id": "KP-1.27",
+      "fingerprint": "dc7718f1105643ed419ec908e1fc73c4a3c176f09dbb9af0a5f0b37e27a8bf8a",
+      "status": "checked",
+      "locator": "Problem 1.27, PDF pp. 34–35",
+      "note": "Read the Volume Conjecture and its geometric limit formula. Its conditional unknot-detection consequence is already represented."
+    },
+    {
+      "id": "KP-1.46",
+      "fingerprint": "f06e965d69fad0c0ef4b5b8eef2352c7d2e2fd3bead3c361bfbf588f5438f79e",
+      "status": "checked",
+      "locator": "Problem 1.46, PDF pp. 47–48",
+      "note": "Read the topological slice-genus questions for torus and two-bridge knots and their signature bounds. No distinct endpoint was supported."
+    },
+    {
+      "id": "KP-1.47",
+      "fingerprint": "2b70ff1d3f8975d09cceff787b74a4d82fcfb0026a18ef182930c4c7f82dc1c2",
+      "status": "checked",
+      "locator": "Problem 1.47, PDF pp. 48–49",
+      "note": "Read the smooth nonorientable four-genus problem and the stated obstruction families. No distinct endpoint was supported."
+    },
+    {
+      "id": "KP-1.48",
+      "fingerprint": "784615936b88fa952bc4ac3d23859cd3f8e45a4f993b0378477466c59cf8ea94",
+      "status": "checked",
+      "locator": "Problem 1.48, PDF pp. 49–50",
+      "note": "Read the double-slice cancellation and smooth-versus-topological double-slice questions. No precise relationship to another live statement was established."
+    },
+    {
+      "id": "KP-1.49",
+      "fingerprint": "d3c27fb42199c7b7274f577f4af80a2191ee9f42eaa77c8e0842a6d66f622c40",
+      "status": "checked",
+      "locator": "Problem 1.49, PDF pp. 50–51",
+      "note": "Read the algebraic-structure and noncommutativity questions for equivariant concordance groups. No distinct endpoint was supported."
+    },
+    {
+      "id": "KP-1.5",
+      "fingerprint": "17edc1cc71f1d58263f1a623e28e34645b4769b074f4433d7d0c10e55bd02818",
+      "status": "checked",
+      "locator": "Problem 1.5, PDF p. 14",
+      "note": "Read both genus-versus-unknotting-number questions for positive fibered and alternating fibered knots and the known inequalities. No distinct endpoint was supported."
+    },
+    {
+      "id": "KP-1.50",
+      "fingerprint": "294ff5e37c222c32cd08597988d8c70f069683ff300892b45e5eb919c2e35679",
+      "status": "checked",
+      "locator": "Problem 1.50, PDF pp. 52–53",
+      "note": "Read the slice-ribbon conjectures, generalized minimal-genus ribbon-surface question, and hierarchy of ribbon notions. Its reformulation via ribbon order and its disk-level tests are recorded below."
+    },
+    {
+      "id": "KP-1.51",
+      "fingerprint": "9c5f634fef3ce8c8ddc4c1e0c6648f8e39e999e023e31192c5be03cbc7438ac6",
+      "status": "checked",
+      "locator": "Problem 1.51, PDF p. 53",
+      "note": "Read the symmetric-union realization question and the known implication that every symmetric union is ribbon. Its converse-within-the-ribbon-class relationship is recorded below."
+    },
+    {
+      "id": "KP-1.52",
+      "fingerprint": "9b511e2a9f3960a40a4688b7cf005b4fddda03133d54dd5c4a87ea12fa0c83b5",
+      "status": "checked",
+      "locator": "Problem 1.52, PDF p. 53",
+      "note": "Read the algorithmic detection questions for slice and ribbon knots and the fibered homotopy-ribbon partial method. No precise implication to another statement was established."
+    },
+    {
+      "id": "KP-1.53",
+      "fingerprint": "3a4e35c7ab9b039c30f0b55c8ee902aef801461c1d8364fba9b001d4730042d9",
+      "status": "checked",
+      "locator": "Problem 1.53, PDF pp. 53–54",
+      "note": "Read the hereditary, minimality, and monotonicity questions for ribbon concordance and the known examples. Its local-to-global role in Problem 1.54 is recorded below."
+    },
+    {
+      "id": "KP-1.54",
+      "fingerprint": "e348dc5a86b18cc17389c8790e482cf6ea2d9dabda8803c6b4aa1a818d40cfbd",
+      "status": "checked",
+      "locator": "Problem 1.54, PDF pp. 54–55",
+      "note": "Read the order-type and minimal-element questions within a concordance class. The source explicitly reformulates Slice-Ribbon here and points to the knot-Floer rigidity problem; both relationships are recorded below."
+    },
+    {
+      "id": "KP-1.55",
+      "fingerprint": "165e680ed25ebc694d16d866b494836fe1a3774ec4a3d4f28391c253202a62b9",
+      "status": "checked",
+      "locator": "Problem 1.55, PDF p. 55",
+      "note": "Read the compression-body and fibered-complement questions for ribbon concordances and homotopy-ribbon disks. Their structural role in the fibered disk classification problem is recorded below."
+    },
+    {
+      "id": "KP-1.56",
+      "fingerprint": "9fea9cd228a8d138036f04f1cfb75477c87e8a9d69def554ef131b673f1a73f5",
+      "status": "checked",
+      "locator": "Problem 1.56, PDF pp. 55–56",
+      "note": "Read the knot-Floer rigidity question for ribbon-concordant knots and its consequence for descending chains. Its role in Problems 1.54 and 1.85 is recorded below."
+    },
+    {
+      "id": "KP-1.57",
+      "fingerprint": "b75132104fb5cdfa5e8cf1aca71af776158ed27a35485c8b167fc1d67d0ae8ea",
+      "status": "checked",
+      "locator": "Problem 1.57, PDF p. 56",
+      "note": "Read the smooth and topological shake-slice questions, including the homology-ball consequence of a counterexample. That precise route to Problem 1.60 is recorded below."
+    },
+    {
+      "id": "KP-1.58",
+      "fingerprint": "d72caecbd7c00e4e7da32ebd18641157395c7540821055ce9abc765155cf21ad",
+      "status": "checked",
+      "locator": "Problem 1.58, PDF pp. 56–57",
+      "note": "Read the concordance-information questions for 0-traces and 0-surgeries. Its reference to 'Problem 1.19' is to the old 1997 numbering, not current KP-1.19, so no edge was added."
+    },
+    {
+      "id": "KP-1.59",
+      "fingerprint": "cfe258f691f302a3f1b5f5ccb601094f1c1d141fc1161da95ca62e2395092f7e",
+      "status": "checked",
+      "locator": "Problem 1.59, PDF pp. 57–58",
+      "note": "Read the classification problems for ribbon, slice, homotopy-ribbon, and fibered homotopy-ribbon disks. Its direct tests of Slice-Ribbon and its structured fibered subproblem are recorded below."
+    },
+    {
+      "id": "KP-1.6",
+      "fingerprint": "075724212d8b246a9e7f5675c9c89a20096f4d2c1970576996b8f9d6e2f65a48",
+      "status": "checked",
+      "locator": "Problem 1.6, PDF pp. 14–15",
+      "note": "Read the realization problem for S-equivalent Seifert forms on two surfaces with the same boundary knot and the genus-one partial result. No distinct endpoint was supported."
+    },
+    {
+      "id": "KP-1.60",
+      "fingerprint": "5c34d2e23397471e91d00cf862830e2c93d571e7ee90e7c442edaf93a5a0c017",
+      "status": "checked",
+      "locator": "Problem 1.60, PDF p. 58",
+      "note": "Read the existence questions for knots slice in integer or mod-two homology balls but not B⁴ and the known rational examples. Its stated route from Problem 1.57 is recorded below; the title-only TOP-001 lead adds no precise relationship."
+    },
+    {
+      "id": "KP-1.61",
+      "fingerprint": "d0772342556027e3920a80199f9fd201aabd2be20da7b3930f91d92ddcb73f80",
+      "status": "checked",
+      "locator": "Problem 1.61, PDF p. 59",
+      "note": "Read the concordance, disk, link, and group-action questions for knots in homology spheres and Freedman fillings. No distinct endpoint was supported."
+    },
+    {
+      "id": "KP-1.62",
+      "fingerprint": "57e4489e7368512d13a47cbed1d528657d1a668c9d9f0d99a7b5690bd7f0deb6",
+      "status": "checked",
+      "locator": "Problem 1.62, PDF pp. 59–60",
+      "note": "Read the good-boundary-link topological slicing problem and the Whitehead-double special case, with surgery-sequence equivalence. No separate live endpoint for the internal special case was available."
+    },
+    {
+      "id": "KP-1.63",
+      "fingerprint": "c8fda29618574a10b2f419a5eb7ce875d3bb4b24a0d3f751f35cb0665a4455a4",
+      "status": "checked",
+      "locator": "Problem 1.63, PDF p. 61",
+      "note": "Read the existence question for nondestabilizable Legendrians with unboundedly negative Thurston–Bennequin number. No distinct endpoint was supported."
+    },
+    {
+      "id": "KP-1.82",
+      "fingerprint": "db10892a453ba4ebc354b3f42632c64d13ab613c3555586c6f91aa5e08362ed2",
+      "status": "checked",
+      "locator": "Problem 1.82, PDF p. 75",
+      "note": "Read the intrinsic-characterization and diagram-move questions for positive knots. Although positivity appears in Problem 1.53, the source states no implication between characterization and ribbon minimality."
+    },
+    {
+      "id": "KP-1.83",
+      "fingerprint": "294a4673c47b5d161871d43980a333ff848d8bf2235ef2851939e034f7db9fca",
+      "status": "checked",
+      "locator": "Problem 1.83, PDF pp. 75–76",
+      "note": "Read the abelianity and torsion questions for open-string concordance and the surjection from virtual-knot concordance. No distinct endpoint was supported."
+    },
+    {
+      "id": "KP-1.84",
+      "fingerprint": "062688abb20d1ddba2115cb8e4d7a0228103a9dea543cb1d07e7197ad3a8911b",
+      "status": "checked",
+      "locator": "Problem 1.84, PDF p. 76",
+      "note": "Read the classical-versus-virtual slice-genus equality question and its proved cases. No precise implication to another statement was established."
+    },
+    {
+      "id": "KP-1.85",
+      "fingerprint": "4cc701a4043bd8982a5da1c47df5a1d3188e265a16842fdd79d23d6c156fc590",
+      "status": "checked",
+      "locator": "Problem 1.85, PDF pp. 76–77",
+      "note": "Read the SO(3)-arc conjecture in the distinguished hyperbolic character component and its ribbon-order consequence. Its alternative route to the descending-chain issue in Problem 1.56 is recorded below."
+    },
+    {
+      "id": "KP-1.86",
+      "fingerprint": "d6f8f48ec48cf6a115d82cc6e77872c05e63b8ed854f5aec3ff5044791780bba",
+      "status": "checked",
+      "locator": "Problem 1.86, PDF pp. 77–78",
+      "note": "Read the three freeness-index conjectures for embedded graphs and their connection to the orientable cycle double-cover conjecture. No distinct live endpoint was supported."
+    },
+    {
+      "id": "KP-1.87",
+      "fingerprint": "c5d4a06dfe9c06eaec48fd43c0043ec28dcf8e9e7c97d69ed5e8edf1ef4d01de",
+      "status": "checked",
+      "locator": "Problem 1.87, PDF pp. 78–79",
+      "note": "Read the realization question for fibered links as links of real isolated polynomial singularities and the known examples. No distinct endpoint was supported."
+    },
+    {
+      "id": "KP-1.88",
+      "fingerprint": "82a45392b12984e2230db19e55595ab7166bf3c0cd8a97be78a4a88a8a5dcd30",
+      "status": "checked",
+      "locator": "Problem 1.88, PDF p. 79",
+      "note": "Read the infinitude question for congruence arithmetic links and the finite principal-congruence classification. No distinct endpoint was supported."
+    },
+    {
+      "id": "KP-1.89",
+      "fingerprint": "1b412aae773373082a4aab68844375cd032732c4a985a65cd48648b292de96ae",
+      "status": "checked",
+      "locator": "Problem 1.89, PDF pp. 79–80",
+      "note": "Read the three embedding-space homotopy-type problems and the known knot-space decompositions. No distinct endpoint was supported."
+    },
+    {
+      "id": "KP-1.9",
+      "fingerprint": "f2d54ab8171a0d0b88c25bee0372bbd98e13bd613e3e47ea0139ecf7e1bfd655",
+      "status": "checked",
+      "locator": "Problem 1.9, PDF pp. 18–19",
+      "note": "Read the Berge conjecture and surgery-classification discussion. Its conditional input from Problem 1.20 is already represented; the title-only TOP-008 lead adds no new endpoint."
+    },
+    {
+      "id": "KP-2.1",
+      "fingerprint": "bc6ee35cdf7f64705a48d99b378d3e3830d0d4deb3eb6002feb0f8862051d735",
+      "status": "checked",
+      "locator": "Problem 2.1, PDF p. 85",
+      "note": "Read the Ivanov finite-abelianization conjecture, its property-(T) comparison, and Putman–Wieland reformulation. No distinct endpoint was supported."
+    }
+  ],
+  "connections": [
+    {
+      "a": "KP-1.50",
+      "b": "KP-1.51",
+      "type": "Classification inside the ribbon class",
+      "detail": "Problem 1.50 asks whether every slice knot is ribbon. Problem 1.51 then asks whether every ribbon knot has the more restrictive symmetric-union form; since every symmetric union is known to be ribbon, the two problems form successive containment questions: slice versus ribbon, then ribbon versus symmetric union.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=52",
+          "title": "Kirby Problems · Slice-Ribbon Problem 1.50 (PDF p. 52)"
+        },
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=53",
+          "title": "Kirby Problems · symmetric unions and Problem 1.51 (PDF p. 53)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.50",
+      "b": "KP-1.54",
+      "type": "Order-theoretic reformulation of Slice-Ribbon",
+      "detail": "Problem 1.50 asks whether every slice knot is ribbon. In the ribbon-concordance partial order studied by Problem 1.54, the source states the exact reformulation: Slice-Ribbon says that the unknot is the unique minimal element of its smooth concordance class.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=52",
+          "title": "Kirby Problems · Problem 1.50 (PDF p. 52)"
+        },
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=55",
+          "title": "Kirby Problems · Slice-Ribbon reformulation in Problem 1.54 (PDF p. 55)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.50",
+      "b": "KP-1.59",
+      "type": "Ribbon-disk test for Slice-Ribbon",
+      "detail": "Problem 1.50 predicts that every slice knot bounds a ribbon disk. Problem 1.59(a) asks to determine the ribbon-disk set R(K) for a slice knot, and the source explicitly notes that any slice knot with R(K)=∅ would be a counterexample to Slice-Ribbon.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=52",
+          "title": "Kirby Problems · Problem 1.50 (PDF p. 52)"
+        },
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=57",
+          "title": "Kirby Problems · Problem 1.59 and the R(K)=∅ test (PDF p. 57)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.53",
+      "b": "KP-1.54",
+      "type": "Local ribbon-order properties versus concordance-class order type",
+      "detail": "Problem 1.53 asks which knot properties force minimality and which invariants are monotone under ribbon concordance. Problem 1.54 asks for the resulting global order type inside a concordance class, including existence and uniqueness of minimal elements; the source explicitly cross-references the two programs.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=54",
+          "title": "Kirby Problems · Problem 1.53 and transition to 1.54 (PDF p. 54)"
+        },
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=55",
+          "title": "Kirby Problems · Problem 1.54 (PDF p. 55)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.54",
+      "b": "KP-1.56",
+      "type": "Floer-rigidity route to ribbon-order stabilization",
+      "detail": "Problem 1.54 studies minimal elements and chains in the ribbon-concordance order. Problem 1.56 asks whether ribbon-concordant knots with identical knot Floer homology must be isotopic; because ribbon concordance gives split injections on knot Floer homology, an affirmative answer would force every descending ribbon-concordance chain to stabilize.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=55",
+          "title": "Kirby Problems · Problem 1.54 and pointer to the Floer perspective (PDF p. 55)"
+        },
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=56",
+          "title": "Kirby Problems · Problem 1.56 and descending-chain consequence (PDF p. 56)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.55",
+      "b": "KP-1.59",
+      "type": "Structural input to fibered disk classification",
+      "detail": "Problem 1.59(d) asks to classify fibered homotopy-ribbon disks bounded by a fibered knot. Problem 1.55 asks for the complementary structure theorem: whether their complements, and more general ribbon concordances between fibered knots, are fibered by handlebodies or compression bodies; the source cites the Casson–Gordon monodromy/handlebody connection as the extra structure making 1.59(d) tractable.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=55",
+          "title": "Kirby Problems · fibered ribbon structure in Problem 1.55 (PDF p. 55)"
+        },
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=58",
+          "title": "Kirby Problems · fibered homotopy-ribbon disk classification in Problem 1.59(d) (PDF p. 58)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.57",
+      "b": "KP-1.60",
+      "type": "Shake-slice counterexample route to homology-ball sliceness",
+      "detail": "Problem 1.57(a) asks whether every 0-shake-slice knot is slice. Its remarks state that a negative answer would produce exactly the phenomenon sought in Problem 1.60: a knot smoothly slice in an integer homology ball but not smoothly slice in B⁴.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=56",
+          "title": "Kirby Problems · Problem 1.57 and its homology-ball consequence (PDF p. 56)"
+        },
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=58",
+          "title": "Kirby Problems · Problem 1.60 (PDF p. 58)"
+        }
+      ]
+    },
+    {
+      "a": "KP-1.85",
+      "b": "KP-1.56",
+      "type": "Alternative routes to the ribbon descending-chain condition",
+      "detail": "Problem 1.56 would make equal knot Floer homology rigid under ribbon concordance and thereby force descending ribbon-concordance chains to stabilize. Problem 1.85 supplies a different proposed route: the conjectural SO(3) arc in every hyperbolic knot's distinguished character component would rule out infinite descending chains of hyperbolic knots in the same partial order.",
+      "sources": [
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=56",
+          "title": "Kirby Problems · Problem 1.56 and Gordon's descending-chain question (PDF p. 56)"
+        },
+        {
+          "url": "https://math.berkeley.edu/sites/default/files/surv-295-ruberman-watermarked-author-pdf.pdf#page=77",
+          "title": "Kirby Problems · Problem 1.85 and its ribbon-order consequence (PDF p. 77)"
+        }
+      ]
+    }
+  ]
+}

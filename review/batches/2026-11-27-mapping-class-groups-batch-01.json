@@ -1,0 +1,594 @@
+{
+  "date": "2026-11-27",
+  "source": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf",
+  "edition": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf",
+  "source_sha256": "f37c6a1dbc875105c2b294196de1a03a88595b75e8705e6077e9d48f066e402a",
+  "reviews": [
+    {
+      "id": "AMR-109-0203",
+      "fingerprint": "1ec7e44c51913ad500b0842075d960e870bb3eee322dbdd0dd614f61c2bca97d",
+      "status": "checked",
+      "locator": "Chapter 14, Problem 4, PDF p. 247",
+      "note": "Read all three convex-cocompactness questions. The repeated extension question and the stronger surface-subgroup consequences are recorded below."
+    },
+    {
+      "id": "AMR-109-0204",
+      "fingerprint": "b052cbfcf38726847dceb80b88c324dfa1b42cf44c96289f8c5ad410d531d4d5",
+      "status": "checked",
+      "locator": "Chapter 14, Problem 5, PDF p. 247",
+      "note": "Read the proposed geometrically finite theory including Veech groups. Its extension-geometry and Veech test cases in Chapter 16 are recorded below."
+    },
+    {
+      "id": "AMR-109-0205",
+      "fingerprint": "76907e858d7a90cf5b4f2eb19272ce859182ba167fc43b7c2629ad037966fe26",
+      "status": "checked",
+      "locator": "Chapter 14, Problem 6, PDF p. 249",
+      "note": "Read the Torelli-undistortion and distorted-subgroup questions with the train-track model. No precise implication to another catalog statement was established."
+    },
+    {
+      "id": "AMR-109-0206",
+      "fingerprint": "707a98d9653249a3ba91688064c9d6014e85ffd00c3cfe93a4c3e6d1f2337bee",
+      "status": "checked",
+      "locator": "Chapter 14, Problem 7, PDF p. 251",
+      "note": "Read the mapping-class-group linearity problem. The automatic TOP-007 lead is an unrelated Baum–Connes record triggered by nearby prose and was rejected."
+    },
+    {
+      "id": "AMR-109-0207",
+      "fingerprint": "565164e06590771e08da9d6b8cf2df06850264a34b6653d680e9e79bb9a934bb",
+      "status": "checked",
+      "locator": "Chapter 14, Problem 8, PDF p. 251",
+      "note": "Read the a-T-menability question and its Haagerup-property context. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-109-0208",
+      "fingerprint": "05e9996d6fd72a7b3eca9d39c7707db37e73b62a538e052c1cbb425bff147974",
+      "status": "checked",
+      "locator": "Chapter 15, Problem 1, PDF pp. 255–256",
+      "note": "Read the ergodicity, closed-geodesic, and counting questions for general flat surfaces. The source's unfolding correspondence with polygonal billiards is recorded below."
+    },
+    {
+      "id": "AMR-109-0209",
+      "fingerprint": "b4f22f94dfced5070ef97597fa6a7ce52e3e026abd96528c59f15b750b5f74c0",
+      "status": "checked",
+      "locator": "Chapter 15, Problem 2, PDF p. 256",
+      "note": "Read the periodic-orbit, persistence, counting, and ergodicity questions for general polygons. Its flat-surface counterpart is recorded below."
+    },
+    {
+      "id": "AMR-109-0210",
+      "fingerprint": "add2d0c5a316ab635eb4e0e91587237ceb9f93d340ae19c0dc1c23b8261dd5b6",
+      "status": "checked",
+      "locator": "Chapter 15, Problem 3, PDF p. 256",
+      "note": "Read the renormalization problem for polygonal billiards and its Rauzy–Veech motivation. No separate catalog endpoint was supported."
+    },
+    {
+      "id": "AMR-109-0211",
+      "fingerprint": "68ed460148210e6ff1ce4cbd962eea59be057772eeeb4018e4f94a520ad1d2aa",
+      "status": "checked",
+      "locator": "Chapter 15, Problem 4, PDF p. 259",
+      "note": "Read the classification problem for Veech surfaces. Its explicit generalization to minimal sets and its relation to the Veech dichotomy are recorded below."
+    },
+    {
+      "id": "AMR-109-0212",
+      "fingerprint": "24a6eaccf67584d37d21fa9ad5d2a7cf9527e55320c7ee7dcade664dc007544d",
+      "status": "checked",
+      "locator": "Chapter 15, Problem 5, PDF p. 259",
+      "note": "Read the realization questions for Fuchsian and mapping-class subgroups as Veech groups. Shared Veech terminology alone did not justify another edge."
+    },
+    {
+      "id": "AMR-109-0213",
+      "fingerprint": "dfde571b225f25e37a2f6ae0b3ab1527fcf46c1771cacf855182837a9000af7b",
+      "status": "checked",
+      "locator": "Chapter 15, Problem 6, PDF p. 259",
+      "note": "Read the cyclic Veech-group and pseudo-Anosov stabilizer reformulation. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-109-0214",
+      "fingerprint": "b6eac638965346cd89c46e1a2471e2858f837cf387918d6af59eec9d26616586",
+      "status": "checked",
+      "locator": "Chapter 15, Problem 7, PDF p. 259",
+      "note": "Read the algorithmic Veech-group determination problem. The adjacent square-tiled examples provide a test class but no stated implication, so no edge was added."
+    },
+    {
+      "id": "AMR-109-0215",
+      "fingerprint": "fb5b07e6282676eb53e0d05a95bc96d80716d805bde34cb03409a640b60c16db",
+      "status": "checked",
+      "locator": "Chapter 15, Problem 8, PDF p. 259",
+      "note": "Read the orbit and Teichmüller-disc classification for square-tiled surfaces. No precise implication to another numbered statement was established."
+    },
+    {
+      "id": "AMR-109-0216",
+      "fingerprint": "ff81c94f4a159c60489952d48d74968159d875b29a8b4c1dc25a13555e444f6d",
+      "status": "checked",
+      "locator": "Chapter 15, Problem 9, PDF pp. 259–260",
+      "note": "Read the GL⁺(2,R) orbit-closure classification problem. Its measure-theoretic companion, kernel-foliation constructions, and saddle-connection input are recorded below."
+    },
+    {
+      "id": "AMR-109-0217",
+      "fingerprint": "32edc9ed4480357bb1027133b0249fd89bc8980b91bff810b8184d0c410392b3",
+      "status": "checked",
+      "locator": "Chapter 15, Problem 10, PDF p. 260",
+      "note": "Read the SL(2,R)-ergodic-measure classification and the joint genus-two solution with orbit closures. That precise Ratner-type pairing is recorded below."
+    },
+    {
+      "id": "AMR-109-0218",
+      "fingerprint": "4a43fade7fb34c2cd5fe50c85845ef9900b7b0052eb6fac66a843a79b33d87cd",
+      "status": "checked",
+      "locator": "Chapter 15, Problem 11, PDF p. 260",
+      "note": "Read the minimal-set classification. The source explicitly says it generalizes Veech-surface classification, recorded below."
+    },
+    {
+      "id": "AMR-109-0220",
+      "fingerprint": "23df06305d51daee27bdadcf616a2b29e6def2e6d8f9a22978b4e77e5dde996c",
+      "status": "checked",
+      "locator": "Chapter 15, Problem 13, PDF p. 261",
+      "note": "Read the kernel-foliation closure, dimension, and enveloping-stratum questions. Its construction of invariant orbit-closure candidates is recorded below."
+    },
+    {
+      "id": "AMR-109-0221",
+      "fingerprint": "ae40e90f79eb4d07240064e676b3ac4c8b4491ed8776d0a085f59f1edb9a0eff",
+      "status": "checked",
+      "locator": "Chapter 15, Problem 14, PDF p. 261",
+      "note": "Read the universal homologous-saddle-connection configuration problem. The source identifies this as a key input to orbit-closure classification, recorded below."
+    },
+    {
+      "id": "AMR-109-0222",
+      "fingerprint": "ff1e844dcc3f4c61c745ef7fb5487cce4f50702ea05eb52a4577dda622d77544",
+      "status": "checked",
+      "locator": "Chapter 15, Problem 15, PDF p. 261",
+      "note": "Read the individual Lyapunov-exponent questions for invariant subvarieties and strata. Its Oseledets-splitting counterpart is recorded below."
+    },
+    {
+      "id": "AMR-109-0223",
+      "fingerprint": "740fc6588a2fd2b9433dc3bfe3395b60e03987cebea0b46e8ca58c18cb6cf6bb",
+      "status": "checked",
+      "locator": "Chapter 15, Problem 16, PDF p. 262",
+      "note": "Read the continuity and intrinsic-definition problem for the expanding and contracting Lagrangian subspaces. Its shared cocycle with Problem 15 is recorded below."
+    },
+    {
+      "id": "AMR-109-0224",
+      "fingerprint": "6d30929c529b624458b93fbd3cdb39cf2a9e0bcafd2b7549edf918fb1b60fe06",
+      "status": "checked",
+      "locator": "Chapter 15, Problem 17, PDF pp. 262–263",
+      "note": "Read both converse-to-dichotomy properties and the non-Veech examples. Its classification relationship with Veech surfaces is recorded below."
+    },
+    {
+      "id": "AMR-109-0225",
+      "fingerprint": "860407faea565684a40bb2d378dac60f7baa85f32582e9fe952b43ebc62ee687",
+      "status": "checked",
+      "locator": "Chapter 15, Problem 18, PDF p. 263",
+      "note": "Read the universal quadratic-asymptotics question for saddle connections and regular closed geodesics. Its quantitative refinement is recorded below."
+    },
+    {
+      "id": "AMR-109-0226",
+      "fingerprint": "9aa1c5f9408d6ea64a72a8d92c64cf273c7e6bacd4fcb42f7079243e7f62a1ef",
+      "status": "checked",
+      "locator": "Chapter 15, Problem 19, PDF p. 263",
+      "note": "Read the exponent and uniformity questions for the error term in generic quadratic counting asymptotics. Its refinement of Problem 18 is recorded below."
+    },
+    {
+      "id": "AMR-109-0227",
+      "fingerprint": "62c9228ee9e2425bd6ea08798d693c8b6e5fd16fc7138a05ee8e1ae6cc2debdf",
+      "status": "checked",
+      "locator": "Chapter 15, Problem 20, PDF p. 263",
+      "note": "Read the K(π,1) question for every connected component of the Abelian and quadratic strata. No precise implication to another statement was established."
+    },
+    {
+      "id": "AMR-109-0228",
+      "fingerprint": "ce87f8698e884d32ba20ee73616c39d8703febfd9436484e2a8f85869cc0be21",
+      "status": "checked",
+      "locator": "Chapter 15, Problem 21, PDF p. 264",
+      "note": "Read the geometric-invariant problem distinguishing the four exceptional strata components. Common component terminology with Problem 20 did not establish an implication."
+    },
+    {
+      "id": "AMR-109-0229",
+      "fingerprint": "f3e8e5a839655a99765e89160d0f145faca6b021713e1899c30befe564e0ca8b",
+      "status": "checked",
+      "locator": "Chapter 16, Problem 1.1, PDF p. 269",
+      "note": "Read the umbrella problem relating surface-group-extension geometry to boundary dynamics. The sharper convex-cocompact equivalence is already represented through Problems 2.2 and Chapter 14."
+    },
+    {
+      "id": "AMR-109-0230",
+      "fingerprint": "058acbc443c75621449eda6326f1c86f825a70da9f79ad74dd127f4e48d5b4bc",
+      "status": "checked",
+      "locator": "Chapter 16, Problem 2.2, PDF pp. 269–270",
+      "note": "Read the converse to the hyperbolic-extension theorem beyond free groups. Its repeated formulation in Chapter 14 is recorded below."
+    },
+    {
+      "id": "AMR-109-0231",
+      "fingerprint": "37fbab8534588fb31ccc3ea2b5a02f0128b1ddb6770707f3ee38a66e55737aeb",
+      "status": "checked",
+      "locator": "Chapter 16, Problem 3.3, PDF p. 270",
+      "note": "Read the algorithmic effectiveness problem for the power threshold generating a Schottky group. Its role in making the construction program explicit is recorded below."
+    },
+    {
+      "id": "AMR-109-0232",
+      "fingerprint": "91cb3b6abe989d9102e8a2975b30db2318e5d005b9e315e9cc38479f13df6c7f",
+      "status": "checked",
+      "locator": "Chapter 16, Problem 3.4, PDF p. 272",
+      "note": "Read the purely pseudo-Anosov free-subgroup versus Schottky question. The Whittlesey subgroup problem is its stated test family, recorded below."
+    },
+    {
+      "id": "AMR-109-0233",
+      "fingerprint": "013c6880d2816f2237589d8e79fe20c1f97c6c69220ffc95bd196396c853e487",
+      "status": "checked",
+      "locator": "Chapter 16, Problem 3.5, PDF p. 272",
+      "note": "Read the finite-rank Whittlesey-subgroup Schottky question. Its special-case status within Problem 3.4 is recorded below."
+    },
+    {
+      "id": "AMR-109-0234",
+      "fingerprint": "c722f6b543b8e8fbb43770a787377ebf66822fe17779f394cb6552156ac164af",
+      "status": "checked",
+      "locator": "Chapter 16, Problem 3.6, PDF p. 272",
+      "note": "Read the virtual-Schottky construction problem and Min's free-product construction. Its effective route from Problem 3.3 is recorded below."
+    },
+    {
+      "id": "AMR-109-0235",
+      "fingerprint": "f126f121431ae69c21408a189357ab04f16859f6b34e2e5b444d6d609eae0002",
+      "status": "checked",
+      "locator": "Chapter 16, Problem 4.1, PDF p. 272",
+      "note": "Read the purely pseudo-Anosov surface-subgroup existence question and the Leininger–Reid near-example. Its refinement, duplicate independent formulation, and test-case geometry are recorded below."
+    },
+    {
+      "id": "AMR-109-0236",
+      "fingerprint": "dc01dee1172b34f8851588622ad0f9daf280ec361139778f6c684868d0a3031d",
+      "status": "checked",
+      "locator": "Chapter 16, Problem 4.2, PDF p. 273",
+      "note": "Read the word-hyperbolic-extension and convex-cocompact refinement for surface subgroups. Its relation to Chapter 14 and to the general non-virtually-free problem is recorded below."
+    },
+    {
+      "id": "AMR-109-0237",
+      "fingerprint": "9da407be831f6d62d3a6a6acb4eca6f1f35edac8218fc19c20777b9d7fa55fa7",
+      "status": "checked",
+      "locator": "Chapter 16, Problem 4.3, PDF p. 273",
+      "note": "Read the general non-virtually-free, purely pseudo-Anosov, hyperbolic-extension, and convex-cocompact existence questions. Its surface-group special case and reflection-group construction are recorded below."
+    },
+    {
+      "id": "AMR-109-0238",
+      "fingerprint": "f2948900eba03689cf73808c9167814d2704458bc7341effb61e8fa4ea5258ae",
+      "status": "checked",
+      "locator": "Chapter 16, Problem 4.4, PDF p. 274",
+      "note": "Read the dihedral-cycle reflection-group construction problem. The source explicitly proposes it as a route to Problem 4.3, recorded below."
+    },
+    {
+      "id": "AMR-109-0239",
+      "fingerprint": "5b8bb4ae62b3a8417a317cd68334930c300f47d7688f21bf251e57b3358b853b",
+      "status": "checked",
+      "locator": "Chapter 16, Problem 5.4, PDF p. 275",
+      "note": "Read the relative-commensurator and quasi-isometric-rigidity problem for finite-coarea Veech subgroups. Its role as a test case for geometrically finite theory is recorded below."
+    },
+    {
+      "id": "AMR-109-0240",
+      "fingerprint": "ccc96a9d4807893ff784582d798046cf9184238d0283ac04c5ca509d55004835",
+      "status": "checked",
+      "locator": "Chapter 16, Problem 5.5, PDF p. 275",
+      "note": "Read the extension of relative-commensurator calculations to other free subgroups. No distinct endpoint was supported."
+    },
+    {
+      "id": "AMR-109-0241",
+      "fingerprint": "c3b76247e3d53174e4d5762cab22183b75f85458c8e645ae78e14151acc691a3",
+      "status": "checked",
+      "locator": "Chapter 16, Problem 6.1, PDF p. 277",
+      "note": "Read the geometrical-finiteness question for Leininger–Reid subgroups and their reducible cyclic cusps. Its role in studying the closest known surface-subgroup example is recorded below."
+    },
+    {
+      "id": "AMR-109-0242",
+      "fingerprint": "4bd49c45e143f1f10ca52e1f9d1979c39d23b53c67bbd9580981517f9d4260ac",
+      "status": "checked",
+      "locator": "Chapter 16, Problem 6.2, PDF p. 278",
+      "note": "Read the large-scale geometry and quasi-isometric-rigidity questions for extensions of geometrically finite groups. Its place within the Chapter 14 program is recorded below."
+    },
+    {
+      "id": "AMR-109-0243",
+      "fingerprint": "4a72909b039b38e6bc7bd70c1e9253b442dc4bca496eaf36e5be44651cee4417",
+      "status": "checked",
+      "locator": "Chapter 17, Question 1.1, PDF p. 281",
+      "note": "Read the independently stated purely pseudo-Anosov surface-subgroup existence question. Its equivalence with Chapter 16's formulation and the stronger convex-cocompact route are recorded below."
+    }
+  ],
+  "connections": [
+    {
+      "a": "AMR-109-0203",
+      "b": "AMR-109-0230",
+      "type": "Same convex-cocompact extension question",
+      "detail": "Chapter 14, Problem 4 asks whether the surface-group extension of a convex cocompact mapping-class subgroup is word hyperbolic. Chapter 16, Problem 2.2 is the same missing direction in Farb–Mosher's theorem: word-hyperbolic extension already implies convex cocompactness, and the converse was then known only when the subgroup is free.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=247",
+          "title": "Problems on Mapping Class Groups · Chapter 14, Problem 4 (PDF p. 247)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=269",
+          "title": "Problems on Mapping Class Groups · Theorem 2.1 and Problem 2.2 (PDF pp. 269–270)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0203",
+      "b": "AMR-109-0236",
+      "type": "Refined surface-subgroup existence problem",
+      "detail": "Chapter 14, Problem 4 asks whether a convex cocompact mapping-class subgroup can be a closed surface group. Chapter 16, Problem 4.2 isolates exactly that case and adds the equivalent-if-Problem-2.2-holds formulation asking whether its surface-group extension is word hyperbolic.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=247",
+          "title": "Problems on Mapping Class Groups · Chapter 14, Problem 4 (PDF p. 247)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=273",
+          "title": "Problems on Mapping Class Groups · Chapter 16, Problem 4.2 (PDF p. 273)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0203",
+      "b": "AMR-109-0243",
+      "type": "Convex-cocompact route to a purely pseudo-Anosov surface group",
+      "detail": "A positive answer to the surface-group clause of Chapter 14, Problem 4 would give a convex cocompact closed surface subgroup. Farb–Mosher's theorem, recalled in Chapter 16, says every infinite-order element of a convex cocompact subgroup is pseudo-Anosov, so such an example would answer Chapter 17, Question 1.1 affirmatively.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=247",
+          "title": "Problems on Mapping Class Groups · convex-cocompact surface-group question (PDF p. 247)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=281",
+          "title": "Problems on Mapping Class Groups · Chapter 17, Question 1.1 (PDF p. 281)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0204",
+      "b": "AMR-109-0242",
+      "type": "Extension problem inside the geometrically finite program",
+      "detail": "Chapter 14, Problem 5 calls for a theory of geometrically finite mapping-class subgroups that includes Veech groups. Chapter 16 develops a proposed definition and Problem 6.2 asks the next structural question in that program: what large-scale geometry or quasi-isometric rigidity the surface-group extension ΓG inherits from geometrical finiteness of G.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=247",
+          "title": "Problems on Mapping Class Groups · Chapter 14, Problem 5 (PDF p. 247)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=278",
+          "title": "Problems on Mapping Class Groups · Chapter 16, Problem 6.2 (PDF p. 278)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0208",
+      "b": "AMR-109-0209",
+      "type": "Unfolding correspondence between geodesics and billiards",
+      "detail": "The chapter's unfolding construction glues copies of a polygon into a flat surface so that surface geodesics project to billiard trajectories. Thus Problem 1's closed-geodesic, counting, and ergodicity questions on flat surfaces are the geometric lifts of Problem 2's periodic-trajectory, counting, and ergodicity questions for polygonal billiards.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=255",
+          "title": "Problems on Mapping Class Groups · unfolding construction and Problems 1–2 (PDF pp. 255–256)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0211",
+      "b": "AMR-109-0218",
+      "type": "Minimal-set problem generalizes Veech classification",
+      "detail": "Problem 4 asks to classify Veech surfaces. A Veech surface has a closed SL(2,R) orbit, and the source identifies that orbit as a minimal set; it then explicitly states that Problem 11, classification of all minimal sets, generalizes the Veech-surface classification problem.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=259",
+          "title": "Problems on Mapping Class Groups · Problem 4 (PDF p. 259)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=260",
+          "title": "Problems on Mapping Class Groups · Problem 11 and stated generalization (PDF p. 260)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0211",
+      "b": "AMR-109-0224",
+      "type": "Veech dichotomy and its converse classification",
+      "detail": "Every Veech surface satisfies the dichotomy that each direction is either completely periodic or minimal and uniquely ergodic. Problem 17 asks for the converse classification of surfaces whose directions have exactly those properties; the source notes that non-Veech examples can satisfy part of the dichotomy, so this is a genuine refinement rather than a restatement of Problem 4.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=259",
+          "title": "Problems on Mapping Class Groups · Veech-surface classification, Problem 4 (PDF p. 259)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=262",
+          "title": "Problems on Mapping Class Groups · Veech dichotomy and Problem 17 (PDF pp. 262–263)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0216",
+      "b": "AMR-109-0217",
+      "type": "Orbit-closure and invariant-measure sides of the Ratner program",
+      "detail": "Problems 9 and 10 are the topological and measure-theoretic halves of the proposed Ratner analogue for the GL⁺(2,R)/SL(2,R) action: one classifies orbit closures, while the other classifies ergodic invariant measures supported on invariant sets. The source records that McMullen solved the two problems together for genus-two translation surfaces.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=259",
+          "title": "Problems on Mapping Class Groups · Problems 9–10 and genus-two result (PDF pp. 259–260)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0216",
+      "b": "AMR-109-0220",
+      "type": "Kernel-foliation candidates for orbit closures",
+      "detail": "Problem 9 asks which GL⁺(2,R) orbit closures occur. The discussion before Problem 13 constructs closed GL⁺(2,R)-invariant sets N by saturating an invariant submanifold with kernel-foliation leaves; Problem 13 asks whether these N are analytic orbifolds, what their dimension is, and when they fill an entire stratum component, making them explicit candidate structures in the orbit-closure classification.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=259",
+          "title": "Problems on Mapping Class Groups · orbit closures, Problem 9 (PDF pp. 259–260)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=261",
+          "title": "Problems on Mapping Class Groups · kernel-foliation invariant sets, Problem 13 (PDF p. 261)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0216",
+      "b": "AMR-109-0221",
+      "type": "Saddle-connection input to orbit-closure classification",
+      "detail": "The source says McMullen's classification of GL(2,R) orbit closures in H(1,1) and H(2), the genus-two instance of Problem 9, used the fact that every surface in those strata has homologous saddle connections. Problem 14 asks for exactly the configurations available on every surface in each general stratum, providing the geometric decomposition input needed to extend that orbit-closure method.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=260",
+          "title": "Problems on Mapping Class Groups · Problem 9 and McMullen's genus-two solution (PDF p. 260)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=261",
+          "title": "Problems on Mapping Class Groups · saddle-connection input and Problem 14 (PDF p. 261)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0222",
+      "b": "AMR-109-0223",
+      "type": "Exponents and Oseledets subspaces of the same cocycle",
+      "detail": "Problem 15 studies the Lyapunov exponents of the Teichmüller-geodesic-flow cocycle on H¹. The following discussion applies Oseledets' theorem to that same cocycle to obtain transverse expanding and contracting Lagrangian subspaces; Problem 16 asks for continuity and an intrinsic topological or geometric definition of those subspaces.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=261",
+          "title": "Problems on Mapping Class Groups · Lyapunov exponents, Problem 15 (PDF p. 261)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=262",
+          "title": "Problems on Mapping Class Groups · Oseledets splitting and Problem 16 (PDF p. 262)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0225",
+      "b": "AMR-109-0226",
+      "type": "Error-term refinement of quadratic asymptotics",
+      "detail": "Problem 18 asks whether every translation surface or quadratic differential has an exact leading asymptotic cL² for saddle connections and regular closed geodesics. Problem 19 assumes that quadratic law in the generic setting and asks for the smaller-order error exponent and whether it is almost-surely constant on each stratum component.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=263",
+          "title": "Problems on Mapping Class Groups · Problems 18–19 (PDF p. 263)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0231",
+      "b": "AMR-109-0234",
+      "type": "Effective construction route to virtual Schottky examples",
+      "detail": "Theorem 3.1 proves that sufficiently high powers of independent pseudo-Anosov maps generate a Schottky subgroup but does not make the threshold usable in a concrete example. Problem 3.3 asks for an algorithm producing that threshold; such an algorithm would turn the theorem into the explicit examples and constructions requested by Problem 3.6 (Schottky groups being, in particular, virtual Schottky groups).",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=270",
+          "title": "Problems on Mapping Class Groups · Theorem 3.1 and Problem 3.3 (PDF p. 270)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=272",
+          "title": "Problems on Mapping Class Groups · Problem 3.6 (PDF p. 272)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0232",
+      "b": "AMR-109-0233",
+      "type": "Whittlesey test case for the Schottky criterion",
+      "detail": "Problem 3.4 asks whether every finite-rank free subgroup whose nonidentity elements are pseudo-Anosov must be Schottky. Whittlesey's group is an infinite-rank free normal subgroup with exactly that nonidentity-element property, and Problem 3.5 asks the resulting concrete special case for each of its finite-rank subgroups.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=272",
+          "title": "Problems on Mapping Class Groups · Problems 3.4–3.5 (PDF p. 272)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0235",
+      "b": "AMR-109-0236",
+      "type": "Convex-cocompact refinement of pure pseudo-Anosov existence",
+      "detail": "Problem 4.1 asks for a closed surface subgroup all of whose nontrivial elements are pseudo-Anosov. Problem 4.2 is explicitly introduced as a refinement: require the same surface subgroup to be convex cocompact, equivalently—conditional on Problem 2.2—to have a word-hyperbolic surface-group extension.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=272",
+          "title": "Problems on Mapping Class Groups · Problem 4.1 and transition to the refinement (PDF p. 272)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=273",
+          "title": "Problems on Mapping Class Groups · Problem 4.2 (PDF p. 273)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0235",
+      "b": "AMR-109-0243",
+      "type": "Independent formulations of the same existence problem",
+      "detail": "Chapter 16, Problem 4.1 and Chapter 17, Question 1.1 ask the same mathematical question in independent contributed chapters: whether a mapping class group contains a closed surface subgroup whose every nontrivial element is pseudo-Anosov. Chapter 17 explicitly reserves 'surface subgroup' for a genus-at-least-two closed surface group, matching Chapter 16's formulation.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=272",
+          "title": "Problems on Mapping Class Groups · Chapter 16, Problem 4.1 (PDF p. 272)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=281",
+          "title": "Problems on Mapping Class Groups · Chapter 17, Question 1.1 (PDF p. 281)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0237",
+      "b": "AMR-109-0238",
+      "type": "Reflection-group construction proposed for the existence problem",
+      "detail": "Problem 4.3 asks for a non-virtually-free finitely generated mapping-class subgroup whose nontorsion elements are pseudo-Anosov, with stronger hyperbolic-extension or convex-cocompact variants. The source then develops polygon reflection groups from cycles of dihedral subgroups, and Problem 4.4 asks whether this construction injects and answers any clause of 4.3.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=273",
+          "title": "Problems on Mapping Class Groups · Problem 4.3 and reflection-group proposal (PDF p. 273)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=274",
+          "title": "Problems on Mapping Class Groups · Problem 4.4 (PDF p. 274)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0236",
+      "b": "AMR-109-0237",
+      "type": "Surface-group case of the non-virtually-free program",
+      "detail": "A closed surface group is finitely generated and not virtually free. Consequently, the purely pseudo-Anosov, word-hyperbolic-extension, and convex-cocompact surface subgroups sought in Problem 4.2 are the surface-group special cases of the three parallel existence questions in Problem 4.3.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=273",
+          "title": "Problems on Mapping Class Groups · Problems 4.2–4.3 (PDF p. 273)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0204",
+      "b": "AMR-109-0239",
+      "type": "Veech test case for geometrically finite extension theory",
+      "detail": "Chapter 14, Problem 5 asks for geometrically finite mapping-class subgroups broad enough to include Veech groups. Chapter 16 verifies finite-coarea Veech groups as examples of its proposed definition, while Problem 5.4 asks whether their surface-group extensions have the finite-index relative-commensurator behavior that gives quasi-isometric rigidity in the convex-cocompact case.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=247",
+          "title": "Problems on Mapping Class Groups · Chapter 14, Problem 5 (PDF p. 247)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=275",
+          "title": "Problems on Mapping Class Groups · Chapter 16, Problem 5.4 (PDF p. 275)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=277",
+          "title": "Problems on Mapping Class Groups · Veech groups as geometrically finite examples (PDF p. 277)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0235",
+      "b": "AMR-109-0241",
+      "type": "Geometric-finiteness test for the closest known example",
+      "detail": "Problem 4.1 identifies the Leininger–Reid surface subgroups as the closest known attempt: all but one conjugacy class (up to powers) is pseudo-Anosov. Problem 6.1 asks whether precisely these groups are geometrically finite with their exceptional reducible cyclic subgroups serving as cusp groups, testing whether the near-example has the Kleinian-style structure proposed in Chapter 16.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=272",
+          "title": "Problems on Mapping Class Groups · Problem 4.1 and Leininger–Reid near-example (PDF p. 272)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=277",
+          "title": "Problems on Mapping Class Groups · Problem 6.1 (PDF p. 277)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,509 @@
+{
+  "date": "2026-11-26",
+  "source": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf",
+  "edition": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf",
+  "reviews": [
+    {
+      "id": "AMR-109-0163",
+      "fingerprint": "845e24aeb1a5e86b4102d2bf06ea559ca9c3484b97015f72250f43a50e5878c1",
+      "status": "checked",
+      "locator": "Problem 2.6, PDF p. 156",
+      "note": "Read the fixed-manifold Heegaard-distance bound and its algorithmic objective. The neighboring problems concern distance computation, but the source states no implication precise enough for a new edge."
+    },
+    {
+      "id": "AMR-109-0164",
+      "fingerprint": "89e9c05a3396460bae04741b0116a82a693035de665f346408ceb705a5224048",
+      "status": "checked",
+      "locator": "Problem 2.7, PDF p. 157",
+      "note": "Read the structural problem for the handlebody subgroup. Its subgroup-intersection specialization in Problem 2.8 is recorded below."
+    },
+    {
+      "id": "AMR-109-0165",
+      "fingerprint": "a3dfcad175cf8dd7647475e78e2c9497bc0001230ee467235c0042a05ba404ad",
+      "status": "checked",
+      "locator": "Problem 2.8, PDF p. 157",
+      "note": "Read the generator problem for the intersections of the handlebody group with the Torelli group and Johnson kernel. The supported relationship is recorded below."
+    },
+    {
+      "id": "AMR-109-0166",
+      "fingerprint": "d1334875a7bc7d4648c8b28bf1f5f1e3446b5ddd23d40a14feb402c922e994d4",
+      "status": "checked",
+      "locator": "Problem 2.9, PDF p. 157",
+      "note": "Read the mapping-class-group structure question for graph-manifold Heegaard splittings. No distinct live catalog endpoint was supported."
+    },
+    {
+      "id": "AMR-109-0167",
+      "fingerprint": "f03e1007fb918357774185a36635e2251fcae872ef7054c4ab108a2f30db0ec8",
+      "status": "checked",
+      "locator": "Problem 2.10, PDF p. 158",
+      "note": "Read the automorphism-rigidity question for complexes attached to normal subgroups. No precise relationship to another live statement was established beyond the preceding examples."
+    },
+    {
+      "id": "AMR-109-0168",
+      "fingerprint": "8a6aebcb32ce3192d83be504e0b99cef82bd44f51e17c64af8c8c365cce6ba50",
+      "status": "checked",
+      "locator": "Problem 2.11, PDF p. 158",
+      "note": "Read the proposal to redefine Heegaard distance using the Hatcher–Thurston, pants, or related complexes. No distinct endpoint was supported beyond a methodological alternative."
+    },
+    {
+      "id": "AMR-109-0169",
+      "fingerprint": "f3ae93bad87bafd4552a3b96ede55366ab924b0317fe7b1bd23db70e31b097b9",
+      "status": "checked",
+      "locator": "Problem 2.12, PDF p. 159",
+      "note": "Read the construction and recognition questions for bundle-related Heegaard splittings. Its uniqueness specialization and virtual-fibering application are recorded below."
+    },
+    {
+      "id": "AMR-109-0170",
+      "fingerprint": "01826ca219851551d6ef3c36bceeb79c440de60c324d6c152d8a20e9b606ac3f",
+      "status": "checked",
+      "locator": "Problem 2.13, PDF p. 159",
+      "note": "Read the uniqueness question for bundle-related splittings, including the known trivial-bundle case. The supported relationship to Problem 2.12 is recorded below."
+    },
+    {
+      "id": "AMR-109-0171",
+      "fingerprint": "c9609903c08f9bdb641e1037b340e02623152f909d5ef8c8826d3d6b57f4c21b",
+      "status": "checked",
+      "locator": "Problem 2.14, PDF p. 159",
+      "note": "Read the proposed use of distance and bundle-related Heegaard structure to study virtual fibering. The construction it depends on is recorded below."
+    },
+    {
+      "id": "AMR-109-0172",
+      "fingerprint": "88a173f69fd1bb47bb903699a924981f92d8f9ba763b54fb97b86846a73ddbcb",
+      "status": "checked",
+      "locator": "Problem 3.1, PDF pp. 160–161",
+      "note": "Read the computational search for finite nonsymplectic quotients and the detailed symmetric-group strategy. Its generalization, geometric alternative, and downstream double-coset use are recorded below."
+    },
+    {
+      "id": "AMR-109-0173",
+      "fingerprint": "c8a89aaf321517849a02ea94976ce93b005e86e45a8b2914bd05250019a24958",
+      "status": "checked",
+      "locator": "Problem 3.2, PDF p. 160",
+      "note": "Read the broader representation problem allowing finite or infinite images. Its finite specialization and downstream role are recorded below."
+    },
+    {
+      "id": "AMR-109-0174",
+      "fingerprint": "b370cf07cd22939aa22610de458e091d593c446fb8cb9b78995ea2e0eabf2c04",
+      "status": "checked",
+      "locator": "Problem 3.3, PDF pp. 160–161",
+      "note": "Read the mapping-class-group linearity question and known cases. The candidate-construction subproblem is recorded below."
+    },
+    {
+      "id": "AMR-109-0175",
+      "fingerprint": "f45fcc686f5efdd490ac263dbd22769c426e997cb920c9bc9e058821c8ff1b9f",
+      "status": "checked",
+      "locator": "Problem 3.4, PDF p. 160",
+      "note": "Read the request for a candidate faithful finite-dimensional representation. Its role as the concrete first step toward Problem 3.3 is recorded below."
+    },
+    {
+      "id": "AMR-109-0176",
+      "fingerprint": "f8145972325055a40cfeb54817930546044786b2b2bb6c6495ffb7937015fbec",
+      "status": "checked",
+      "locator": "Problem 3.5, PDF p. 161",
+      "note": "Read the quotient-complex route to nonsymplectic representations. The source presents it as a geometric alternative to Problem 3.1 and as an input to Problem 3.6."
+    },
+    {
+      "id": "AMR-109-0177",
+      "fingerprint": "a22a33f1fe753d275c7cd9cc7967777e487f6dd556f106a6c74081624e9ac436",
+      "status": "checked",
+      "locator": "Problem 3.6, PDF p. 162",
+      "note": "Read the proposal to use new quotients to study Heegaard double cosets and stabilization. Its three proposed inputs and subgroup restriction are recorded below."
+    },
+    {
+      "id": "AMR-109-0178",
+      "fingerprint": "f207ba80f52d1e039ae38c00fc0f1bc69243562046e8c7ee77e4098f8421a824",
+      "status": "checked",
+      "locator": "Problem 3.7, PDF p. 162",
+      "note": "Read the Torelli- and Johnson-kernel double-coset problem. The supported restriction of Problem 3.6 is recorded below."
+    },
+    {
+      "id": "AMR-109-0179",
+      "fingerprint": "1fe3930e971cdbb2c513d83196f813ced81204ab14ecb1a11dd10f0c37b62f92",
+      "status": "checked",
+      "locator": "Problem 1, PDF pp. 176–177",
+      "note": "Read the classification problem for the sets Cχ,θ and its positive-path formulation. The bijectivity bridge and negative-canonical-class specialization are recorded below."
+    },
+    {
+      "id": "AMR-109-0180",
+      "fingerprint": "8e96cf1791b8c0fc121f5dd40a5751748204872c7bb5fcf298951aa8a7bc27ea",
+      "status": "checked",
+      "locator": "Problem 2, PDF p. 177",
+      "note": "Read the request to prove the canonical inclusion from symplectic manifolds to Cχ,θ is onto. Its role in making Problem 1 a classification theorem is recorded below."
+    },
+    {
+      "id": "AMR-109-0181",
+      "fingerprint": "815fc806c7c17d6a02cd701fc4c225a9d7573fdb94c2931f7195412539784bc5",
+      "status": "checked",
+      "locator": "Problem 3, PDF pp. 177–178",
+      "note": "Read the additive construction problem for asymptotic pencil data. No distinct live endpoint was supported beyond removing an auxiliary subclass."
+    },
+    {
+      "id": "AMR-109-0182",
+      "fingerprint": "d1648ca4c2c0e4605955c54280fe66c353139a0692cbc7d7dd1e7e38773409a9",
+      "status": "checked",
+      "locator": "Problem 4, PDF p. 178",
+      "note": "Read the request to recover the θ<0 classification through Cχ,θ. The exact specialization of Problem 1 is recorded below."
+    },
+    {
+      "id": "AMR-109-0183",
+      "fingerprint": "2ba7135e0cb35ef7a923bfdf3390ec60dde136c3eea7dcf1526128f35b8b8593",
+      "status": "checked",
+      "locator": "Problem 5, PDF p. 178",
+      "note": "Read the monodromy problem for K(ω)=0 Lefschetz fibrations. Its explicitly related algebraic-surface comparison is recorded below."
+    },
+    {
+      "id": "AMR-109-0184",
+      "fingerprint": "67a431e8835a537329bd13abc28891e25ab51edbb2f4113cfbd10cbede8ca7d9",
+      "status": "checked",
+      "locator": "Problem 6, PDF p. 178",
+      "note": "Read the search for monodromy features distinguishing algebraic surfaces, including the three stated motivations. The supported relationship is recorded below."
+    },
+    {
+      "id": "AMR-109-0185",
+      "fingerprint": "92badb1bde66c02f5984dcb529cefbff41ba5874fcd6a5dce22d6b396a860ac5",
+      "status": "checked",
+      "locator": "Problem 1.1, PDF p. 211",
+      "note": "Read the dependence of the exponential model on marked Riemann-surface structure. No distinct live endpoint was supported."
+    },
+    {
+      "id": "AMR-109-0186",
+      "fingerprint": "5f902c4366d119cf2710b1858abfcb1cdc63452fca8a10fb49f87e8fb68b193d",
+      "status": "checked",
+      "locator": "Conjecture 2.1, PDF p. 215",
+      "note": "Read the conjectural description of mapping-class-invariant measurable forms. The source explicitly says Conjecture 2.2 generalizes it."
+    },
+    {
+      "id": "AMR-109-0187",
+      "fingerprint": "ee98d93bf12d950a9de063993abd3e6f4e8f8548bb1fb5a2b7547aa1973eae81",
+      "status": "checked",
+      "locator": "Conjecture 2.2, PDF pp. 215–216",
+      "note": "Read the invariant differential-operator conjecture. Its stated generalization of Conjecture 2.1 is recorded below."
+    },
+    {
+      "id": "AMR-109-0188",
+      "fingerprint": "a3d126b1dbe2210af9edbddc493444a07001d44072539ed36127fe03f083bef8",
+      "status": "checked",
+      "locator": "Problem 2.2, PDF p. 216",
+      "note": "Read the irreducible-decomposition problem and the explicit U(1), torus model. The nonabelian geometric-interpretation refinement is recorded below."
+    },
+    {
+      "id": "AMR-109-0189",
+      "fingerprint": "e1d5c154d44529eef2886c234645e8c3fb294b88870bb717f4cff55507f009d5",
+      "status": "checked",
+      "locator": "Problem 2.3, PDF p. 216",
+      "note": "Read the request for a geometric interpretation of irreducible constituents for compact nonabelian groups. Its dependence on the decomposition program is recorded below."
+    },
+    {
+      "id": "AMR-109-0190",
+      "fingerprint": "921b44634d3d16e77a10047fdaf4f2cd827e80294254bf1a943b8457ce948a78",
+      "status": "checked",
+      "locator": "Conjecture 2.3, PDF p. 217",
+      "note": "Read the free-group outer-automorphism ergodicity conjecture and its proved SU(2)-type case. No distinct live endpoint was supported."
+    },
+    {
+      "id": "AMR-109-0191",
+      "fingerprint": "3785d7574304e52d81762e0af13780f2951df8ae0a892c0300bb56c700f7ee23",
+      "status": "checked",
+      "locator": "Problem 2.4, PDF p. 218",
+      "note": "Read the orbit-density characterization problem and its boundary-surface examples. No precise implication to another live statement was established."
+    },
+    {
+      "id": "AMR-109-0192",
+      "fingerprint": "4317f410ca8af636a1b7c28d6ac8363bb347a18652f096e2eb9f097dfaf1ac76",
+      "status": "checked",
+      "locator": "Problem 2.5, PDF p. 218",
+      "note": "Read the request for a pseudo-Anosov map that is nonergodic on the SU(2) character variety. No distinct live endpoint was supported."
+    },
+    {
+      "id": "AMR-109-0193",
+      "fingerprint": "081f9cfd501dc6f465f1266167f9b3d81c988da0366fac032c3a4e04a12c6b78",
+      "status": "checked",
+      "locator": "Conjecture 3.1, PDF p. 220",
+      "note": "Read the ergodicity conjecture for nonextremal Euler-class components. The adjacent action-dimension question is motivated by the same component but is not a stated implication."
+    },
+    {
+      "id": "AMR-109-0194",
+      "fingerprint": "42ff683af366d2fcccc78d4c7d39afdfe0c4f7f1678afc2d8729a6ff6c53dc13",
+      "status": "checked",
+      "locator": "Problem 3.1, PDF p. 220",
+      "note": "Read the minimal-dimensional compatible mapping-class action problem. No distinct live endpoint was supported."
+    },
+    {
+      "id": "AMR-109-0195",
+      "fingerprint": "b48cc2b832c85f467cfaf385e30f675db4117c71f72644f238f6014bd983e8e8",
+      "status": "checked",
+      "locator": "Problem 3.2, PDF p. 221",
+      "note": "Read the properness criterion problem for the simple marked length spectrum. No precise relationship to another live statement was established."
+    },
+    {
+      "id": "AMR-109-0196",
+      "fingerprint": "13bf156714749ad7c9c88ae39962fc43aac3951ff342a39ca9a5ff1ecdbdc6e7",
+      "status": "checked",
+      "locator": "Problem 3.3, PDF p. 222",
+      "note": "Read the ergodic-behavior problem for real-character level sets above boundary trace two. No distinct live endpoint was supported."
+    },
+    {
+      "id": "AMR-109-0197",
+      "fingerprint": "e2e31b15a77e42d81d898827f2efc94738a8cdd4233e321a099a6a049b396df6",
+      "status": "checked",
+      "locator": "Problem 3.4, PDF p. 223",
+      "note": "Read the orbit-closure problem joining unitary and quasi-Fuchsian regimes. No distinct live endpoint was supported by a stated implication."
+    },
+    {
+      "id": "AMR-109-0198",
+      "fingerprint": "3ea70cbb242ec725ee85ab24ee827797675a3afc9bd4b25e4dd467df448674c0",
+      "status": "checked",
+      "locator": "Problem 3.6, PDF p. 225",
+      "note": "Read the higher-rank substitute for convex cocompactness and proper energy. No distinct live endpoint was supported."
+    },
+    {
+      "id": "AMR-109-0199",
+      "fingerprint": "de8a3e29319f6bc928c18f325cf863c1aa43f4cbb830a4f8e23c69c0595c4bba",
+      "status": "checked",
+      "locator": "Conjecture 3.2, PDF p. 226",
+      "note": "Read the surjectivity conjecture for singular uniformizations at k=1 and dense-image representations. No distinct live endpoint was supported."
+    },
+    {
+      "id": "AMR-109-0200",
+      "fingerprint": "cbf3e34addf247128cac7c6f054ff70277f66bdc7d5989ab10c32da0ebc0421e",
+      "status": "checked",
+      "locator": "Problem 1, PDF p. 241",
+      "note": "Read the metric-completion problem for the Gromov boundary of the curve complex. Its boundary-metric input to the current problem is recorded below."
+    },
+    {
+      "id": "AMR-109-0201",
+      "fingerprint": "3c00dfabaf7cfad58af892c9e0911a73a4a728ece852a8a2b79f5d4fee02a1a0",
+      "status": "checked",
+      "locator": "Problem 2, PDF p. 242",
+      "note": "Read the equivalence question between uniform curve-complex progress and compact projection in moduli space. No distinct live endpoint was supported."
+    },
+    {
+      "id": "AMR-109-0202",
+      "fingerprint": "1fbf9201226e4716de171b21ec026729c43bca7ab1f8395ecb05a0911c7fd062",
+      "status": "checked",
+      "locator": "Problem 3, PDF p. 245",
+      "note": "Read the mapping-class geodesic-current problem and its absolute-continuity clause. The latter explicitly uses the boundary metrics studied in Problem 1."
+    }
+  ],
+  "connections": [
+    {
+      "a": "AMR-109-0164",
+      "b": "AMR-109-0165",
+      "type": "Subgroup-intersection specialization",
+      "detail": "Problem 2.7 asks for structural information and usable generators for the handlebody subgroup H_g. Problem 2.8 narrows that program to the intersections H_g∩I_g and H_g∩K_g, because those intersections control Heegaard descriptions of homology 3-spheres.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=157",
+          "title": "Mapping Class Groups and Moduli Spaces · Problems 2.7–2.8 (PDF p. 157)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0169",
+      "b": "AMR-109-0170",
+      "type": "Uniqueness subproblem for bundle-related splittings",
+      "detail": "Problem 2.12 constructs the bundle-related Heegaard splitting associated to a surface-bundle monodromy and asks how to recognize and reverse that construction. Problem 2.13 isolates its uniqueness question, starting from the known unique splitting of the trivial bundle S_g×S¹.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=159",
+          "title": "Mapping Class Groups and Moduli Spaces · Problems 2.12–2.13 (PDF p. 159)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0169",
+      "b": "AMR-109-0171",
+      "type": "Heegaard-structure route to virtual fibering",
+      "detail": "Problem 2.12 asks how a bundle-related Heegaard splitting is produced from, and can be reversed to recover, a surface bundle. Problem 2.14 proposes using the distance and special form of exactly those splittings to detect whether a nonfibered 3-manifold could become fibered in a finite cover.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=159",
+          "title": "Mapping Class Groups and Moduli Spaces · Problems 2.12 and 2.14 (PDF p. 159)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0172",
+      "b": "AMR-109-0173",
+      "type": "Finite specialization of the representation search",
+      "detail": "Problem 3.2 asks for any finite or infinite representation of M_g that does not factor through Sp(2g,ℤ). Problem 3.1 is its computational finite-image specialization, proposing a systematic search through finite quotients and explicit symmetric-group images.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=160",
+          "title": "Mapping Class Groups and Moduli Spaces · Problems 3.1–3.2 (PDF p. 160)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0174",
+      "b": "AMR-109-0175",
+      "type": "Candidate construction before faithfulness",
+      "detail": "Problem 3.3 asks whether the remaining mapping class groups admit faithful finite-dimensional matrix representations. Because no candidate was known in genus at least three, Problem 3.4 extracts the concrete preliminary task of constructing a plausible representation before faithfulness can be tested.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=160",
+          "title": "Mapping Class Groups and Moduli Spaces · Problems 3.3–3.4 (PDF p. 160)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0172",
+      "b": "AMR-109-0176",
+      "type": "Geometric alternative to quotient enumeration",
+      "detail": "Problem 3.1 proposes a direct computational search for nonsymplectic finite quotients. Problem 3.5 is introduced as a more geometric alternative: quotient a natural curve complex and use the induced action to construct nonfaithful representations not factoring through the standard symplectic action.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=161",
+          "title": "Mapping Class Groups and Moduli Spaces · Problem 3.5 as an alternative to 3.1 (PDF p. 161)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0172",
+      "b": "AMR-109-0177",
+      "type": "Finite-quotient input to Heegaard invariants",
+      "detail": "Problem 3.1 seeks workable finite quotients of M_g beyond Sp(2g,ℤ). Problem 3.6 explicitly proposes feeding such quotients into the handlebody double coset HφH; finite images make the image of H computable and may distinguish stabilization and minimal-genus behavior.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=161",
+          "title": "Mapping Class Groups and Moduli Spaces · proposed inputs to Problem 3.6 (PDF p. 161)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=162",
+          "title": "Mapping Class Groups and Moduli Spaces · Problem 3.6 (PDF p. 162)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0173",
+      "b": "AMR-109-0177",
+      "type": "Representation input to Heegaard invariants",
+      "detail": "Problem 3.2 asks for nonsymplectic representations with finite or infinite image. Problem 3.6 is conditioned on having such representations and asks whether their images of the handlebody double coset can distinguish inequivalent or stabilized Heegaard splittings.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=161",
+          "title": "Mapping Class Groups and Moduli Spaces · Problems 3.2 and 3.6 dependency (PDF p. 161)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=162",
+          "title": "Mapping Class Groups and Moduli Spaces · Problem 3.6 (PDF p. 162)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0176",
+      "b": "AMR-109-0177",
+      "type": "Quotient-complex input to double-coset study",
+      "detail": "Problem 3.5 seeks representations produced from natural quotient complexes. The source then lists an answer to 3.5 alongside answers to 3.1 or 3.2 as an input for Problem 3.6, where the resulting quotient is applied to HφH.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=161",
+          "title": "Mapping Class Groups and Moduli Spaces · Problem 3.5 and stated transition to 3.6 (PDF p. 161)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=162",
+          "title": "Mapping Class Groups and Moduli Spaces · Problem 3.6 (PDF p. 162)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0177",
+      "b": "AMR-109-0178",
+      "type": "Torelli and Johnson-kernel restriction",
+      "detail": "Problem 3.6 studies the general handlebody double coset HφH in M_g using new quotients. Problem 3.7 restricts the same program to homology-sphere gluing maps in I_g or K_g, replacing H by the intersections I_g∩H_g or K_g∩H_g.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=162",
+          "title": "Mapping Class Groups and Moduli Spaces · Problems 3.6–3.7 (PDF p. 162)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0179",
+      "b": "AMR-109-0180",
+      "type": "Surjectivity bridge to symplectic classification",
+      "detail": "Problem 1 asks for techniques to describe the mapping-class quotient sets Cχ,θ. Problem 2 targets the technical gap needed to turn that description into a classification of symplectic 4-manifolds: prove that the canonical inclusion Xχ,θ→Cχ,θ is a bijection.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=176",
+          "title": "Mapping Class Groups and Moduli Spaces · Cχ,θ classification and Problem 1 (PDF p. 176)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=177",
+          "title": "Mapping Class Groups and Moduli Spaces · Problem 2 on the canonical inclusion (PDF p. 177)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0179",
+      "b": "AMR-109-0182",
+      "type": "Negative-canonical-class specialization",
+      "detail": "Problem 1 asks to describe Cχ,θ for arbitrary invariants. Problem 4 specializes that program to θ<0 and asks it to reproduce the known classification of symplectic 4-manifolds with ω·K(ω)<0 as rational or ruled complex surfaces.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=176",
+          "title": "Mapping Class Groups and Moduli Spaces · Problem 1 on Cχ,θ (PDF p. 176)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=178",
+          "title": "Mapping Class Groups and Moduli Spaces · Problem 4, θ<0 specialization (PDF p. 178)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0183",
+      "b": "AMR-109-0184",
+      "type": "Calabi–Yau boundary case versus algebraic locus",
+      "detail": "Problem 5 asks for the monodromy structure of Lefschetz fibrations when K(ω)=0. The source immediately presents Problem 6 as the related broader comparison: identify monodromy features that distinguish complex algebraic surfaces inside all symplectic 4-manifolds.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=178",
+          "title": "Mapping Class Groups and Moduli Spaces · Problems 5–6 (PDF p. 178)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0186",
+      "b": "AMR-109-0187",
+      "type": "Invariant-operator generalization",
+      "detail": "Conjecture 2.1 says the invariant measurable differential forms are generated by the natural symplectic forms. Conjecture 2.2 is explicitly introduced as a generalization: every differential operator commuting with the mapping-class action should be scalar.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=215",
+          "title": "Mapping Class Groups and Moduli Spaces · Conjecture 2.1 and transition to 2.2 (PDF p. 215)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=216",
+          "title": "Mapping Class Groups and Moduli Spaces · Conjecture 2.2 (PDF p. 216)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0188",
+      "b": "AMR-109-0189",
+      "type": "Nonabelian geometric refinement of decomposition",
+      "detail": "Problem 2.2 asks to decompose the nonconstant L² representation into irreducible mapping-class representations and works out a geometric covering-space description for U(1) on the torus. Problem 2.3 asks for the analogous geometric interpretation of the irreducible constituents for compact nonabelian G.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=216",
+          "title": "Mapping Class Groups and Moduli Spaces · Problems 2.2–2.3 (PDF p. 216)"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0200",
+      "b": "AMR-109-0202",
+      "type": "Boundary metric underlying absolute continuity",
+      "detail": "Problem 1 asks for the metric completion of the Gromov boundary ∂C(S) with its natural visual metrics δ. Problem 3 defines mapping-class geodesic currents on ∂C(S)²−Δ and asks whether a distinguished absolutely continuous current is determined by Hausdorff measure for one of those same δ metrics.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=241",
+          "title": "Mapping Class Groups and Moduli Spaces · Problem 1 on the boundary metric completion (PDF p. 241)"
+        },
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=245",
+          "title": "Mapping Class Groups and Moduli Spaces · Problem 3 on currents and Hausdorff boundary measure (PDF p. 245)"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,32 @@
+{
+  "date": "2026-12-03",
+  "source": "https://arxiv.org/abs/2608.12237",
+  "reviews": [
+    {
+      "id": "OPG-60006",
+      "fingerprint": "8d17ea1865f37353d47b3003551673ef2adcd42ac5065c42a71702fa52453f0d",
+      "status": "checked",
+      "locator": "Pejić, On the Turán Density of C₁₀ in the Hypercube, v2, §1, Theorems 1.1 and 1.2.",
+      "note": "The first theorem compares edge densities in the same hypercube model. The second constructs 10-cycle-free graphs keeping more than one eighth of the edges. The comparison gives a one-way transfer of upper bounds."
+    }
+  ],
+  "connections": [
+    {
+      "a": "EP-666",
+      "b": "OPG-60006",
+      "type": "Bound transfer",
+      "detail": "Pejić proved that the limiting fraction of hypercube edges one can keep while avoiding 10-cycles is at most the corresponding fraction for 6-cycles. Every upper bound for the 6-cycle problem therefore also bounds the 10-cycle problem. Eriksson’s certificate reports an upper bound of 0.36041887 for both. The exact 10-cycle density remains open.",
+      "sources": [
+        {
+          "title": "Pejić · Theorem 1.1, comparison of 6- and 10-cycles",
+          "url": "https://arxiv.org/html/2608.12237v2#S1"
+        },
+        {
+          "title": "Eriksson · Four-dimensional cube certificate",
+          "url": "https://github.com/lluiseriksson/hypercube-edge-c6-q4"
+        }
+      ]
+    }
+  ],
+  "edition": "https://arxiv.org/html/2608.12237v2"
+}

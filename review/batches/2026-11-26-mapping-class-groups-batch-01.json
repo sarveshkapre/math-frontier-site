@@ -1,0 +1,421 @@
+{
+  "date": "2026-11-26",
+  "source": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf",
+  "edition": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf",
+  "reviews": [
+    {
+      "id": "AMR-109-0001",
+      "fingerprint": "d087ad8f9d967c5a8c1807d721d85f20b5a0d6d15e1fccb9b8c2f1d18a19f3b4",
+      "status": "checked",
+      "locator": "Problem 1.1, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0002",
+      "fingerprint": "082c0a315006ce0c2511f5e89a2b0f5d8ee67f46c669b3888f5adbbc441fb6cb",
+      "status": "checked",
+      "locator": "Problem 2.1, final online edition",
+      "note": "Read Problem 2.1 and the introduction to Problems 2.2–2.3. Verified that the proposed Morse-theoretic study of the Torelli space Y_g is intended as an approach to the finiteness properties of I_g."
+    },
+    {
+      "id": "AMR-109-0003",
+      "fingerprint": "6d465162e7108aeed698be8f2b2755fc436fa3d7fedcfa7dbd7a8c88eabc9220",
+      "status": "checked",
+      "locator": "Problem 2.2, final online edition",
+      "note": "Read Problem 2.2 and its surrounding construction. Verified both its role as the proposed Morse-theoretic route to Problem 2.1 and the completion required by Problem 2.3 to repair the nonproperness of L."
+    },
+    {
+      "id": "AMR-109-0004",
+      "fingerprint": "7c784b2534e627a09b8ca78f8e2484ea3ae724453d6cc7f63df55e7bc8ad7d3f",
+      "status": "checked",
+      "locator": "Problem 2.3, final online edition",
+      "note": "Read Problem 2.3 and the preceding obstruction. Verified that completing Y_g is proposed specifically so the Morse function from Problem 2.2 becomes proper."
+    },
+    {
+      "id": "AMR-109-0005",
+      "fingerprint": "046bbeb2f211828b43f58e586aea4590a3b09465a88a3791c49e81f98271e1e9",
+      "status": "checked",
+      "locator": "Problem 3.1, final online edition",
+      "note": "Read Problem 3.1 and the action-dimension discussion. Verified that Problem 3.2 supplies the explicit obstructor construction proposed to prove the expected lower bound."
+    },
+    {
+      "id": "AMR-109-0006",
+      "fingerprint": "4254f06008172369d79cd321a01c9e428e6931649bccfc7a92923e1eb10568f3",
+      "status": "checked",
+      "locator": "Problem 3.2, final online edition",
+      "note": "Read Problem 3.2 and its setup. Verified that a (6g−8)-obstructor and expanding map would force action dimension at least 6g−6, matching the upper bound in Problem 3.1."
+    },
+    {
+      "id": "AMR-109-0007",
+      "fingerprint": "41feabfa5bc1770cf225a20c6892133e5a87fe682bb2fadd3de1c4db6e3ea4e7",
+      "status": "checked",
+      "locator": "Problem 4.1, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0008",
+      "fingerprint": "e2b3c82a77b2eb2ee7c78bfead64cb2111d6f0430c9c85cd9f56e994dcf2a443",
+      "status": "checked",
+      "locator": "Question 2.1, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0009",
+      "fingerprint": "d491127adab58025e5ac4e6eddb40e8fa47c65ccc7350c4151de216a54b50143",
+      "status": "checked",
+      "locator": "Problem 2.2, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0010",
+      "fingerprint": "efa1bb61e2bb36f1a115cff24d6c68362e909886f3856d7c02a818d797ef9412",
+      "status": "checked",
+      "locator": "Problem 2.3, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0011",
+      "fingerprint": "4354b87946e4d482bceaf6f095a6c9796e99768b55301579e1fe72a2a5669918",
+      "status": "checked",
+      "locator": "Question 2.5, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0012",
+      "fingerprint": "140c149e3e577fa7af9fdcacc565f360d67207658ab2f1d6cb2347893d43e9bb",
+      "status": "checked",
+      "locator": "Problem 2.6, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0013",
+      "fingerprint": "fb87ab5f43f4336e13f97d8e3576dd3a00e9eecf52431fcbd6b192e277ce5dc0",
+      "status": "checked",
+      "locator": "Question 2.8, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0014",
+      "fingerprint": "a62e87f5268833a1f4b48db411767dd3a9f4bd546505183e2f30dcd460254f36",
+      "status": "checked",
+      "locator": "Question 2.9, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0015",
+      "fingerprint": "e695489f62a8613ae9e4f9a0152fb26cfe55542c9a989ffcae6213a1d3817b43",
+      "status": "checked",
+      "locator": "Problem 2.12, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0016",
+      "fingerprint": "6c31370784c288e1144b59c66b3f59e56a65b9e83627f771b71aef56af5817a6",
+      "status": "checked",
+      "locator": "Problem 2.14, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0017",
+      "fingerprint": "5829f9bffed2e1a27327c9ee0ec95e72792ee1bae26c689c2c312a3adfd05fd5",
+      "status": "checked",
+      "locator": "Problem 2.15, final online edition",
+      "note": "Read Problem 2.15 and the surrounding extremal-automorphism discussion. Verified the special-property refinement in Problem 2.16 and the nonarithmetic specialization in Problem 2.17."
+    },
+    {
+      "id": "AMR-109-0018",
+      "fingerprint": "2437fa6ccdcb51aea84a50021572a6b12557aee5d43faafaf28cc0c051cfa654",
+      "status": "checked",
+      "locator": "Problem 2.16, final online edition",
+      "note": "Read Problem 2.16 and the surrounding refinements. Verified that Problem 2.17 asks for the same special-group bounds and frequency questions restricted to nonarithmetic surfaces."
+    },
+    {
+      "id": "AMR-109-0019",
+      "fingerprint": "3fe76be58e2e5c2ff3d99fb84e93a739a7dc46289546527255a8569da192f310",
+      "status": "checked",
+      "locator": "Problem 2.17, final online edition",
+      "note": "Read Problem 2.17 and its model theorem. Verified that it specializes the frequency program of Problem 2.15 and the constrained-automorphism program of Problem 2.16 to nonarithmetic surfaces."
+    },
+    {
+      "id": "AMR-109-0020",
+      "fingerprint": "31813ada47799752157c5c2567aa0e6ecc04e3d88829e7ed9d18ac78378f0954",
+      "status": "checked",
+      "locator": "Problem 2.19, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0021",
+      "fingerprint": "da7078b3ff3104d4e617d47a0f922072bda6bab85ca3e923f30d2948b82fc309",
+      "status": "checked",
+      "locator": "Question 2.20, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0022",
+      "fingerprint": "3db58211d9643533210771c1cdb73af40d4c6521b464a8306965e49d2ed534a8",
+      "status": "checked",
+      "locator": "Question 3.1, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0023",
+      "fingerprint": "cf1cf1d5992c2733da3b873470148320da82a155130c7fd7e70bec7c3f8adeac",
+      "status": "checked",
+      "locator": "Problem 3.2, final online edition",
+      "note": "Read Problem 3.2 and the transition to Problem 3.3. Verified that conjugator-length bounds are presented as an approach to the conjugacy problem but explicitly would not by themselves yield the polynomial-time algorithm."
+    },
+    {
+      "id": "AMR-109-0024",
+      "fingerprint": "c9587789ed5a60a837b55c4166caad3871e2a4f628dc3deceb51b327aa56526d",
+      "status": "checked",
+      "locator": "Problem 3.3, final online edition",
+      "note": "Read Problem 3.3 and the preceding discussion. Verified the qualified relationship to Problem 3.2: a length bound is relevant but insufficient for fast conjugacy."
+    },
+    {
+      "id": "AMR-109-0025",
+      "fingerprint": "0754ac76fdc384037103ba5c581f74b0f7ab166d7ef179c8cfea2194426185cf",
+      "status": "checked",
+      "locator": "Question 3.4, final online edition",
+      "note": "Read Question 3.4 and the surrounding definition. Verified that Question 3.5 is explicitly introduced as a related but different almost-convexity question for Teichmüller space."
+    },
+    {
+      "id": "AMR-109-0026",
+      "fingerprint": "a0f4c27ed0fff5902403c5ed16c490dd6025c23b830f646d7946f656c4c90abc",
+      "status": "checked",
+      "locator": "Question 3.5, final online edition",
+      "note": "Read Question 3.5 and its introduction. Verified it as the geometric-space analogue, explicitly distinguished from group almost convexity in Question 3.4."
+    },
+    {
+      "id": "AMR-109-0027",
+      "fingerprint": "0ef5ae148e6d54060ed6aecdbb638391abfdb44829160901a7828aa3f9cdf8db",
+      "status": "checked",
+      "locator": "Problem 3.6, final online edition",
+      "note": "Read Problem 3.6 and the following distortion discussion. Verified the cited equivalence: for an ambient group with solvable word problem, recursive distortion of H is equivalent to solvability of H's generalized word problem."
+    },
+    {
+      "id": "AMR-109-0028",
+      "fingerprint": "314bf425dce4a5631b33d3e5f02d60dfaad79e6ca856358ccf77970e746a56e6",
+      "status": "checked",
+      "locator": "Problem 3.7, final online edition",
+      "note": "Read Problem 3.7 and the preceding theorem relating distortion to the generalized word problem. Verified that it refines Problem 3.6 quantitatively through the distortion function."
+    },
+    {
+      "id": "AMR-109-0029",
+      "fingerprint": "27134eb55b7a0aaa1f40a7b059153da09a81fa7f8c7e4fe1c36cff4d954ef59b",
+      "status": "checked",
+      "locator": "Problem 3.8, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0030",
+      "fingerprint": "fdeed2baab471fe5c2c03fa0106043272c1c27c511ec3a5c8d75d42fc1858827",
+      "status": "checked",
+      "locator": "Question 3.9, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0031",
+      "fingerprint": "186bd9fb436d5211d3ae11f41b94c3459b03161a20b07768a4ed924c71835f31",
+      "status": "checked",
+      "locator": "Problem 3.10, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0032",
+      "fingerprint": "4ac68cc524a588be1c26f005cd51b92319ea518813d78a5ca2989e27fdc2176b",
+      "status": "checked",
+      "locator": "Question 3.11, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0033",
+      "fingerprint": "30879d7643024aaa81fa391a2b6985c4233626ce78eb8ad3446057fde347db29",
+      "status": "checked",
+      "locator": "Question 3.12, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0034",
+      "fingerprint": "08d49686b9083f58a936fd17f455cdf838cf49a1a9ae138359098cfa3a2e3279",
+      "status": "checked",
+      "locator": "Question 3.13, final online edition",
+      "note": "Read Question 3.13 and the definition of property growth series. Verified that Question 3.14 refines ordinary rational growth by restricting counts to elements with a chosen property."
+    },
+    {
+      "id": "AMR-109-0035",
+      "fingerprint": "135367c63420f53766e074d1988da74157fc653342ff40cd4bf0ab244ee017f1",
+      "status": "checked",
+      "locator": "Question 3.14, final online edition",
+      "note": "Read Question 3.14 and its setup. Verified that its series f_P is the property-filtered analogue of the full growth series in Question 3.13."
+    },
+    {
+      "id": "AMR-109-0036",
+      "fingerprint": "28b15a0be75909f106127a82e928adbd20cdec833e1fa694b304fcdc440a0fbf",
+      "status": "checked",
+      "locator": "Conjecture 3.15, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0037",
+      "fingerprint": "ea86eb19e69839baff8c8b31ab34d07fac6c7a5b2a65d48fbd56a49f3272cc71",
+      "status": "checked",
+      "locator": "Conjecture 3.16, final online edition",
+      "note": "Read Conjecture 3.16 and the following Johnson-filtration remarks. Verified that Problem 3.17 asks for the finer logarithmic-density asymptotics after Conjecture 3.16 predicts ordinary density zero."
+    },
+    {
+      "id": "AMR-109-0038",
+      "fingerprint": "88061b5e122721c33a85921d51c989ed69431c8c2f7d5e7bcd1bed28456fdc57",
+      "status": "checked",
+      "locator": "Problem 3.17, final online edition",
+      "note": "Read Problem 3.17 and the preceding implication from Conjecture 3.16. Verified that it refines the zero-density conjecture by comparing exponential growth rates along the Johnson filtration."
+    },
+    {
+      "id": "AMR-109-0039",
+      "fingerprint": "d5b7bcf941008acfeb0f1713b5f5f854126f2f129e3b1cc2d448f466d37390c1",
+      "status": "checked",
+      "locator": "Problem 3.18, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    },
+    {
+      "id": "AMR-109-0040",
+      "fingerprint": "8ccd9764f9df2f699f8c5775ed97413c43969fd07abac58159dd395a596527e9",
+      "status": "checked",
+      "locator": "Conjecture 4.1, final online edition",
+      "note": "Read the numbered entry and its surrounding remarks in the final online edition. No distinct live catalog endpoint was supported beyond shared topic, notation, or placement."
+    }
+  ],
+  "connections": [
+    {
+      "a": "AMR-109-0003",
+      "b": "AMR-109-0002",
+      "type": "Proposed Morse-theory route",
+      "detail": "Problem 2.1 asks for the finiteness properties of the Torelli group I_g. The source then proposes studying the quotient Y_g=T_g/I_g as a K(I_g,1) by Morse theory; Problem 2.2 is the concrete request to analyze the length function L and recover the topology and homotopy dimension of Y_g.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=15",
+          "title": "Bestvina · Problems 2.1 and 2.2 · PDF pp. 15–16"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0004",
+      "b": "AMR-109-0003",
+      "type": "Proper-completion repair",
+      "detail": "The length function in Problem 2.2 is not proper because it stays bounded while a separating curve is pinched. Problem 2.3 is introduced to repair exactly that obstruction: complete Y_g, extend L to the completion as a proper map, and continue the Morse analysis there.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=16",
+          "title": "Bestvina · Problems 2.2 and 2.3 · PDF pp. 16–17"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0006",
+      "b": "AMR-109-0005",
+      "type": "Obstructor lower-bound route",
+      "detail": "Problem 3.1 asks whether the action dimension of MCG(S_g) is 6g−6. The source explains that a proper expanding map from a (6g−8)-obstructor gives the lower bound n≥6g−6; Problem 3.2 requests exactly that construction, which would match the Teichmüller-space upper bound.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=17",
+          "title": "Bestvina · Problems 3.1 and 3.2 · PDF pp. 17–18"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0018",
+      "b": "AMR-109-0017",
+      "type": "Constrained frequency refinement",
+      "detail": "Problem 2.15 asks how often the universal lower automorphism bound is attained. Problem 2.16 refines this frequency program by imposing an algebraic property P on the automorphism group and asking when the corresponding upper or lower extremal bounds are attained.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=32",
+          "title": "Farb · Problems 2.15 and 2.16 · PDF p. 32"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0019",
+      "b": "AMR-109-0017",
+      "type": "Nonarithmetic specialization",
+      "detail": "Problem 2.15 asks for the frequency of genera attaining an extremal automorphism bound. Problem 2.17 explicitly asks for the same sharpness and frequency questions after restricting the surfaces to the nonarithmetic class.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=32",
+          "title": "Farb · Problems 2.15 and 2.17 · PDF pp. 32–33"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0019",
+      "b": "AMR-109-0018",
+      "type": "Nonarithmetic specialization",
+      "detail": "Problem 2.16 asks for extremal automorphism bounds and their frequency when the automorphism group is nilpotent, solvable, or a p-group. Problem 2.17 repeats those same constrained-group questions for nonarithmetic Riemann surfaces.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=32",
+          "title": "Farb · Problems 2.16 and 2.17 · PDF pp. 32–33"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0024",
+      "b": "AMR-109-0023",
+      "type": "Relevant but insufficient bound",
+      "detail": "Problem 3.2 seeks a linear bound on the length of a conjugator and is presented as an approach to the conjugacy problem. The source immediately cautions that even this bound would not answer Problem 3.3, which asks for a polynomial-time conjugacy algorithm; the relationship is therefore useful but explicitly insufficient.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=34",
+          "title": "Farb · Problems 3.2 and 3.3 · PDF p. 34"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0026",
+      "b": "AMR-109-0025",
+      "type": "Geometric-space analogue",
+      "detail": "Question 3.4 asks whether some Cayley graph of Mod_g is almost convex. The source introduces Question 3.5 as a related but different analogue for Teichmüller space with its Teichmüller metric, separating group almost convexity from almost convexity of the ambient geometric space.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=34",
+          "title": "Farb · Questions 3.4 and 3.5 · PDF pp. 34–35"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0028",
+      "b": "AMR-109-0027",
+      "type": "Quantitative membership refinement",
+      "detail": "Problem 3.6 asks which subgroups have solvable generalized word problem. The source states that, when the ambient group has solvable word problem, this is equivalent to the subgroup's distortion being bounded by a recursive function; Problem 3.7 asks for the actual possible distortion functions, giving a quantitative refinement.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=35",
+          "title": "Farb · Problems 3.6 and 3.7 · PDF pp. 35–36"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0035",
+      "b": "AMR-109-0034",
+      "type": "Property-filtered growth",
+      "detail": "Question 3.13 asks whether the full ball-counting growth series of Mod_g is rational. Question 3.14 replaces the coefficient c_r by the number c_P(r) of elements in the ball having a chosen property P and asks when this filtered growth series is rational.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=38",
+          "title": "Farb · Questions 3.13 and 3.14 · PDF pp. 38–39"
+        }
+      ]
+    },
+    {
+      "a": "AMR-109-0038",
+      "b": "AMR-109-0037",
+      "type": "Logarithmic-density refinement",
+      "detail": "Conjecture 3.16 predicts ordinary density zero for the Torelli group and hence for every deeper Johnson-filtration term. Problem 3.17 asks for the finer logarithmic-density asymptotics of those terms, comparing their exponential growth after ordinary density has collapsed to zero.",
+      "sources": [
+        {
+          "url": "https://www.math.uchicago.edu/~farb/papers/mcgbook.pdf#page=39",
+          "title": "Farb · Conjecture 3.16 and Problem 3.17 · PDF p. 39"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,395 @@
+{
+  "date": "2026-11-26",
+  "source": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf",
+  "document_sha256": "33d9c18c9ab8403a4d88b978b366451383edd12dd24760a77b9e25b666d9a8fd",
+  "reviews": [
+    {
+      "id": "AMR-103-0023",
+      "fingerprint": "877800f8d95be1dc1b320294043cf4ef172f2e3f77c2f1c60d697e0f9034c3c6",
+      "status": "checked",
+      "locator": "Conjecture 2.1, PDF p. 28",
+      "note": "Read the numbered entry and its surrounding discussion. Corroborated the connections to Conjecture 2.2."
+    },
+    {
+      "id": "AMR-103-0024",
+      "fingerprint": "85ee93a59483dbbb08e087813a3b977fa9a35205e7620e9500174168d8b7d75d",
+      "status": "checked",
+      "locator": "Conjecture 2.2, PDF p. 28",
+      "note": "Read the numbered entry and its surrounding discussion. Corroborated the connections to Conjecture 2.1, Question 2.4, Conjecture 2.23."
+    },
+    {
+      "id": "AMR-103-0025",
+      "fingerprint": "a79c7c87e07bba5fbebf3a3663aa963c24306f1523f01481d42366666ee7a897",
+      "status": "checked",
+      "locator": "Conjecture 2.3, PDF p. 28",
+      "note": "Read the numbered entry and its surrounding discussion. Corroborated the connections to Question 2.4, Problem 3.7."
+    },
+    {
+      "id": "AMR-103-0026",
+      "fingerprint": "ccc5eaed0db96d0b3a9775a5208f89a70da2ae6c82af0e36192294be44c11713",
+      "status": "checked",
+      "locator": "Question 2.4, PDF p. 29",
+      "note": "Read the numbered entry and its surrounding discussion. Corroborated the connections to Conjecture 2.3, Conjecture 2.2."
+    },
+    {
+      "id": "AMR-103-0027",
+      "fingerprint": "6d0f58010f9c95aca002d39632958777d4af997e84e4b7995d8b518208813122",
+      "status": "checked",
+      "locator": "Conjecture 2.5, PDF p. 29",
+      "note": "Read the numbered entry and its surrounding discussion. Corroborated the connections to Conjecture 3.2."
+    },
+    {
+      "id": "AMR-103-0028",
+      "fingerprint": "d6679e3abe7b8158842315c24c2cd9556a0d155e0fbb1545d0ff896784a412c3",
+      "status": "checked",
+      "locator": "Problem 2.6, PDF p. 29",
+      "note": "Read the numbered entry and its surrounding discussion. Corroborated the connections to Problem 3.3, Question 2.8."
+    },
+    {
+      "id": "AMR-103-0029",
+      "fingerprint": "837f3b794d012bdf324de51c63a2b57f0c875e2087ea016b90db88ad830f6dbc",
+      "status": "checked",
+      "locator": "Conjecture 2.7, PDF p. 29",
+      "note": "Read the numbered entry and its surrounding discussion. Corroborated the connections to Conjecture 3.4."
+    },
+    {
+      "id": "AMR-103-0030",
+      "fingerprint": "b144bc2c4d0ad7b861239f4b7de6970e27052819fc458f11057716c125d1a136",
+      "status": "checked",
+      "locator": "Question 2.8, PDF p. 30",
+      "note": "Read the numbered entry and its surrounding discussion. Corroborated the connections to Problem 2.6."
+    },
+    {
+      "id": "AMR-103-0038",
+      "fingerprint": "823626385ded1832947d3e2cfe84ef4a779b6e072e361fa965c4044e0cba35ad",
+      "status": "checked",
+      "locator": "Conjecture 2.16, PDF p. 39",
+      "note": "Read the numbered entry and its surrounding discussion. Corroborated the connections to Conjecture 2.17."
+    },
+    {
+      "id": "AMR-103-0039",
+      "fingerprint": "43009f869b0abe301d54068be3550b7bd1f179dd314a821bcf2f9988db77d937",
+      "status": "checked",
+      "locator": "Conjecture 2.17, PDF p. 40",
+      "note": "Read the numbered entry and its surrounding discussion. Corroborated the connections to Conjecture 2.16, Problem 3.9."
+    },
+    {
+      "id": "AMR-103-0045",
+      "fingerprint": "db668569db8e535a3cb98bbf04cde0b9167ad725ee27815ac0acde002cb62d0e",
+      "status": "checked",
+      "locator": "Conjecture 2.23, PDF p. 47",
+      "note": "Read the numbered entry and its surrounding discussion. Corroborated the connections to Conjecture 2.2."
+    },
+    {
+      "id": "AMR-103-0051",
+      "fingerprint": "67fc9c0752309f6e7ca08faf3002035d16eb151cb3d5c6f1359783c720cf3a42",
+      "status": "checked",
+      "locator": "Problem 3.1, PDF p. 52",
+      "note": "Read the numbered entry and its surrounding discussion. Corroborated the connections to Problem 3.13."
+    },
+    {
+      "id": "AMR-103-0052",
+      "fingerprint": "411d56d2bf77101cdb671821c368aa4ddcac2d21e76aa1dcf350db8b752782bd",
+      "status": "checked",
+      "locator": "Conjecture 3.2, PDF p. 53",
+      "note": "Read the numbered entry and its surrounding discussion. Corroborated the connections to Conjecture 2.5."
+    },
+    {
+      "id": "AMR-103-0053",
+      "fingerprint": "50e7018a2295278bac78cb9afa3165c3209a126960f8d3f3a21057c9aea04d0f",
+      "status": "checked",
+      "locator": "Problem 3.3, PDF p. 53",
+      "note": "Read the numbered entry and its surrounding discussion. Corroborated the connections to Problem 2.6."
+    },
+    {
+      "id": "AMR-103-0054",
+      "fingerprint": "3df61af39a01fa54771aeba17e38e9e3d5cebffbd74b21366cd89494eb2add3d",
+      "status": "checked",
+      "locator": "Conjecture 3.4, PDF p. 53",
+      "note": "Read the numbered entry and its surrounding discussion. Corroborated the connections to Conjecture 2.7."
+    },
+    {
+      "id": "AMR-103-0056",
+      "fingerprint": "5c78860f22a4daf54bdcd7a218449fa6dd863d826cb19a3e2ac38ea5b0e9e95f",
+      "status": "checked",
+      "locator": "Problem 3.6, PDF p. 54",
+      "note": "Read the numbered entry and its surrounding discussion. Corroborated the connections to Problem 3.14."
+    },
+    {
+      "id": "AMR-103-0057",
+      "fingerprint": "2dad13ba3cd4c3d5d2bbfa935b1f826e23118abea68bb4d9cc816d5c5b8ba562",
+      "status": "checked",
+      "locator": "Problem 3.7, PDF p. 54",
+      "note": "Read the numbered entry and its surrounding discussion. Corroborated the connections to Conjecture 2.3."
+    },
+    {
+      "id": "AMR-103-0059",
+      "fingerprint": "51b5382a5e31bf371116723dcfd24731f6938db9a9f764544bd913e7278450db",
+      "status": "checked",
+      "locator": "Problem 3.9, PDF p. 55",
+      "note": "Read the numbered entry and its surrounding discussion. Corroborated the connections to Conjecture 2.17, Problem 3.10."
+    },
+    {
+      "id": "AMR-103-0060",
+      "fingerprint": "8d1dfd554a10a208b2258512fb2ae73cac2be87210d1315555011a1a6cf83284",
+      "status": "checked",
+      "locator": "Problem 3.10, PDF p. 55",
+      "note": "Read the numbered entry and its surrounding discussion. Corroborated the connections to Problem 3.9, Problem 3.11."
+    },
+    {
+      "id": "AMR-103-0061",
+      "fingerprint": "20946239a1bb433518f18ef55e364005c2eed50872a9153289aaa62eccc5fa62",
+      "status": "checked",
+      "locator": "Problem 3.11, PDF p. 56",
+      "note": "Read the numbered entry and its surrounding discussion. Corroborated the connections to Problem 3.10."
+    },
+    {
+      "id": "AMR-103-0063",
+      "fingerprint": "19d878d649d6e71d3c41cc11af9118f85fe6e0bcac7f414998c7736636d49308",
+      "status": "checked",
+      "locator": "Problem 3.13, PDF p. 61",
+      "note": "Read the numbered entry and its surrounding discussion. Corroborated the connections to Problem 3.1."
+    },
+    {
+      "id": "AMR-103-0064",
+      "fingerprint": "0ad185b8f04b9e896eeba574e3eb604e3f9246190031d86992ba89f9218142ae",
+      "status": "checked",
+      "locator": "Problem 3.14, PDF p. 63",
+      "note": "Read the numbered entry and its surrounding discussion. Corroborated the connections to Problem 3.6."
+    }
+  ],
+  "connections": [
+    {
+      "a": "AMR-103-0024",
+      "b": "AMR-103-0023",
+      "type": "Conditional implication",
+      "detail": "Stanford uses the Kontsevich integral to relate the diagram algebra to the filtration on knots. Torsion-freeness of the integral diagram algebra in 2.2 would force the graded knot groups in 2.1 to be torsion-free.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=28",
+          "title": "Ohtsuki (ed.) · Conjecture 2.2 and Conjecture 2.1 · PDF p. 28"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0026",
+      "b": "AMR-103-0025",
+      "type": "Potential counterexample",
+      "detail": "Question 2.4 asks whether a known order-two string-link diagram survives when embedded into a knot diagram. Stanford explains that such a surviving element would give a counterexample to the weight-system realization claim in 2.3.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=29",
+          "title": "Ohtsuki (ed.) · Question 2.4 and Conjecture 2.3 · PDF p. 29"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=28",
+          "title": "Ohtsuki (ed.) · Question 2.4 and Conjecture 2.3 · PDF p. 28"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0026",
+      "b": "AMR-103-0024",
+      "type": "Potential counterexample",
+      "detail": "An affirmative answer to 2.4 produces a nonzero element killed by two in the integral knot diagram algebra. That element would directly contradict the torsion-freeness proposed in 2.2.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=29",
+          "title": "Ohtsuki (ed.) · Question 2.4 and Conjecture 2.2 · PDF p. 29"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=28",
+          "title": "Ohtsuki (ed.) · Question 2.4 and Conjecture 2.2 · PDF p. 28"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0057",
+      "b": "AMR-103-0025",
+      "type": "Sufficient construction",
+      "detail": "Over a finite field, constructing the universal invariant in 3.7 would realize weight systems over that field as knot invariants by composition. This gives the corresponding finite-field case of 2.3.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=28",
+          "title": "Ohtsuki (ed.) · Problem 3.7 and Conjecture 2.3 · PDF p. 28"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=54",
+          "title": "Ohtsuki (ed.) · Problem 3.7 and Conjecture 2.3 · PDF p. 54"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0027",
+      "b": "AMR-103-0052",
+      "type": "Equivalent formulations",
+      "detail": "In the rational finite-type setting, the coefficients of the Kontsevich invariant recover the Vassiliev invariants. Asking whether those invariants separate oriented knots in 2.5 is therefore equivalent to asking whether the Kontsevich invariant separates them in 3.2.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=53",
+          "title": "Ohtsuki (ed.) · Conjecture 2.5 and Conjecture 3.2 · PDF p. 53"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=29",
+          "title": "Ohtsuki (ed.) · Conjecture 2.5 and Conjecture 3.2 · PDF p. 29"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0028",
+      "b": "AMR-103-0053",
+      "type": "Equivalent formulations",
+      "detail": "Problem 2.6 asks whether every finite-type test can miss the difference between an oriented knot and the unknot. Problem 3.3 asks the same question by comparing their full Kontsevich invariants.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=53",
+          "title": "Ohtsuki (ed.) · Problem 2.6 and Problem 3.3 · PDF p. 53"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=29",
+          "title": "Ohtsuki (ed.) · Problem 2.6 and Problem 3.3 · PDF p. 29"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0029",
+      "b": "AMR-103-0054",
+      "type": "Equivalent formulations",
+      "detail": "For a knot and its orientation reverse, 2.7 asks whether all Vassiliev invariants agree. In 3.4 the same claim is expressed as equality of their Kontsevich invariants.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=53",
+          "title": "Ohtsuki (ed.) · Conjecture 2.7 and Conjecture 3.4 · PDF p. 53"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=29",
+          "title": "Ohtsuki (ed.) · Conjecture 2.7 and Conjecture 3.4 · PDF p. 29"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0030",
+      "b": "AMR-103-0028",
+      "type": "Sufficient condition",
+      "detail": "Stanford observes that if finite-type invariants approximate the homomorphism counts for every finite group, residual finiteness of knot groups lets those invariants distinguish the unknot. This would rule out the knot sought in 2.6.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=30",
+          "title": "Ohtsuki (ed.) · Question 2.8 and Problem 2.6 · PDF p. 30"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=29",
+          "title": "Ohtsuki (ed.) · Question 2.8 and Problem 2.6 · PDF p. 29"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0039",
+      "b": "AMR-103-0038",
+      "type": "Conditional implication",
+      "detail": "If every classical finite-type invariant extends to long virtual knots as in 2.17, restriction to classical invariants is surjective. The weight-system diagram then gives the two injectivity statements proposed in 2.16.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=40",
+          "title": "Ohtsuki (ed.) · Conjecture 2.17 and Conjecture 2.16 · PDF p. 40"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=39",
+          "title": "Ohtsuki (ed.) · Conjecture 2.17 and Conjecture 2.16 · PDF p. 39"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0039",
+      "b": "AMR-103-0059",
+      "type": "Universal invariant and extension",
+      "detail": "Conjecture 2.17 asks to extend individual classical finite-type invariants to long virtual knots. Problem 3.9 seeks a universal finite-type invariant for virtual knots. The paper cross-references the two in its discussion of diagram formulas.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=40",
+          "title": "Ohtsuki (ed.) · Conjecture 2.17 and Problem 3.9 · PDF p. 40"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=55",
+          "title": "Ohtsuki (ed.) · Conjecture 2.17 and Problem 3.9 · PDF p. 55"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0024",
+      "b": "AMR-103-0045",
+      "type": "Conditional implication",
+      "detail": "The map from connected integral diagrams onto the graded group of knots modulo clasper moves becomes an isomorphism over the rationals. The paper uses this map to deduce the torsion-freeness in 2.23 from 2.2.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=47",
+          "title": "Ohtsuki (ed.) · Conjecture 2.2 and Conjecture 2.23 · PDF p. 47"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=28",
+          "title": "Ohtsuki (ed.) · Conjecture 2.2 and Conjecture 2.23 · PDF p. 28"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0060",
+      "b": "AMR-103-0059",
+      "type": "Proposed construction",
+      "detail": "Problem 3.9 asks for a universal finite-type invariant of virtual knots. Problem 3.10 proposes constructing such an invariant as a series of configuration-space integrals that recovers all the finite-type invariants.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=55",
+          "title": "Ohtsuki (ed.) · Problem 3.10 and Problem 3.9 · PDF p. 55"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0060",
+      "b": "AMR-103-0061",
+      "type": "Obstacle to a construction",
+      "detail": "The configuration-space integrals in 3.10 encounter contributions from hidden boundary strata. Problem 3.11 asks how to cancel these contributions so that the integral construction can be compared with the other approaches.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=55",
+          "title": "Ohtsuki (ed.) · Problem 3.10 and Problem 3.11 · PDF p. 55"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=56",
+          "title": "Ohtsuki (ed.) · Problem 3.10 and Problem 3.11 · PDF p. 56"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0056",
+      "b": "AMR-103-0064",
+      "type": "Related construction",
+      "detail": "Roberts links the search for a topological construction of the Kontsevich integral in 3.6 to the braid part of the integral. In 3.14 he asks for a rational associator constructed using the rational homotopy theory of configuration spaces.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=54",
+          "title": "Ohtsuki (ed.) · Problem 3.6 and Problem 3.14 · PDF p. 54"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=63",
+          "title": "Ohtsuki (ed.) · Problem 3.6 and Problem 3.14 · PDF p. 63"
+        }
+      ]
+    },
+    {
+      "a": "AMR-103-0051",
+      "b": "AMR-103-0063",
+      "type": "Ingredient for a computation",
+      "detail": "Problem 3.1 asks for the Kontsevich invariant of each knot in all degrees. The authors identify an explicit all-degree combinatorial associator, sought in 3.13, as a missing ingredient in their combinatorial approach.",
+      "sources": [
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=61",
+          "title": "Ohtsuki (ed.) · Problem 3.1 and Problem 3.13 · PDF p. 61"
+        },
+        {
+          "url": "https://msp.org/gtm/2002/04/gtm-2002-04-024s.pdf#page=52",
+          "title": "Ohtsuki (ed.) · Problem 3.1 and Problem 3.13 · PDF p. 52"
+        }
+      ]
+    }
+  ]
+}
