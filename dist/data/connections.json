@@ -5782,8 +5782,8 @@
   {
     "a": "MPP-002",
     "b": "AMR-093-0062",
-    "type": "Determines the exact value",
-    "detail": "The Riemann hypothesis says the de Bruijn–Newman constant is at most zero. Rodgers and Tao proved it is at least zero. Together these results determine the constant exactly: it is zero.",
+    "type": "Equivalent to the Riemann hypothesis",
+    "detail": "The Riemann hypothesis is equivalent to Λ ≤ 0. Rodgers and Tao proved Λ ≥ 0. Thus Λ = 0 holds if and only if the Riemann hypothesis holds; equality is not known.",
     "sources": [
       {
         "title": "Rodgers and Tao · The two inequalities",
